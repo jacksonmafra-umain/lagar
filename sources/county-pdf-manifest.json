@@ -33709,6 +33709,66 @@
       "published": "2026-11-06"
     },
     {
+      "detail_url": "https://www.lansstyrelsen.se/kronoberg/om-oss/om-lansstyrelsen-i-kronobergs-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 141167,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:16:00Z",
+          "sha256": "87ff51aedacb681c7f90d144be25018b1317a10d85304445a166150389801e0f",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.d014b1e1a217d3a6448527/1795763842594/2026_5_L%C3%A4nsstyrelsen%20i%20Kronobergs%20l%C3%A4ns%20f%C3%B6reskrifter%20om%20naturreservatet%20Vithult%20i%20Uppvidinge%20kommun.pdf"
+        }
+      ],
+      "number": "07FS 2026:5",
+      "published": "2026-11-27"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/kronoberg/om-oss/om-lansstyrelsen-i-kronobergs-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 141550,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:16:01Z",
+          "sha256": "e8217d009cb0a8d36ae68ac07f1b7350e96f789796c300b23c874934a6abdff9",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.d014b1e1a217d3a6448528/1795763842619/2026_6_L%C3%A4nsstyrelsen%20i%20Kronobergs%20l%C3%A4ns%20f%C3%B6reskrifter%20om%20naturreservatet%20Tornasj%C3%B6n%20i%20%C3%84lmhults%20kommun.pdf"
+        }
+      ],
+      "number": "07FS 2026:6",
+      "published": "2026-11-27"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/kronoberg/om-oss/om-lansstyrelsen-i-kronobergs-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 140250,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:16:02Z",
+          "sha256": "61552d7c6e20cb8bcfff1dc34d2a8e729d18c338d994984794e687cbb05bded8",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.d014b1e1a217d3a6448529/1795763842640/2026_7_L%C3%A4nsstyrelsen%20i%20Kronobergs%20l%C3%A4ns%20f%C3%B6reskrifter%20om%20naturreservatet%20Tann%C3%A5ker%20i%20Ljungby%20kommun.pdf"
+        }
+      ],
+      "number": "07FS 2026:7",
+      "published": "2026-11-27"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/kronoberg/om-oss/om-lansstyrelsen-i-kronobergs-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 144133,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:16:03Z",
+          "sha256": "c521baf2b003ad548e3fb8553ce302171f2346898cd801d4563ed2326dbd7dd0",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.d014b1e1a217d3a644852a/1795763842661/2026_8_L%C3%A4nsstyrelsen%20i%20Kronobergs%20l%C3%A4ns%20f%C3%B6reskrifter%20om%20naturreservatet%20Ingelsund%20i%20Tingsryds%20och%20V%C3%A4xj%C3%B6%20kommuner.pdf"
+        }
+      ],
+      "number": "07FS 2026:8",
+      "published": "2026-11-27"
+    },
+    {
       "detail_url": "https://www.lansstyrelsen.se/kalmar/om-oss/om-lansstyrelsen-kalmar-lan/lanets-forfattningssamling.html",
       "files": [
         {
@@ -81884,6 +81944,12 @@
       "published": "2026-10-16"
     },
     {
+      "detail_url": "https://www.lansstyrelsen.se/halland/om-oss/om-lansstyrelsen-i-hallands-lan/lanets-forfattningssamling/forfattningar-2026/forfattningar-2026/2026-11-27-13-fs-20266.html",
+      "files": [],
+      "number": "13FS 2026:6",
+      "published": "2026-11-26"
+    },
+    {
       "detail_url": "https://www.lansstyrelsen.se/vastra-gotaland/om-oss/om-lansstyrelsen-vastra-gotaland/forfattningar.html",
       "files": [
         {
@@ -90097,6 +90163,51 @@
       ],
       "number": "17FS 2026:9",
       "published": "2026-11-20"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/varmland/om-oss/om-lansstyrelsen-varmland/forfattningar.html",
+      "files": [
+        {
+          "bytes": 103828,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:17:36Z",
+          "sha256": "fdd14039707920fa6b136efc71e776b67cf4f9b8414a0fdbecff2e69c3bdd0b0",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.5e39522e1a1f863818e50f40/1795688066320/17%20FS%202026_12%20Byamossarna%20NR%20ut%C3%B6kning.pdf"
+        }
+      ],
+      "number": "17FS 2026:12",
+      "published": "2026-11-25"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/varmland/om-oss/om-lansstyrelsen-varmland/forfattningar.html",
+      "files": [
+        {
+          "bytes": 102247,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:17:37Z",
+          "sha256": "616dd359fd7fe1a70e9857691c905fc19b50afe192054999ac732772ef90555e",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.5e39522e1a1f863818e50f41/1795688066337/17%20FS%202026_13%20B%C3%A5stn%C3%A4sbranterna%20NR%20inr%C3%A4ttande.pdf"
+        }
+      ],
+      "number": "17FS 2026:13",
+      "published": "2026-11-25"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/varmland/om-oss/om-lansstyrelsen-varmland/forfattningar.html",
+      "files": [
+        {
+          "bytes": 99079,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:17:38Z",
+          "sha256": "b138a7ab214652069169f0880c0e30b7760e6c891a32bc4827a3e8751ea3758b",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.5e39522e1a1f863818e50f42/1795688066354/17%20FS%202026_14%20Milkullen%20NR%20inr%C3%A4ttande.pdf"
+        }
+      ],
+      "number": "17FS 2026:14",
+      "published": "2026-11-25"
     },
     {
       "detail_url": "https://www.lansstyrelsen.se/orebro/om-oss/lanets-forfattningssamling.html",
@@ -128395,6 +128506,51 @@
       "published": "2026-06-25"
     },
     {
+      "detail_url": "https://www.lansstyrelsen.se/dalarna/om-oss/om-lansstyrelsen-i-dalarnas-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 734965,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:18:08Z",
+          "sha256": "492d773b5fd509fe67c6f9bd98be7e806f7f477b3b80f719c772a48d39622474",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.4475ee0a1a1f853f1583323f/1795510652392/2026-19.pdf"
+        }
+      ],
+      "number": "20FS 2026:19",
+      "published": "2026-11-20"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/dalarna/om-oss/om-lansstyrelsen-i-dalarnas-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 389242,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:18:10Z",
+          "sha256": "10d9a4e20ca903edf2fcbbcf696f6deae2b9c2debbcd4c949ae1d817118c2df3",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.1532c2361a1f873e46143c8e/1795598665074/2026-20.pdf"
+        }
+      ],
+      "number": "20FS 2026:20",
+      "published": null
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/dalarna/om-oss/om-lansstyrelsen-i-dalarnas-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 441743,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:18:11Z",
+          "sha256": "d6452191403902b683a62f116dc0c1d3a3967b083b1bda933771c7f05a865fe7",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.1532c2361a1f873e46143c8f/1795598674014/2026-21.pdf"
+        }
+      ],
+      "number": "20FS 2026:21",
+      "published": null
+    },
+    {
       "detail_url": "https://www.lansstyrelsen.se/gavleborg/om-oss/om-lansstyrelsen-i-gavleborgs-lan/lanets-forfattningssamling/forfattningar-2019/forfattningssamling-2019/2023-06-20-21fs-20191.html",
       "files": [
         {
@@ -165451,6 +165607,366 @@
       ],
       "number": "24FS 2026:30",
       "published": "2026-10-29"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 114045,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:15Z",
+          "sha256": "c9b4b650112138c43559aa54d4e2a86064c503469eaba428e942d2900c8e687b",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.47b55cd71a217c1c2da326e7/1796031937124/24FS%202026-31.pdf"
+        }
+      ],
+      "number": "24FS 2026:31",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 128179,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:16Z",
+          "sha256": "215fbf51a48a9fbf9b83a22362ccc82abe0e6e0f76123920b45ae8de23c1ffab",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.47b55cd71a217c1c2da326e8/1796031937144/24FS%202026-32.pdf"
+        }
+      ],
+      "number": "24FS 2026:32",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 128315,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:17Z",
+          "sha256": "f5b074a49554b67b588e8a11d83c912411d92841f182a8fc95bb4d061a7fe4cf",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.47b55cd71a217c1c2da326e9/1796031937160/24FS%202026-33.pdf"
+        }
+      ],
+      "number": "24FS 2026:33",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 128099,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:18Z",
+          "sha256": "93c00dbd36f37194d8c125dda17876d3667cc099c3635b04d2795ae091cece8b",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.47b55cd71a217c1c2da326ea/1796031937176/24FS%202026-34.pdf"
+        }
+      ],
+      "number": "24FS 2026:34",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 127562,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:19Z",
+          "sha256": "72767410084ef7f03c2481b2359a9c62e399270fe67b39ab0fd88b89cf933b83",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.47b55cd71a217c1c2da326eb/1796031937194/24FS%202026-35.pdf"
+        }
+      ],
+      "number": "24FS 2026:35",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 128447,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:20Z",
+          "sha256": "6e286a4941545d4ed0c70a83e14c89ba4290b3cb88b18f419045912fd117c384",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022e1/1796041720152/24FS%202026-36.pdf"
+        }
+      ],
+      "number": "24FS 2026:36",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 129015,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:21Z",
+          "sha256": "72937031667ba62062926c287f042a3828c06c405f44f86bf9d9f5521d581511",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022e0/1796041720117/24FS%202026-37.pdf"
+        }
+      ],
+      "number": "24FS 2026:37",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 130928,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:23Z",
+          "sha256": "d47085c40d383b31366bea8146c4b01ac089cf57c4861f007fb9af11f921cf73",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022df/1796041720097/24FS%202026-38.pdf"
+        }
+      ],
+      "number": "24FS 2026:38",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 130276,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:24Z",
+          "sha256": "1a7843d4e5852b5dcc29e929a2e0251962cd1cf14cd5c15335af3df955e15c74",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022de/1796041720076/24FS%202026-39.pdf"
+        }
+      ],
+      "number": "24FS 2026:39",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 130812,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:25Z",
+          "sha256": "f27794c0e88ae7f2693456ecb619c6f0fbf1fbb4eaa4ce01465748887bf59e31",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022dd/1796041720049/24FS%202026-40.pdf"
+        }
+      ],
+      "number": "24FS 2026:40",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 128022,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:26Z",
+          "sha256": "a6861e60cf25661031d8388affee97e1fc4dfb143bd65636c102bb494317a8f8",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022dc/1796041720028/24FS%202026-41.pdf"
+        }
+      ],
+      "number": "24FS 2026:41",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 128606,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:27Z",
+          "sha256": "972799f235e15b2335af002d2d73b42307d9595b8b4f9989f60b420ede92cfaa",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022db/1796041720008/24FS%202026-42.pdf"
+        }
+      ],
+      "number": "24FS 2026:42",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 131144,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:28Z",
+          "sha256": "6c4d7528fc676a334aba75b90ad4b806777836abcb51b7e80893b2e94e192d9a",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022da/1796041719983/24FS%202026-43.pdf"
+        }
+      ],
+      "number": "24FS 2026:43",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 129658,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:29Z",
+          "sha256": "b7a8959c70fac85269339d091ae881814a0926b2d8a52dd42c05ecfaf0a223c0",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022d9/1796041719963/24FS%202026-44.pdf"
+        }
+      ],
+      "number": "24FS 2026:44",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 127633,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:30Z",
+          "sha256": "b4ebdbcde70376bd83db44bcac803e1576b428b6bfeec37bbfab2718a69f40e1",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022d8/1796041719943/24FS%202026-45.pdf"
+        }
+      ],
+      "number": "24FS 2026:45",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 130688,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:31Z",
+          "sha256": "b2884e46b68459bfa7ceab4c64f962721e5037774fa4aa612ce7c9a00aa48086",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022d7/1796041719920/24FS%202026-46.pdf"
+        }
+      ],
+      "number": "24FS 2026:46",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 128075,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:32Z",
+          "sha256": "dbadd4241f793a6fff14d53a5aa23b6329de2cc17de32078c912d46fb504eec2",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022d6/1796041719899/24FS%202026-47.pdf"
+        }
+      ],
+      "number": "24FS 2026:47",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 127924,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:33Z",
+          "sha256": "7b92ff7814bda9e9c80b9017df44bda252ccaf270f9c3680c01c43910bee80ed",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022d5/1796041719876/24FS%202026-48.pdf"
+        }
+      ],
+      "number": "24FS 2026:48",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 128615,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:34Z",
+          "sha256": "d430473b439be314d4f663d2568eac732e4e472ed4239cf8180dd54c09a0dfda",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022d4/1796041719854/24FS%202026-49.pdf"
+        }
+      ],
+      "number": "24FS 2026:49",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 127360,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:35Z",
+          "sha256": "c44557612cd38de115ba0a14b3e8d7ac61ee1bc6ca7362f63fddc503f97fbce5",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022d3/1796041719834/24FS%202026-50.pdf"
+        }
+      ],
+      "number": "24FS 2026:50",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 128106,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:36Z",
+          "sha256": "f1b20e4c4d25f3b0f224d33996342cb80568cce51868c3629e57c115337276fe",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022d2/1796041719812/24FS%202026-51.pdf"
+        }
+      ],
+      "number": "24FS 2026:51",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 128438,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:37Z",
+          "sha256": "767b764e340c3fe14b0728ab1fc437df83a81e6ad7223d22f644da2bdecb6199",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022d1/1796041719788/24FS%202026-52.pdf"
+        }
+      ],
+      "number": "24FS 2026:52",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 129721,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:38Z",
+          "sha256": "767e7e3540acb78cf70a8da83d3b96e72c8b787bb8ea0304c5887396d9d076a0",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022d0/1796041719759/24FS%202026-53.pdf"
+        }
+      ],
+      "number": "24FS 2026:53",
+      "published": "2026-11-26"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 128564,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-11-30T16:19:39Z",
+          "sha256": "a1795c8f4ee3266b5ea74e48f133e22aeac96c5c7e706feca603b0447533c5ce",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022cf/1796041719707/24FS%202026-54.pdf"
+        }
+      ],
+      "number": "24FS 2026:54",
+      "published": "2026-11-26"
     },
     {
       "detail_url": "https://www.lansstyrelsen.se/norrbotten/om-oss/om-lansstyrelsen-i-norrbottens-lan/lanets-forfattningssamling.html",
