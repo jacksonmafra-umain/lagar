@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-28T14:20:41Z",
- "documents": 54995,
+ "generated_at": "2026-11-30T16:23:31Z",
+ "documents": 55030,
  "layers": {
   "fundamental": {
    "documents": 4,
@@ -203,23 +203,23 @@
    }
   },
   "region": {
-   "documents": 11685,
+   "documents": 11720,
    "types": {
     "county_regulation": {
-     "documents": 11685,
-     "sections": 14235,
-     "words": 11025431
+     "documents": 11720,
+     "sections": 14273,
+     "words": 11040578
     }
    },
    "issuers": 21,
    "text": {
-    "web": 421,
-    "pdf": 10802,
+    "web": 422,
+    "pdf": 10836,
     "ocr": 428,
     "none": 34
    },
    "hosts": {
-    "lansstyrelsen.se": 11685
+    "lansstyrelsen.se": 11720
    }
   },
   "municipality": {
@@ -561,8 +561,8 @@
   }
  },
  "text": {
-  "web": 32530,
-  "pdf": 20500,
+  "web": 32531,
+  "pdf": 20534,
   "ocr": 1494,
   "none": 471
  },
@@ -601,7 +601,7 @@
   },
   "region": {
    "issuers": 21,
-   "documents": 11625,
+   "documents": 11659,
    "issuers_with_scans": 15,
    "scanned": 462,
    "ocr": 428,
@@ -1591,8 +1591,8 @@
    "none": 11
   },
   "region: Länsstyrelsen i Dalarnas län": {
-   "documents": 571,
-   "pdf": 548,
+   "documents": 574,
+   "pdf": 551,
    "ocr": 22,
    "scanned": 23,
    "none": 1
@@ -1618,11 +1618,11 @@
    "none": 5
   },
   "region: Länsstyrelsen i Kronobergs län": {
-   "documents": 361,
+   "documents": 365,
    "ocr": 80,
    "scanned": 81,
    "none": 1,
-   "pdf": 280
+   "pdf": 284
   },
   "region: Länsstyrelsen i Norrbottens län": {
    "documents": 746,
@@ -1643,8 +1643,8 @@
    "scanned": 8
   },
   "region: Länsstyrelsen i Västerbottens län": {
-   "documents": 161,
-   "pdf": 159,
+   "documents": 185,
+   "pdf": 183,
    "ocr": 2,
    "scanned": 2
   },
@@ -1691,7 +1691,7 @@
  },
  "quality": {
   "audit": {
-   "documents": 54995,
+   "documents": 55030,
    "schema_errors": 0,
    "duplicate_ids": 0,
    "path_mismatches": 0,

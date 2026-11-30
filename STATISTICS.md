@@ -1,10 +1,10 @@
 # Corpus statistics
 
-Generated 2026-11-28T14:20:41Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-11-30T16:23:31Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
-The corpus holds 54,995 documents in 8 layers.
+The corpus holds 55,030 documents in 8 layers.
 
 | layer | type | documents | sections (§) | words |
 | --- | --- | ---: | ---: | ---: |
@@ -20,7 +20,7 @@ The corpus holds 54,995 documents in 8 layers.
 | eu | eu_directive | 28 | 0 | 651,177 |
 | eu | eu_decision | 2 | 0 | 14,266 |
 | eu | eu_judgment | 606 | 35 | 3,656,195 |
-| region | county_regulation | 11,685 | 14,235 | 11,025,431 |
+| region | county_regulation | 11,720 | 14,273 | 11,040,578 |
 | municipality | municipal_regulation | 5,657 | 45,814 | 12,679,009 |
 | service | public_service | 66 | 0 | 2,991 |
 
@@ -90,7 +90,7 @@ Documents per host of their `source`, per layer (the ten largest).
 
 | host | documents |
 | --- | ---: |
-| lansstyrelsen.se | 11,685 |
+| lansstyrelsen.se | 11,720 |
 
 ### municipality
 
@@ -133,10 +133,10 @@ Documents per host of their `source`, per layer (the ten largest).
 | agency | 293 | 4,440 | 740 | 12 |
 | case_law | 16,477 | 0 | 0 | 0 |
 | eu | 676 | 0 | 0 | 0 |
-| region | 421 | 10,802 | 428 | 34 |
+| region | 422 | 10,836 | 428 | 34 |
 | municipality | 200 | 5,001 | 291 | 165 |
 | service | 66 | 0 | 0 | 0 |
-| **all** | **32,530** (59.2 %) | **20,500** (37.3 %) | **1,494** (2.7 %) | **471** (0.9 %) |
+| **all** | **32,531** (59.1 %) | **20,534** (37.3 %) | **1,494** (2.7 %) | **471** (0.9 %) |
 
 OCR text is marked `text_source: ocr` in the frontmatter and may contain misread characters; the PDF stays the authoritative source.
 
@@ -148,7 +148,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | agency | 75 | 5,409 | 12 | 743 | 740 | 3 |
 | municipality | 281 | 5,551 | 145 | 349 | 291 | 58 |
-| region | 21 | 11,625 | 15 | 462 | 428 | 34 |
+| region | 21 | 11,659 | 15 | 462 | 428 | 34 |
 | sfs | 3 | 293 | 1 | 36 | 35 | 1 |
 
 ### Issuers with scanned PDFs
@@ -313,15 +313,15 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | municipality: Överkalix kommun | 15 | 5 | 5 |
 | municipality: Övertorneå kommun | 17 | 1 | 1 |
 | region: Länsstyrelsen i Blekinge län | 981 | 123 | 112 |
-| region: Länsstyrelsen i Dalarnas län | 571 | 23 | 22 |
+| region: Länsstyrelsen i Dalarnas län | 574 | 23 | 22 |
 | region: Länsstyrelsen i Gotlands län | 91 | 1 | 1 |
 | region: Länsstyrelsen i Jämtlands län | 1,651 | 25 | 19 |
 | region: Länsstyrelsen i Kalmar län | 1,419 | 86 | 81 |
-| region: Länsstyrelsen i Kronobergs län | 361 | 81 | 80 |
+| region: Länsstyrelsen i Kronobergs län | 365 | 81 | 80 |
 | region: Länsstyrelsen i Norrbottens län | 746 | 2 | 2 |
 | region: Länsstyrelsen i Södermanlands län | 365 | 44 | 44 |
 | region: Länsstyrelsen i Uppsala län | 391 | 8 | 8 |
-| region: Länsstyrelsen i Västerbottens län | 161 | 2 | 2 |
+| region: Länsstyrelsen i Västerbottens län | 185 | 2 | 2 |
 | region: Länsstyrelsen i Västernorrlands län | 548 | 14 | 14 |
 | region: Länsstyrelsen i Västmanlands län | 165 | 5 | 5 |
 | region: Länsstyrelsen i Västra Götalands län | 265 | 11 | 8 |
@@ -371,7 +371,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 
 ### Corpus audit
 
-- Documents checked: 54,995
+- Documents checked: 55,030
 - Schema errors: 0; duplicate ids: 0; path mismatches: 0
 - Text-quality flags: print_only 259, replacement_character 97, short_body 548
 - Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 39,972 of 40,033 (mostly older amending acts, which are not collected as documents of their own)
