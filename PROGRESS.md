@@ -191,13 +191,13 @@ Targets:
 
 ## Integrity
 
-Audit of 55030 documents (2026-11-30T16:23:03Z):
+Audit of 55030 documents (2026-12-01T23:16:11Z):
 
 - schema errors: 0
 - duplicate ids: 0
 - path mismatches: 0
 - text-quality flags: 904
-- cross-references not in the corpus: 39972 of 40033 (informational, the corpus is partial)
+- cross-references not in the corpus: 39973 of 40034 (informational, the corpus is partial)
 
 ## Public service links
 

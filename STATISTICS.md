@@ -1,6 +1,6 @@
 # Corpus statistics
 
-Generated 2026-11-30T16:23:31Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-01T23:16:31Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
@@ -16,7 +16,7 @@ The corpus holds 55,030 documents in 8 layers.
 | agency | agency_regulation | 5,485 | 61,400 | 14,315,308 |
 | case_law | case_report | 16,406 | 715 | 55,715,883 |
 | case_law | case_notice | 71 | 4 | 93,635 |
-| eu | eu_regulation | 40 | 0 | 2,191,238 |
+| eu | eu_regulation | 40 | 0 | 2,194,180 |
 | eu | eu_directive | 28 | 0 | 651,177 |
 | eu | eu_decision | 2 | 0 | 14,266 |
 | eu | eu_judgment | 606 | 35 | 3,656,195 |
@@ -374,7 +374,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 - Documents checked: 55,030
 - Schema errors: 0; duplicate ids: 0; path mismatches: 0
 - Text-quality flags: print_only 259, replacement_character 97, short_body 548
-- Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 39,972 of 40,033 (mostly older amending acts, which are not collected as documents of their own)
+- Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 39,973 of 40,034 (mostly older amending acts, which are not collected as documents of their own)
 
 ### SFS text against the official PDF
 

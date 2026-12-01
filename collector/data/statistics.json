@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T16:23:31Z",
+ "generated_at": "2026-12-01T23:16:31Z",
  "documents": 55030,
  "layers": {
   "fundamental": {
@@ -173,7 +173,7 @@
     "eu_regulation": {
      "documents": 40,
      "sections": 0,
-     "words": 2191238
+     "words": 2194180
     },
     "eu_directive": {
      "documents": 28,
@@ -1700,8 +1700,8 @@
     "short_body": 548,
     "print_only": 259
    },
-   "unresolved_references": 39972,
-   "references": 40033
+   "unresolved_references": 39973,
+   "references": 40034
   },
   "sfs_pdf_verification": {
    "statuses": {
