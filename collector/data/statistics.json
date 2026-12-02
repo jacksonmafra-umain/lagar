@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02T00:29:01Z",
- "documents": 55065,
+ "generated_at": "2026-12-02T00:03:47Z",
+ "documents": 55030,
  "layers": {
   "fundamental": {
    "documents": 4,
@@ -27,13 +27,13 @@
    "types": {
     "act": {
      "documents": 3000,
-     "sections": 93738,
-     "words": 8805448
+     "sections": 93824,
+     "words": 8816373
     },
     "ordinance": {
      "documents": 6592,
-     "sections": 101874,
-     "words": 6886731
+     "sections": 101907,
+     "words": 6891426
     },
     "other_statute": {
      "documents": 1838,
@@ -223,26 +223,26 @@
    }
   },
   "municipality": {
-   "documents": 5692,
+   "documents": 5657,
    "types": {
     "municipal_regulation": {
-     "documents": 5692,
-     "sections": 46433,
-     "words": 12793249
+     "documents": 5657,
+     "sections": 45814,
+     "words": 12679009
     }
    },
    "issuers": 286,
    "text": {
-    "web": 202,
-    "pdf": 5032,
-    "ocr": 292,
-    "none": 166
+    "web": 200,
+    "pdf": 5001,
+    "ocr": 291,
+    "none": 165
    },
    "hosts": {
     "docs.netpublicator.com": 104,
     "gallivare.se": 60,
-    "pitea.se": 59,
     "karlshamn.se": 58,
+    "pitea.se": 58,
     "boras.se": 56,
     "uddevalla.se": 54,
     "lerum.se": 53,
@@ -251,12 +251,12 @@
     "lillaedet.se": 49,
     "arjeplog.se": 48,
     "bjurholm.se": 47,
-    "stenungsund.se": 45,
     "ockero.se": 44,
     "www4.goteborg.se": 43,
-    "kungsor.se": 41,
+    "stenungsund.se": 42,
     "hoganas.se": 40,
     "orust.se": 40,
+    "kungsor.se": 40,
     "nynashamn.se": 39,
     "kalmar.se": 39,
     "hassleholm.se": 39,
@@ -275,8 +275,6 @@
     "document.vastervik.se": 35,
     "burlov.se": 35,
     "smedjebacken.se": 35,
-    "solvesborg.se": 34,
-    "stromstad.se": 34,
     "surahammar.se": 34,
     "enkoping.se": 33,
     "vingaker.se": 33,
@@ -292,35 +290,37 @@
     "strangnas.se": 31,
     "gullspang.se": 31,
     "hallsberg.se": 31,
-    "sala.se": 31,
     "arboga.se": 31,
-    "hudiksvall.se": 31,
     "jokkmokk.se": 31,
-    "flen.se": 30,
     "trosa.se": 30,
     "bastad.se": 30,
-    "kristianstad.se": 30,
     "falkoping.se": 30,
+    "sala.se": 30,
     "are.se": 30,
     "sorsele.se": 30,
     "upplandsvasby.se": 29,
     "vallentuna.se": 29,
+    "flen.se": 29,
     "dokument.gotland.se:443": 29,
+    "solvesborg.se": 29,
     "lund.se": 29,
     "cms.landskrona.se": 29,
     "varberg.se": 29,
     "essunga.se": 29,
     "municipio.alingsas.se": 29,
     "hammaro.se": 29,
-    "morakommun.se": 29,
     "hedemora.se": 29,
+    "hudiksvall.se": 29,
     "herjedalen.se": 29,
     "upplands-bro.se": 28,
     "staffanstorp.se": 28,
     "sok-hr.unikom.se": 28,
+    "kristianstad.se": 28,
     "mellerud.se": 28,
     "svenljunga.se": 28,
+    "stromstad.se": 28,
     "trollhattan.se:443": 28,
+    "morakommun.se": 28,
     "habo.se": 27,
     "svalov.se": 27,
     "kramfors.se": 27,
@@ -335,10 +335,8 @@
     "berg.se": 26,
     "varmdo.se": 25,
     "sok-og.unikom.se": 25,
-    "kavlinge.se": 25,
     "mark.se": 25,
     "kalix.se": 25,
-    "molndal.se": 24,
     "mariestad.se": 24,
     "sunne.se": 24,
     "gavle.se": 24,
@@ -346,8 +344,9 @@
     "uppsala.se": 23,
     "finspang.se": 23,
     "nybro.se": 23,
+    "kavlinge.se": 23,
+    "molndal.se": 23,
     "fagersta.se": 23,
-    "osteraker.se": 22,
     "taby.se": 22,
     "danderyd.se": 22,
     "alvkarleby.se": 22,
@@ -356,6 +355,7 @@
     "partille.se": 22,
     "orsa.se": 22,
     "vilhelmina.se": 22,
+    "osteraker.se": 21,
     "valdemarsvik.se": 21,
     "alvesta.se": 21,
     "vargarda.se": 21,
@@ -370,7 +370,6 @@
     "saffle.se": 20,
     "vansbro-sok.ciceron.cloud": 20,
     "nacka.se": 19,
-    "docweb.evolution.lidingo.se": 19,
     "nassjo.se": 19,
     "hylte.se": 19,
     "sotenas.se": 19,
@@ -379,13 +378,13 @@
     "dokumentwebb.ludvika.se": 19,
     "bracke.se": 19,
     "lycksele.se": 19,
-    "nykvarn.se": 18,
+    "docweb.evolution.lidingo.se": 18,
     "norrkoping.se": 18,
-    "grastorp.se": 18,
     "askersund.se": 18,
     "sater.se": 18,
     "sundsvall.se": 18,
     "haparanda.se": 18,
+    "grastorp.se": 17,
     "static.skovde.se": 17,
     "kumla.se": 17,
     "ragunda.se": 17,
@@ -393,6 +392,7 @@
     "overtornea.se": 17,
     "jarfalla.se": 16,
     "haninge.se": 16,
+    "nykvarn.se": 16,
     "sundbyberg.se": 16,
     "boxholm.se": 16,
     "klippan.se": 16,
@@ -400,7 +400,6 @@
     "norberg.se": 16,
     "krokom.se": 16,
     "start.stockholm": 15,
-    "malmo.se": 15,
     "tjorn.se": 15,
     "toreboda.se": 15,
     "lysekil.se": 15,
@@ -410,6 +409,7 @@
     "odeshog.se": 14,
     "kinda.se": 14,
     "ljungby.se": 14,
+    "malmo.se": 14,
     "ystad.se": 14,
     "bollebygd.se": 14,
     "karlsborg.se": 14,
@@ -438,13 +438,13 @@
     "pajala.se": 11,
     "www3.alvsbyn.se": 11,
     "sodertalje.se": 10,
-    "soderkoping.se": 10,
     "tingsryd.se": 10,
     "orkelljunga.se": 10,
     "media.helsingborg.se": 10,
     "tidaholm.se": 10,
     "boden.se": 10,
     "tyreso.se": 9,
+    "soderkoping.se": 9,
     "lessebo.se": 9,
     "bjuv.se": 9,
     "tibro.se": 9,
@@ -467,7 +467,6 @@
     "nordanstig.se": 8,
     "sandviken.se": 8,
     "nordmaling.se": 8,
-    "solna.se": 7,
     "tanum.se": 7,
     "tranemo.se": 7,
     "kil.se": 7,
@@ -491,6 +490,7 @@
     "laxa.se": 6,
     "ovanaker.se": 6,
     "vannas.se": 6,
+    "solna.se": 5,
     "mjolby.se": 5,
     "mullsjo.se": 5,
     "hultsfred.se": 5,
@@ -561,10 +561,10 @@
   }
  },
  "text": {
-  "web": 32533,
-  "pdf": 20565,
-  "ocr": 1495,
-  "none": 472
+  "web": 32531,
+  "pdf": 20534,
+  "ocr": 1494,
+  "none": 471
  },
  "issuers": {
   "agency": 77,
@@ -593,10 +593,10 @@
   },
   "municipality": {
    "issuers": 281,
-   "documents": 5585,
-   "issuers_with_scans": 146,
-   "scanned": 350,
-   "ocr": 292,
+   "documents": 5551,
+   "issuers_with_scans": 145,
+   "scanned": 349,
+   "ocr": 291,
    "still_without_text": 58
   },
   "region": {
@@ -843,12 +843,6 @@
    "ocr": 2,
    "scanned": 2
   },
-  "municipality: Grästorps kommun": {
-   "documents": 18,
-   "pdf": 17,
-   "ocr": 1,
-   "scanned": 1
-  },
   "municipality: Gullspångs kommun": {
    "documents": 31,
    "pdf": 30,
@@ -1008,8 +1002,8 @@
    "scanned": 5
   },
   "municipality: Kristianstads kommun": {
-   "documents": 30,
-   "pdf": 28,
+   "documents": 28,
+   "pdf": 26,
    "ocr": 2,
    "scanned": 2
   },
@@ -1027,8 +1021,8 @@
    "scanned": 3
   },
   "municipality: Kävlinge kommun": {
-   "documents": 25,
-   "pdf": 22,
+   "documents": 23,
+   "pdf": 20,
    "ocr": 3,
    "scanned": 3
   },
@@ -1077,8 +1071,8 @@
    "scanned": 3
   },
   "municipality: Lidingö stad": {
-   "documents": 19,
-   "pdf": 18,
+   "documents": 18,
+   "pdf": 17,
    "none": 1,
    "scanned": 1
   },
@@ -1162,8 +1156,8 @@
    "pdf": 4
   },
   "municipality: Mora kommun": {
-   "documents": 29,
-   "pdf": 27,
+   "documents": 28,
+   "pdf": 26,
    "ocr": 2,
    "scanned": 2
   },
@@ -1180,8 +1174,8 @@
    "pdf": 3
   },
   "municipality: Mölndals stad": {
-   "documents": 24,
-   "pdf": 21,
+   "documents": 23,
+   "pdf": 20,
    "ocr": 3,
    "scanned": 3
   },
@@ -1211,8 +1205,8 @@
    "ocr": 1
   },
   "municipality: Nykvarns kommun": {
-   "documents": 18,
-   "pdf": 17,
+   "documents": 16,
+   "pdf": 15,
    "none": 1,
    "scanned": 1
   },
@@ -1241,8 +1235,8 @@
    "pdf": 3
   },
   "municipality: Piteå kommun": {
-   "documents": 59,
-   "pdf": 58,
+   "documents": 58,
+   "pdf": 57,
    "ocr": 1,
    "scanned": 1
   },
@@ -1254,8 +1248,8 @@
    "ocr": 1
   },
   "municipality: Sala kommun": {
-   "documents": 31,
-   "pdf": 30,
+   "documents": 30,
+   "pdf": 29,
    "ocr": 1,
    "scanned": 1
   },
@@ -1308,8 +1302,8 @@
    "scanned": 2
   },
   "municipality: Strömstads kommun": {
-   "documents": 34,
-   "pdf": 30,
+   "documents": 28,
+   "pdf": 24,
    "ocr": 4,
    "scanned": 4
   },
@@ -1356,8 +1350,8 @@
    "scanned": 4
   },
   "municipality: Söderköpings kommun": {
-   "documents": 10,
-   "pdf": 9,
+   "documents": 9,
+   "pdf": 8,
    "ocr": 1,
    "scanned": 1
   },
@@ -1368,8 +1362,8 @@
    "scanned": 1
   },
   "municipality: Sölvesborg kommun": {
-   "documents": 34,
-   "pdf": 33,
+   "documents": 29,
+   "pdf": 28,
    "ocr": 1,
    "scanned": 1
   },
@@ -1697,7 +1691,7 @@
  },
  "quality": {
   "audit": {
-   "documents": 55065,
+   "documents": 55030,
    "schema_errors": 0,
    "duplicate_ids": 0,
    "path_mismatches": 0,
@@ -1706,8 +1700,8 @@
     "short_body": 548,
     "print_only": 259
    },
-   "unresolved_references": 39973,
-   "references": 40034
+   "unresolved_references": 40014,
+   "references": 40075
   },
   "sfs_pdf_verification": {
    "statuses": {
