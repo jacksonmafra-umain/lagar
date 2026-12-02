@@ -15,8 +15,8 @@ eli: null
 language: "sv"
 authoritative: false
 source: "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Avgift-for-forskola-och-fritidshem.html"
-source_sha256: "361f20875e643636d86460253d9b3997fceb53ecbc56e9f54a64e30b75da88a5"
-fetched_at: "2026-10-30T20:32:25Z"
+source_sha256: "932d7a2807c2ef204b6c5f75528894008fa7dae4227e4f727ca2b326d925411a"
+fetched_at: "2026-12-02T00:24:06Z"
 issuer: "Hudiksvalls kommun"
 region_code: "21"
 municipality_code: "2184"
@@ -43,23 +43,17 @@ Avgift för förskola och fritidshem baseras på familjens bruttoinkomst (det du
 - Du betalar avgift för max tre barn och får syskonrabatt för andra och tredje barnet. Det yngsta barnet räknas som barn 1.
 - För barn till arbetssökande eller föräldralediga gäller taxan för fritidshem.
 
-#### Avgiftssänkning för hushållen från 1 juli 2026
-
-Från den 1 juli 2026 ändras reglerna för hur avgiften till förskola och fritidshem beräknas. Ändringen innebär att hushållens avgifter sänks genom en ny beräkning av den avgiftsgrundande inkomsten. De nya gränserna för högsta inkomst och högsta avgift beslutas efter att regeländringen har trätt i kraft, och avgifterna är därför preliminära.
-
 #### Maxtaxa
 
 Det finns ett högsta belopp för hur stor avgift du betalar för förskola och fritidshem, så kallad maxtaxa.
 
-Du betalar maxtaxa om familjens sammanlagda inkomst är **51 560** kronor eller mer per månad efter den 1 juli år **2026**.
+Du betalar maxtaxa om familjens sammanlagda inkomst är **53 920** kronor eller mer per månad efter den 1 januari år **2027**.
 
 #### Avgift för förskola
 
-**OBS! Preliminära kostnader.**
-
-- **Barn 1:** 3 procent av inkomsten, dock högst 1 547 kronor per månad
-- **Barn 2:** 2 procent av inkomsten, dock högst 1 031 kronor per månad
-- **Barn 3:** 1 procent av inkomsten, dock högst 516 kronor per månad
+- **Barn 1:** 3 procent av inkomsten, dock högst 1 618 kronor per månad
+- **Barn 2:** 2 procent av inkomsten, dock högst 1 078 kronor per månad
+- **Barn 3:** 1 procent av inkomsten, dock högst 539 kronor per månad
 - **Barn 4:** ingen avgift
 
 ##### Allmän förskola – avgiftsfri förskola 15 timmar
@@ -70,9 +64,7 @@ Om ditt barn går mer än 15 timmar i veckan betalar du avgift för den tiden so
 
 #### Avgift för fritidshem
 
-**OBS! Preliminära kostnader.**
-
-- **Barn 1:** 2 procent av inkomsten, dock högst 1 031 kronor per månad
-- **Barn 2:** 1 procent av inkomsten, dock högst 516 kronor per månad
-- **Barn 3:** 1 procent av inkomsten, dock högst 516 kronor per månad
+- **Barn 1:** 2 procent av inkomsten, dock högst 1 078 kronor per månad
+- **Barn 2:** 1 procent av inkomsten, dock högst 539 kronor per månad
+- **Barn 3:** 1 procent av inkomsten, dock högst 539 kronor per månad
 - **Barn 4:** ingen avgift

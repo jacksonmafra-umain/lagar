@@ -1217,7 +1217,7 @@
       {
         "name": "Österåker",
         "status": "partial",
-        "documents": 21,
+        "documents": 22,
         "url": "https://www.osteraker.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/246",
         "description": null,
@@ -1327,7 +1327,7 @@
       {
         "name": "Nykvarn",
         "status": "partial",
-        "documents": 16,
+        "documents": 18,
         "url": "https://www.nykvarn.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/256",
         "description": null,
@@ -1415,7 +1415,7 @@
       {
         "name": "Solna",
         "status": "partial",
-        "documents": 5,
+        "documents": 7,
         "url": "https://www.solna.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/264",
         "description": null,
@@ -1426,7 +1426,7 @@
       {
         "name": "Lidingö",
         "status": "partial",
-        "documents": 18,
+        "documents": 19,
         "url": "https://www.lidingo.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/265",
         "description": null,
@@ -1613,7 +1613,7 @@
       {
         "name": "Flen",
         "status": "partial",
-        "documents": 29,
+        "documents": 30,
         "url": "https://flen.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/283",
         "description": null,
@@ -1767,7 +1767,7 @@
       {
         "name": "Söderköping",
         "status": "partial",
-        "documents": 9,
+        "documents": 10,
         "url": "https://www.soderkoping.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/297",
         "description": null,
@@ -2229,7 +2229,7 @@
       {
         "name": "Sölvesborg",
         "status": "partial",
-        "documents": 29,
+        "documents": 34,
         "url": "https://www.solvesborg.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/339",
         "description": null,
@@ -2317,7 +2317,7 @@
       {
         "name": "Kävlinge",
         "status": "partial",
-        "documents": 23,
+        "documents": 25,
         "url": "https://www.kavlinge.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/347",
         "description": null,
@@ -2471,11 +2471,11 @@
       {
         "name": "Malmö",
         "status": "partial",
-        "documents": 14,
+        "documents": 15,
         "url": "https://www.malmo.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/361",
         "description": null,
-        "note": "14 documents not fetched: robots.txt disallows the document URL",
+        "note": "15 documents not fetched: robots.txt disallows the document URL",
         "code": "1280",
         "county": "Skåne län"
       },
@@ -2559,7 +2559,7 @@
       {
         "name": "Kristianstad",
         "status": "partial",
-        "documents": 28,
+        "documents": 30,
         "url": "https://www.kristianstad.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/369",
         "description": null,
@@ -2702,7 +2702,7 @@
       {
         "name": "Stenungsund",
         "status": "partial",
-        "documents": 42,
+        "documents": 45,
         "url": "https://www.stenungsund.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/382",
         "description": null,
@@ -2834,7 +2834,7 @@
       {
         "name": "Grästorp",
         "status": "partial",
-        "documents": 17,
+        "documents": 18,
         "url": "https://www.grastorp.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/394",
         "description": null,
@@ -3010,7 +3010,7 @@
       {
         "name": "Mölndal",
         "status": "partial",
-        "documents": 23,
+        "documents": 24,
         "url": "https://www.molndal.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/410",
         "description": null,
@@ -3054,7 +3054,7 @@
       {
         "name": "Strömstad",
         "status": "partial",
-        "documents": 28,
+        "documents": 34,
         "url": "https://www.stromstad.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/414",
         "description": null,
@@ -3538,7 +3538,7 @@
       {
         "name": "Kungsör",
         "status": "partial",
-        "documents": 40,
+        "documents": 41,
         "url": "https://www.kungsor.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/458",
         "description": null,
@@ -3582,7 +3582,7 @@
       {
         "name": "Sala",
         "status": "partial",
-        "documents": 30,
+        "documents": 31,
         "url": "https://www.sala.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/462",
         "description": null,
@@ -3714,7 +3714,7 @@
       {
         "name": "Mora",
         "status": "partial",
-        "documents": 28,
+        "documents": 29,
         "url": "https://morakommun.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/474",
         "description": null,
@@ -3890,7 +3890,7 @@
       {
         "name": "Hudiksvall",
         "status": "partial",
-        "documents": 29,
+        "documents": 31,
         "url": "https://www.hudiksvall.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/490",
         "description": null,
@@ -4341,7 +4341,7 @@
       {
         "name": "Piteå",
         "status": "partial",
-        "documents": 58,
+        "documents": 59,
         "url": "https://www.pitea.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/531",
         "description": null,

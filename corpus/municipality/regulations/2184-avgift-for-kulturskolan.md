@@ -15,8 +15,8 @@ eli: null
 language: "sv"
 authoritative: false
 source: "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Avgift-for-Kulturskolan.html"
-source_sha256: "92134ee7e327e4649ec208800748e5327075e9c45b13ff6e9a32b24b01e0aa66"
-fetched_at: "2026-10-30T20:32:26Z"
+source_sha256: "14e0cf46387dab6ce3ad974e6fa3c208707739a95e9bd3106be132418e91a577"
+fetched_at: "2026-12-02T00:24:06Z"
 issuer: "Hudiksvalls kommun"
 region_code: "21"
 municipality_code: "2184"
@@ -41,12 +41,12 @@ Kulturskolan har inga terminsavgifter för barn och ungdomar skrivna i Hudiksval
 
 #### Hyra av instrument
 
-- Kostnad för hyra av instrument läsåret 2025/2026: 365 kronor per termin
 - Kostnad för hyra av instrument läsåret 2026/2027: 375 kronor per termin
+- Kostnad för hyra av instrument läsåret 2027/2028: 385 kronor per termin.
 
 #### Elev från annan kommun
 
 För elever som är folkbokförda i annan kommun och som vill delta i vår verksamhet kostar det:
 
-- Kostnad per termin läsåret 2025/2026: 2 875 kronor
 - Kostnad per termin läsåret 2026/2027: 2 965 kronor
+- Kostnad per termin läsåret 2027/2028: 3 055 kronor.

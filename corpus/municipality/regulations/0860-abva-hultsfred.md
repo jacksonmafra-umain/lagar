@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.hultsfred.se/files/2024/12/ABVA-Hultsfred-2021-06-21.pdf"
 source_sha256: "2ef480d12b656688432b209fa3d60ff536a0d2743102a96ae61bc871887b33ef"
-fetched_at: "2026-11-17T14:37:59Z"
+fetched_at: "2026-12-02T00:03:44Z"
 issuer: "Hultsfreds kommun"
 region_code: "08"
 municipality_code: "0860"
@@ -44,7 +44,7 @@ Reviderad ABVA antogs av kommunfullmäktige i Hultsfred 2021-06 21.
 
 - Tillhör: Bo & bygga | Företagare | Invånare | Taxor & avgifter | Vatten & avlopp
 - Visa bara: Styrdokument
-- Sidansvarig: katarinawestrin
+- Sidansvarig: Katarina Dahlgren
 - Granskad: 17 december, 2024
 - Direktlänk: https://www.hultsfred.se/artikel/abva-hultsfred/
 
@@ -100,6 +100,7 @@ Reviderad ABVA antogs av kommunfullmäktige i Hultsfred 2021-06 21.
 - Hultsfreds gymnasium
 - Hultsfred Lärcenter
 - jobbaihultsfred.se
+- Svenskt Rockarkiv
 - Tillgänglighetsguide
 - Visithultsfred
 

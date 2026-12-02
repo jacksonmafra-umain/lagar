@@ -1244,7 +1244,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/246",
         "collection": "Österåkers författningssamling (ÖFS)",
         "status": "partial",
-        "documents": 21,
+        "documents": 22,
         "note": null
       },
       {
@@ -1344,7 +1344,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/256",
         "collection": "Författningssamling",
         "status": "partial",
-        "documents": 16,
+        "documents": 18,
         "note": null
       },
       {
@@ -1424,7 +1424,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/264",
         "collection": "Kommunala föreskrifter och styrdokument",
         "status": "partial",
-        "documents": 5,
+        "documents": 7,
         "note": null
       },
       {
@@ -1434,7 +1434,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/265",
         "collection": "Lidingö stads författningssamling",
         "status": "partial",
-        "documents": 18,
+        "documents": 19,
         "note": null
       },
       {
@@ -1604,7 +1604,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/283",
         "collection": "Flen kommuns författningssamling",
         "status": "partial",
-        "documents": 29,
+        "documents": 30,
         "note": null
       },
       {
@@ -1744,7 +1744,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/297",
         "collection": "Styrande dokument",
         "status": "partial",
-        "documents": 9,
+        "documents": 10,
         "note": null
       },
       {
@@ -2164,7 +2164,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/339",
         "collection": "Författningssamling",
         "status": "partial",
-        "documents": 29,
+        "documents": 34,
         "note": null
       },
       {
@@ -2244,7 +2244,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/347",
         "collection": "Kävlinge kommuns författningssamling",
         "status": "partial",
-        "documents": 23,
+        "documents": 25,
         "note": null
       },
       {
@@ -2384,8 +2384,8 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/361",
         "collection": "Malmö stads författningssamling",
         "status": "partial",
-        "documents": 14,
-        "note": "14 documents not fetched: robots.txt disallows the document URL"
+        "documents": 15,
+        "note": "15 documents not fetched: robots.txt disallows the document URL"
       },
       {
         "code": "1281",
@@ -2464,7 +2464,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/369",
         "collection": "Kristianstads kommuns författningssamling",
         "status": "partial",
-        "documents": 28,
+        "documents": 30,
         "note": null
       },
       {
@@ -2594,7 +2594,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/382",
         "collection": "Stenungsunds kommuns författningssamling",
         "status": "partial",
-        "documents": 42,
+        "documents": 45,
         "note": null
       },
       {
@@ -2714,7 +2714,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/394",
         "collection": "Grästorps kommuns styrande dokument",
         "status": "partial",
-        "documents": 17,
+        "documents": 18,
         "note": null
       },
       {
@@ -2874,7 +2874,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/410",
         "collection": "Mölndals stads författningssamling",
         "status": "partial",
-        "documents": 23,
+        "documents": 24,
         "note": null
       },
       {
@@ -2914,7 +2914,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/414",
         "collection": "Strömstads kommuns författningssamling",
         "status": "partial",
-        "documents": 28,
+        "documents": 34,
         "note": null
       },
       {
@@ -3354,7 +3354,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/458",
         "collection": "Kungsörs kommuns författningssamling",
         "status": "partial",
-        "documents": 40,
+        "documents": 41,
         "note": null
       },
       {
@@ -3394,7 +3394,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/462",
         "collection": "Sala kommuns kommunala författningssamling (styrdokument)",
         "status": "partial",
-        "documents": 30,
+        "documents": 31,
         "note": null
       },
       {
@@ -3514,7 +3514,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/474",
         "collection": "Mora kommuns författningssamling",
         "status": "partial",
-        "documents": 28,
+        "documents": 29,
         "note": null
       },
       {
@@ -3674,7 +3674,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/490",
         "collection": "Författningssamling - Styrdokument",
         "status": "partial",
-        "documents": 29,
+        "documents": 31,
         "note": null
       },
       {
@@ -4084,7 +4084,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/531",
         "collection": "Piteå kommuns styrande dokument: kommunal föreskrift och taxa",
         "status": "partial",
-        "documents": 58,
+        "documents": 59,
         "note": null
       },
       {
