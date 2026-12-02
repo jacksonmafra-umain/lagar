@@ -15,8 +15,8 @@ eli: null
 language: "sv"
 authoritative: false
 source: "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Taxor-for-Mulle-Meck.html"
-source_sha256: "9b9b130a913615c11aaf841d09cc29f9056aebf6b54b6d93913dd1599d881ab4"
-fetched_at: "2026-10-30T20:32:41Z"
+source_sha256: "2c9b4066831d96811472f2c20c4d8175d7259e72e7de2b3c3740936b39899736"
+fetched_at: "2026-12-02T00:24:25Z"
 issuer: "Hudiksvalls kommun"
 region_code: "21"
 municipality_code: "2184"
@@ -119,3 +119,86 @@ Hållbart kalas, max 10 barn
 Extra per barn hållbart kalas, från 11 barn
 
 150 kronor per barn
+
+#### Avgifter Mulle Meck 2027
+
+##### Entréavgift
+
+Entréavgift
+
+**Vem?**
+
+**Pris**
+
+Barn 2-12 år
+
+90 kronor
+
+Vuxna från 13 år
+
+50 kronor
+
+Gruppbokning 5 - 25 peroner\
+(ej ordinarie öppettider)
+
+640 kronor
+
+##### Entréavgift sommar
+
+Entréavgift sommar
+
+**Vem?**
+
+**Pris**
+
+Barn 2-12 år
+
+120 kronor
+
+Vuxna från 13 år
+
+80 kronor
+
+##### Årskort
+
+Årskort
+
+**Vem?**
+
+**Pris**
+
+Barn 2-12 år
+
+955 kronor
+
+Familj 2 barn
+
+1 540 kronor
+
+Familj 3 barn
+
+2 020 kronor
+
+##### Övriga taxor
+
+Övriga taxor
+
+**Vad?**
+
+**Pris**
+
+Kalas 2 timmar, max 10 barn
+
+2 285 kronor
+
+Extra per barn, från 11 barn
+
+100 kronor per barn
+
+Hållbart kalas, max 10 barn
+
+2 870 kronor
+
+Extra per barn hållbart kalas, från 11 barn
+
+155 kronor per barn

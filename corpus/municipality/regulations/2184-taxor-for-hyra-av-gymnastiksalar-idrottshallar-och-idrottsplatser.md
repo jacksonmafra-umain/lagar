@@ -15,8 +15,8 @@ eli: null
 language: "sv"
 authoritative: false
 source: "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Taxor-for-hyra-av-gymnastiksalar-idrottshallar-och-idrottsplatser.html"
-source_sha256: "e5be2ec2427180ec8862700b2d0fa0929f642316d550db49996ab1a8fbfadfe7"
-fetched_at: "2026-10-30T20:32:34Z"
+source_sha256: "9fd38b974b8a73adc5083d492c21a9cccca845f2fbb68d3d199d6c5785c64a48"
+fetched_at: "2026-12-02T00:24:15Z"
 issuer: "Hudiksvalls kommun"
 region_code: "21"
 municipality_code: "2184"
@@ -36,6 +36,12 @@ Texten är hämtad från kommunens webbsida.
 ### Taxor för hyra av gymnastiksalar, idrottshallar och idrottsplatser
 
 Här hittar du taxor för hyra av kommunens gymnastiksalar och idrottshallar.
+
+#### Nya taxor från årsskiftet
+
+Taxorna på denna sida gäller för år 2026. Taxorna för år 2027 hittar du på en egen sida:
+
+Taxor för hyra av gymnastiksalar, idrottshallar och idrottsplatser 2027
 
 Taxor och avgifter i dessa tabeller är subventionerade och berättigar inte till hyresbidrag.
 

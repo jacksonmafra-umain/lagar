@@ -15,8 +15,8 @@ eli: null
 language: "sv"
 authoritative: false
 source: "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Taxor-for-hyra-av-fritidsgardarna.html"
-source_sha256: "1f6da0ae5a05083e843438737873b9430ff8a2590d0b7864f0009b2feed70f00"
-fetched_at: "2026-10-30T20:32:33Z"
+source_sha256: "cdcd6f515d1ed24abbe992059b44139eaa2a8b4949f67159f49194c02572edab"
+fetched_at: "2026-12-02T00:24:13Z"
 issuer: "Hudiksvalls kommun"
 region_code: "21"
 municipality_code: "2184"
@@ -192,3 +192,159 @@ Organisationer
 Övriga
 
 1020 kronor
+
+#### Hyra av fritidsgårdarna 2027
+
+##### Hudiksvalls fritidsgård
+
+Hyra halvdag
+
+**För vem?**
+
+**Taxa för halvdag**
+
+Föreningar
+
+535 kronor
+
+Organisationer
+
+535 kronor
+
+Övriga
+
+1050 kronor
+
+Hyra heldag
+
+**För vem?**
+
+**Taxa för heldag**
+
+Föreningar
+
+785 kronor
+
+Organisationer
+
+785 kronor
+
+Övriga
+
+1 570 kronor
+
+Hudiksvalls kommuns verksamheter kan boka konferensrummet utan kostnad.
+
+##### Delsbos fritidsgård
+
+Hyra halvdag
+
+**För vem?**
+
+**Taxa för halvdag**
+
+Föreningar
+
+330 kronor
+
+Organisationer
+
+330 kronor
+
+Övriga
+
+515 kronor
+
+Hyra heldag
+
+**För vem?**
+
+**Taxa för heldag**
+
+Föreningar
+
+655 kronor
+
+Organisationer
+
+655 kronor
+
+Övriga
+
+1050 kronor
+
+##### Forsas fritidsgård
+
+Hyra halvdag
+
+**För vem?**
+
+**Taxa för halvdag**
+
+Föreningar
+
+330 kronor
+
+Organisationer
+
+330 kronor
+
+Övriga
+
+515 kronor
+
+Hyra heldag
+
+**För vem?**
+
+**Taxa för heldag**
+
+Föreningar
+
+655 kronor
+
+Organisationer
+
+655 kronor
+
+Övriga
+
+1050 kronor
+
+##### Iggesunds fritidsgård
+
+Hyra halvdag
+
+**För vem?**
+
+**Taxa för halvdag**
+
+Föreningar
+
+330 kronor
+
+Organisationer
+
+330 kronor
+
+Övriga
+
+515 kronor
+
+Hyra heldag
+
+**För vem?**
+
+**Taxa för heldag**
+
+Föreningar
+
+655 kronor
+
+Organisationer
+
+655 kronor
+
+Övriga
+
+1050 kronor

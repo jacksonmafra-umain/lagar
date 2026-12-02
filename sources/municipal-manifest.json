@@ -721,6 +721,16 @@
       "url": "https://www.osteraker.se/download/18.40523b741958b6adf74459/1742304122936/Kommunala%20f%C3%B6reskrifter%20f%C3%B6r%20VA-anl%C3%A4ggningen%20-%20%C3%96FS%202025-10.pdf"
     },
     {
+      "bytes": 149376,
+      "content_type": "application/pdf",
+      "id": "0117-18-44fe6fa019e40e754cd18b63",
+      "municipality_code": "0117",
+      "retrieved_at": "2026-12-01T23:50:18Z",
+      "sha256": "409d9e114c7e3a4d0d5a58c72b45d140c22e38fd8df8aecf903cb7c1ef198b3e",
+      "text": "pdf",
+      "url": "https://www.osteraker.se/download/18.44fe6fa019e40e754cd18b63/1795630098913/Avgiftstaxa%20f%C3%B6r%20kopia%20eller%20avskrift%20av%20allm%C3%A4n%20handling%20i%20%C3%96ster%C3%A5kers%20kommun%20-%20%C3%96FS%202026-15.pdf"
+    },
+    {
       "bytes": 195017,
       "content_type": "application/pdf",
       "id": "0117-18-44fe6fa019e40e754cd886b",
@@ -2781,6 +2791,16 @@
       "url": "https://nykvarn.se/download/18.15e91c5519b2bf003bc94df8/1767365102234/Bygglovstaxa%202026,%20antagen%202025-10-09.pdf"
     },
     {
+      "bytes": 337134,
+      "content_type": "application/pdf",
+      "id": "0140-18-1d4b9fc01a1f874eeb133de8",
+      "municipality_code": "0140",
+      "retrieved_at": "2026-12-01T23:50:54Z",
+      "sha256": "93d5202815e754ca69debd11fed016af854cd1016048a2db726a207c7903ee26",
+      "text": "pdf",
+      "url": "https://nykvarn.se/download/18.1d4b9fc01a1f874eeb133de8/1795608821575/Avfallstaxa%202027.pdf"
+    },
+    {
       "bytes": 230526,
       "content_type": "application/pdf",
       "id": "0140-18-1d8ef3371869770dc86463f5",
@@ -2819,6 +2839,16 @@
       "sha256": "c84d200b2fd904f3337485594126b37ad0aca75c505a8fc3421f2b85ce45077d",
       "text": "pdf",
       "url": "https://nykvarn.se/download/18.2833916c18358dc64912fc/1663664598201/Allm%C3%A4nna%20best%C3%A4mmelser%20f%C3%B6r%20VA%20Nykvarns%20kommun%202008.pdf"
+    },
+    {
+      "bytes": 346818,
+      "content_type": "application/pdf",
+      "id": "0140-18-494239e71a1f885dab434851",
+      "municipality_code": "0140",
+      "retrieved_at": "2026-12-01T23:50:56Z",
+      "sha256": "4bc9f572384ea085bd549c44c7149a6f551f3081cf927d44712fb6793b031b73",
+      "text": "pdf",
+      "url": "https://nykvarn.se/download/18.494239e71a1f885dab434851/1795609764396/Taxa%20f%C3%B6r%20allm%C3%A4nna%20vatten-%20och%20avloppsanl%C3%A4ggningar%202027.pdf"
     },
     {
       "bytes": 161139,
@@ -4211,6 +4241,16 @@
       "url": "https://www.solna.se/download/18.2e6c744719bfda50dc11011b/1773154147019/Lokala%20f%C3%B6reskrifter%20f%C3%B6r%20att%20skydda%20m%C3%A4nniskors%20h%C3%A4lsa%20och%20milj%C3%B6n.pdf"
     },
     {
+      "bytes": 88397,
+      "content_type": "application/pdf",
+      "id": "0184-18-5dda784b16d6ccd6b03173f2",
+      "municipality_code": "0184",
+      "retrieved_at": "2026-12-01T23:51:19Z",
+      "sha256": "e22d87f849482f15345694cc938bb109254e0ab50b9e69cb803da774bc758012",
+      "text": "pdf",
+      "url": "https://www.solna.se/download/18.5dda784b16d6ccd6b03173f2/1595844502336/Lokala%20milj%C3%B6%20och%20h%C3%A4lsoskyddsf%C3%B6reskrifter.pdf"
+    },
+    {
       "bytes": 51734,
       "content_type": "application/pdf",
       "id": "0184-18-5dda784b16d6ccd6b03173f5",
@@ -4235,10 +4275,20 @@
       "content_type": "application/pdf",
       "id": "0184-18-d0f0f45191975c9554e9203",
       "municipality_code": "0184",
-      "retrieved_at": "2026-10-30T08:38:13Z",
+      "retrieved_at": "2026-12-01T23:51:23Z",
       "sha256": "be764edf17185d82d653f33c36edd0faa74ce5f713cb8a6a4cdb69e13394e6cc",
       "text": "pdf",
-      "url": "https://www.solna.se/download/18.d0f0f45191975c9554e9203/1748600431083/Solna%20stads%20lokala%20ordningsf%C3%B6reskrifter.pdf"
+      "url": "https://www.solna.se/download/18.d0f0f45191975c9554e9203/1748600431083/Lokala%20ordningsf%C3%B6reskrifter.pdf"
+    },
+    {
+      "bytes": 308857,
+      "content_type": "application/pdf",
+      "id": "0184-18-d9806f18c8ab53946411ac",
+      "municipality_code": "0184",
+      "retrieved_at": "2026-12-01T23:51:18Z",
+      "sha256": "fce3c5a13c65ce882e6d9935c5a0e51235d5f584c4cf997ff12382e33bba4e9e",
+      "text": "pdf",
+      "url": "https://www.solna.se/download/18.d9806f18c8ab53946411ac/1745844643707/Lokala%20avfallsf%C3%B6reskrifter.pdf"
     },
     {
       "bytes": 396060,
@@ -4289,6 +4339,16 @@
       "sha256": "0b0347eecf81dc9ad97e9a6d295a95354c008ba0f5c308f6209eb6b8bbd795e5",
       "text": "pdf",
       "url": "https://docweb.evolution.lidingo.se/api/download/444f66a9-93ef-492c-8ae5-4eb5dfc78e33/ae3b3c3e-1143-40c2-8c84-36e800ef4845"
+    },
+    {
+      "bytes": 132175,
+      "content_type": "application/pdf",
+      "id": "0186-512b9697-0456-40a3-877e-cb949e348003",
+      "municipality_code": "0186",
+      "retrieved_at": "2026-12-01T23:51:39Z",
+      "sha256": "5e2a1b3fc61f2be386ba4418d316e654b56c0d63199406ac5f28ac98ceb2a8ca",
+      "text": "pdf",
+      "url": "https://docweb.evolution.lidingo.se/api/download/512b9697-0456-40a3-877e-cb949e348003/ae3b3c3e-1143-40c2-8c84-36e800ef4845"
     },
     {
       "bytes": 268248,
@@ -5991,14 +6051,14 @@
       "url": "https://www.heby.se/download/18.6807c775188bdd453dc9d379/1793190693194/HebyFS%20202314%20Taxa%20f%C3%B6r%20Heby%20kommuns%20offentliga%20kontoroll%20inom%20livsmedels%20och%20foderlagstiftningen.pdf"
     },
     {
-      "bytes": 89144,
+      "bytes": 94698,
       "content_type": "application/pdf",
       "id": "0331-18-6a953b7e17dc20ff91a9d7c",
       "municipality_code": "0331",
-      "retrieved_at": "2026-11-17T14:25:27Z",
-      "sha256": "b27b027aaa7a35726820171ec7e08ed6f9a95652e99c2998f812fc46ac6dea76",
+      "retrieved_at": "2026-12-01T23:52:14Z",
+      "sha256": "f7a7e4080b321ea65f0ad49e1b2783ea07a6032aae1addaff4561641d368cef7",
       "text": "pdf",
-      "url": "https://www.heby.se/download/18.6a953b7e17dc20ff91a9d7c/1793868185429/hebyfs-2018-08-taxa-for-tillsyn-av-brandskydd-enligt-lso.pdf"
+      "url": "https://www.heby.se/download/18.6a953b7e17dc20ff91a9d7c/1795708253460/hebyfs-2018-08-taxa-for-tillsyn-av-brandskydd-enligt-lso.pdf"
     },
     {
       "bytes": 325830,
@@ -6051,44 +6111,44 @@
       "url": "https://www.heby.se/download/18.6a953b7e17dc20ff91a9d98/1794989986484/taxa-och-vite-for-gravtillstand-samt-trafikanordningsplan%20(1).pdf"
     },
     {
-      "bytes": 218354,
+      "bytes": 350353,
       "content_type": "application/pdf",
       "id": "0331-18-6a953b7e17dc20ff91a9da1",
       "municipality_code": "0331",
-      "retrieved_at": "2026-10-30T08:40:37Z",
-      "sha256": "857d6e1c20f7420234949a411f5048bb49bbc3cfa63624a046c4cb6bd9514d9c",
+      "retrieved_at": "2026-12-01T23:52:13Z",
+      "sha256": "ddb8765b79f9c627a7d88313c2bd578fee71231ff8e18abbfd0c89c51448f214",
       "text": "pdf",
-      "url": "https://www.heby.se/download/18.6a953b7e17dc20ff91a9da1/1768567726669/va-taxa-2015.pdf"
+      "url": "https://www.heby.se/download/18.6a953b7e17dc20ff91a9da1/1795767168006/va-taxa-2015.pdf"
     },
     {
-      "bytes": 1195039,
+      "bytes": 1235041,
       "content_type": "application/pdf",
       "id": "0331-18-6a953b7e17dc20ff91a9f82",
       "municipality_code": "0331",
-      "retrieved_at": "2026-11-17T14:25:45Z",
-      "sha256": "0ab9d1d42f0687f4234d21e46d0e923ec0385882483c863659dd368c0942265b",
+      "retrieved_at": "2026-12-01T23:52:19Z",
+      "sha256": "e67717b5934c3b043c81574f87f193b0ced861d84b98a8f4a32b1c7bfdca5afe",
       "text": "pdf",
-      "url": "https://www.heby.se/download/18.6a953b7e17dc20ff91a9f82/1793798379378/foreskrifter-for-avfallshantering.pdf"
+      "url": "https://www.heby.se/download/18.6a953b7e17dc20ff91a9f82/1795701531840/foreskrifter-for-avfallshantering.pdf"
     },
     {
-      "bytes": 541951,
+      "bytes": 561122,
       "content_type": "application/pdf",
       "id": "0331-18-6a953b7e17dc20ff91a9f83",
       "municipality_code": "0331",
-      "retrieved_at": "2026-11-17T14:25:49Z",
-      "sha256": "8a4903a44ad94ab86373bd136a55ef22da7cd271460be280ad35929b95be9839",
+      "retrieved_at": "2026-12-01T23:52:21Z",
+      "sha256": "9d9ee2a6756fa99e30ba35a25a724ef7115b9752e00aecb8a591bcb9347971ba",
       "text": "pdf",
-      "url": "https://www.heby.se/download/18.6a953b7e17dc20ff91a9f83/1793798655364/foreskrifter-om-forbud-mot-att-vistas-pa-vissa-platser.pdf"
+      "url": "https://www.heby.se/download/18.6a953b7e17dc20ff91a9f83/1795701574318/foreskrifter-om-forbud-mot-att-vistas-pa-vissa-platser.pdf"
     },
     {
-      "bytes": 467699,
+      "bytes": 479551,
       "content_type": "application/pdf",
       "id": "0331-18-6a953b7e17dc20ff91a9f84",
       "municipality_code": "0331",
-      "retrieved_at": "2026-11-17T14:25:52Z",
-      "sha256": "15f6477032c5e7e75feddd1cd813595014eaaf43f0d9a8d4f6b4de18fbb8f43f",
+      "retrieved_at": "2026-12-01T23:52:25Z",
+      "sha256": "899ad9db6e924aab73064718080539516cfea6cbac4448f81c520fe48307b3a5",
       "text": "pdf",
-      "url": "https://www.heby.se/download/18.6a953b7e17dc20ff91a9f84/1793798733136/foreskrifter-om-forbud-och-restriktioner-mot-eldning-utomhus-i-heby-kommun.pdf"
+      "url": "https://www.heby.se/download/18.6a953b7e17dc20ff91a9f84/1795706535136/foreskrifter-om-forbud-och-restriktioner-mot-eldning-utomhus-i-heby-kommun.pdf"
     },
     {
       "bytes": 374542,
@@ -6121,14 +6181,14 @@
       "url": "https://www.heby.se/download/18.7c6bbead185a8a9afe3224f9/1737019960110/Bilaga%20Taxor%20och%20avgifter%202025.pdf"
     },
     {
-      "bytes": 787220,
+      "bytes": 855419,
       "content_type": "application/pdf",
       "id": "0331-18-7dd46bba1944281166c94cd9",
       "municipality_code": "0331",
-      "retrieved_at": "2026-10-30T08:40:57Z",
-      "sha256": "a61a08f100b73504a94c4b7618986917828f8d6e9f692590a72cef4e1b6bd712",
+      "retrieved_at": "2026-12-01T23:52:28Z",
+      "sha256": "dfae0fc932cc90e5ede71faa581dae84716c71cbd4e33cc5015b25265120f147",
       "text": "pdf",
-      "url": "https://www.heby.se/download/18.7dd46bba1944281166c94cd9/1736759034398/KS-HebyFS202501%20F%C3%B6reskrifter%20g%C3%A4llande%20t%C3%B6mning%20av%20enskilda%20avlopp.pdf"
+      "url": "https://www.heby.se/download/18.7dd46bba1944281166c94cd9/1795762163490/KS-HebyFS202501%20F%C3%B6reskrifter%20g%C3%A4llande%20t%C3%B6mning%20av%20enskilda%20avlopp.pdf"
     },
     {
       "bytes": 1044218,
@@ -8487,6 +8547,16 @@
       "sha256": "750ed849cd71fb7a842aa77fd3ab733c25a89e88f6393d1cc1bdc263a34e5e88",
       "text": "pdf",
       "url": "https://www.oxelosund.se/download/18.7577ce719b3551ea5ed99cf/1768297018065/Taxa%20f%C3%B6rskola%20och%20skolbarnsomsorg%202026.pdf"
+    },
+    {
+      "bytes": 220121,
+      "content_type": "application/pdf",
+      "id": "0482-18-1135c3bb1a217f9cc9f26cca",
+      "municipality_code": "0482",
+      "retrieved_at": "2026-12-02T00:00:20Z",
+      "sha256": "6b6932e21d83cda3b738f2daad44d230795c143e82870d3557d0157501ec43a2",
+      "text": "pdf",
+      "url": "https://flen.se/download/18.1135c3bb1a217f9cc9f26cca/1796134034944/Avgifter%20och%20regler%20inom%20biblioteksverksamheten%20i%20Flens%20kommun.pdf"
     },
     {
       "bytes": 138096,
@@ -10987,6 +11057,16 @@
       "sha256": "f5c919456f5ad7e68d2ccb20fdc1783fe5324d5b718af0d4c52e224af4a11be9",
       "text": "pdf",
       "url": "https://www.soderkoping.se/globalassets/documents/06-kommun-och-politik/06-styrande-dokument/lokala-ordningsforeskrifter.pdf"
+    },
+    {
+      "bytes": 7399762,
+      "content_type": "application/pdf",
+      "id": "0582-lokala-ordningsforeskrifter-2026-12-01-med-kartor",
+      "municipality_code": "0582",
+      "retrieved_at": "2026-12-02T00:01:07Z",
+      "sha256": "317a31771e8127be6c76fe0ebc8510026548107d97ca49bc46b0fd4fab57b535",
+      "text": "pdf",
+      "url": "https://www.soderkoping.se/globalassets/documents/06-kommun-och-politik/06-styrande-dokument/foreskrifter/lokala-ordningsforeskrifter-2026-12-01-med-kartor.pdf"
     },
     {
       "bytes": 192989,
@@ -16493,6 +16573,36 @@
       "url": "https://solvesborg.se/download/18.332e8dae1a0ad99783b13178/1790585409140/FFS%207.20%20Priser%20vid%20f%C3%B6rs%C3%A4ljning%20av%20kommunala%20sm%C3%A5hustomter%20%20tomter%20f%C3%B6r%20flerfamiljsbost%C3%A4der%20och%20f%C3%B6retagsmark.pdf"
     },
     {
+      "bytes": 137124,
+      "content_type": "application/pdf",
+      "id": "1083-18-354875b51a22ba33db91b8f",
+      "municipality_code": "1083",
+      "retrieved_at": "2026-12-02T00:04:41Z",
+      "sha256": "da83a531a1998605f77aee9d2eae62d4c0bab952ed81be335bbc3a6a24a68e80",
+      "text": "pdf",
+      "url": "https://solvesborg.se/download/18.354875b51a22ba33db91b8f/1796118794592/FFS%207.33%20Taxa%20f%C3%B6r%20sotning%20och%20brandskyddskontroll%20251001.pdf"
+    },
+    {
+      "bytes": 126586,
+      "content_type": "application/pdf",
+      "id": "1083-18-354875b51a22ba33db91b90",
+      "municipality_code": "1083",
+      "retrieved_at": "2026-12-02T00:04:42Z",
+      "sha256": "d5894ce13bd9aca94cef807a4eebf021245159f0f6925d82a71b6b4b0587a0f3",
+      "text": "pdf",
+      "url": "https://solvesborg.se/download/18.354875b51a22ba33db91b90/1796118794619/FFS%207.36%20Taxa%20f%C3%B6r%20administrativ%20avgift%20inom%20Barn-%20och%20utbildningsn%C3%A4mndens%20verksamheter.pdf"
+    },
+    {
+      "bytes": 119970,
+      "content_type": "application/pdf",
+      "id": "1083-18-358d89401a1f8547f469f01",
+      "municipality_code": "1083",
+      "retrieved_at": "2026-12-02T00:04:39Z",
+      "sha256": "d55d442dcc8f13aabe6a7d35cffca29626a5844e14ae5a7ad3bbdb74f0c600be",
+      "text": "pdf",
+      "url": "https://solvesborg.se/download/18.358d89401a1f8547f469f01/1795676689941/FFS%207.27%20Taxa%20f%C3%B6r%20uthyrn%20av%20smtr-rum.pdf"
+    },
+    {
       "bytes": 517014,
       "content_type": "application/pdf",
       "id": "1083-18-38d993d618d548fa2fb1427c",
@@ -16513,6 +16623,16 @@
       "url": "https://solvesborg.se/download/18.3de8938e167c696d4f831793/1546265979195/FFS%207.1%20Kopierings-%20och%20utskriftstaxa.pdf"
     },
     {
+      "bytes": 147532,
+      "content_type": "application/pdf",
+      "id": "1083-18-4d95e7d21a217c38d90ab",
+      "municipality_code": "1083",
+      "retrieved_at": "2026-12-02T00:04:37Z",
+      "sha256": "1a5b6f4b7dfc07b08d3bffd537d236d6ad4eb9d3a4df660d145c4bf0a185ff23",
+      "text": "pdf",
+      "url": "https://solvesborg.se/download/18.4d95e7d21a217c38d90ab/1795696009052/FFS%206.5%20F%C3%B6reskrifter%20om%20g%C3%A5ngbanerenh%C3%A5llning%20m%20m.pdf"
+    },
+    {
       "bytes": 169019,
       "content_type": "application/pdf",
       "id": "1083-18-4e18cdf71999e163406978c",
@@ -16531,6 +16651,16 @@
       "sha256": "11a4f3bb8e279b2fdaf6325b50713c07401ed4e4b56350195581ea9dc77dff1e",
       "text": "pdf",
       "url": "https://solvesborg.se/download/18.4e18cdf71999e163406978d/1759412765880/FFS%207.35%20Taxa%20f%C3%B6r%20ans%C3%B6kan%20om%20att%20starta%20frist%C3%A5ende%20skola%20%20f%C3%B6rskola%20%20fritidshem%20eller%20pedagogisk%20omsorg%202025-01-01.pdf"
+    },
+    {
+      "bytes": 141911,
+      "content_type": "application/pdf",
+      "id": "1083-18-54957ccd1a217d75b301887",
+      "municipality_code": "1083",
+      "retrieved_at": "2026-12-02T00:04:38Z",
+      "sha256": "8466e73d481009d4a20d10bab4202d71784171cdc83a5612a04751ad947ed39b",
+      "text": "pdf",
+      "url": "https://solvesborg.se/download/18.54957ccd1a217d75b301887/1795774790532/FFS%207.2%20Taxa%20f%C3%B6r%20allm%C3%A4n%20platsmark,%20offentlig%20plats,%20torgplatser%20med%20mera.pdf"
     },
     {
       "bytes": 1241845,
@@ -17334,10 +17464,10 @@
       "content_type": "application/pdf",
       "id": "1256-72748",
       "municipality_code": "1256",
-      "retrieved_at": "2026-10-30T23:31:00Z",
+      "retrieved_at": "2026-12-02T00:05:28Z",
       "sha256": "963bcc311e1f3a50a6eef6a9779343e31e94e38fabe8d829ea4a88ec81fb43c5",
       "text": "pdf",
-      "url": "https://sok-og.unikom.se/download/document?filename=S0ZTIDUxIC0gVGF4YSBm9nIgc290bmluZywgYnJhbmRza3lkZHNrb250cm9sbCBzYW10IGtvbWJpbmVyYWQga29udHJvbGwgb2NoIHNvdG5pbmcsIDIwMjYtMDUtMjggpyA0MC5wZGY%3D&id=6913"
+      "url": "https://sok-og.unikom.se/download/document?filename=S0ZTIDUxIC0gVGF4YSBm9nIgc290bmluZywgYnJhbmRza3lkZHNrb250cm9sbCBzYW10IGtvbWJpbmVyYWQga29udHJvbGwgb2NoIHNvdG5pbmcgMjAyNi5wZGY%3D&id=7698"
     },
     {
       "bytes": 410601,
@@ -17390,14 +17520,14 @@
       "url": "https://sok-og.unikom.se/download/document?filename=S0ZTIDExIC0gVGF4YSBm9nIgZvZyc2tvbGEgMjAyNi5wZGY%3D&id=6924"
     },
     {
-      "bytes": 955356,
+      "bytes": 1556010,
       "content_type": "application/pdf",
       "id": "1256-72772",
       "municipality_code": "1256",
-      "retrieved_at": "2026-10-30T23:31:10Z",
-      "sha256": "6ae67d7232e4197baf57aa64f5d420234cdaeed1b65ca708c93c8a0de78e17d7",
+      "retrieved_at": "2026-12-02T00:05:29Z",
+      "sha256": "c8fa2946823990d1cee97170781bf244eae14dde0cf071d5fe2c850f23660101",
       "text": "pdf",
-      "url": "https://sok-og.unikom.se/download/document?filename=S0ZTIDgyIC0gVGF4YSBm9nIgVGlsbHN5bnMtIG9jaCB0aWxsc3TlbmRzbuRtbmRlbnMgdmVya3NhbWhldCBpbm9tIG1pbGr2YmFsa2VuIFRUIDIwMjUtMTItMTYgpyA4Mi5wZGY%3D&id=6684"
+      "url": "https://sok-og.unikom.se/download/document?filename=S0ZTIDgyIC0gVGF4YSBm9nIgVGlsbHN5bnMtIG9jaCB0aWxsc3TlbmRzbuRtbmRlbnMgdmVya3NhbWhldCBpbm9tIG1pbGr2YmFsa2VuIDIwMjcucGRm&id=7737"
     },
     {
       "bytes": 154323,
@@ -17758,6 +17888,26 @@
       "sha256": "3a5c7822e1ea23abb7fbbe7545ee059404064ed70e1372e5cb87e8c623982ff0",
       "text": "pdf",
       "url": "https://www.kavlinge.se/download/18.4dadd610186fe64acb63625/1680523388175/Avgifter%20f%C3%B6r%20Kulturskolan.pdf"
+    },
+    {
+      "bytes": 1188936,
+      "content_type": "application/pdf",
+      "id": "1261-18-58bea5691a217d7dc204088",
+      "municipality_code": "1261",
+      "retrieved_at": "2026-12-02T00:05:42Z",
+      "sha256": "c038710dfe1f0f21056084b6ceaeed4f88cc38a5f90f0b92a5cfd31036efb4ae",
+      "text": "pdf",
+      "url": "https://www.kavlinge.se/download/18.58bea5691a217d7dc204088/1796045439684/Avfallsf%C3%B6reskrifter.pdf"
+    },
+    {
+      "bytes": 426423,
+      "content_type": "application/pdf",
+      "id": "1261-18-58bea5691a217d7dc20412a",
+      "municipality_code": "1261",
+      "retrieved_at": "2026-12-02T00:05:45Z",
+      "sha256": "959abb01024cce83d68f97827385b278d73e1cf913bde1aac1f74e62ad2ad79a",
+      "text": "pdf",
+      "url": "https://www.kavlinge.se/download/18.58bea5691a217d7dc20412a/1796047866650/VA-taxa.pdf"
     },
     {
       "bytes": 173340,
@@ -21880,6 +22030,26 @@
       "url": "https://ystad.se/appresource/4.1537f1c6192bd251bfc60c9/12.3433db6019301deaa6b2891/download?file=f0c868bf-1a5b-490a-95a5-f1d395be5e97&folder=59480cc7-75a7-418a-9980-4d82c5f3d4c8"
     },
     {
+      "bytes": 332955,
+      "content_type": "application/pdf",
+      "id": "1290-18-10ca25d81a217e4e1bb31b0f",
+      "municipality_code": "1290",
+      "retrieved_at": "2026-12-02T00:07:52Z",
+      "sha256": "5258aecdc8a487dc91dd70525d7bee8f8a18a3d6954c8e8956278fbc027a1346",
+      "text": "pdf",
+      "url": "https://www.kristianstad.se/download/18.10ca25d81a217e4e1bb31b0f/1796138304815/Parkeringstaxa%20f%C3%B6r%20parkering%20vid%20JA%20Hedlunds%20v%C3%A4g%20%20del%20av%20Kristianstad%20391.pdf"
+    },
+    {
+      "bytes": 1002682,
+      "content_type": "application/pdf",
+      "id": "1290-18-10ca25d81a217e4e1bb31b10",
+      "municipality_code": "1290",
+      "retrieved_at": "2026-12-02T00:07:55Z",
+      "sha256": "aa4a6f6f6bae29ba73a915010f4cf3b811a05b18d9a84c9432241ec11fec48d2",
+      "text": "pdf",
+      "url": "https://www.kristianstad.se/download/18.10ca25d81a217e4e1bb31b10/1796138305132/VA-taxa%20Kristianstads%20kommun%202027.pdf"
+    },
+    {
       "bytes": 846443,
       "content_type": "application/pdf",
       "id": "1290-18-222f5bcb192bd390067b069c",
@@ -25495,6 +25665,36 @@
       "url": "https://www.stenungsund.se/download/18.609907eb19447c43bdb80eea/1781187958314/Bygglovstaxa%202025.pdf"
     },
     {
+      "bytes": 161126,
+      "content_type": "application/pdf",
+      "id": "1415-18-64ab845b1a217c661955273f",
+      "municipality_code": "1415",
+      "retrieved_at": "2026-12-02T00:09:16Z",
+      "sha256": "bce83e2429a39e099cc869f226ae38038abb98c25355db778438ebb30cf6ce77",
+      "text": "pdf",
+      "url": "https://www.stenungsund.se/download/18.64ab845b1a217c661955273f/1796049910048/Taxa%20f%C3%B6r%20pr%C3%B6vning%20och%20tillsyn%20enligt%20alkohollagen%20%20lag%20om%20tobak%20och%20liknande%20produkter%20och%20lag%20om%20tobaksfria%20nikotinprodukter.pdf"
+    },
+    {
+      "bytes": 551421,
+      "content_type": "application/pdf",
+      "id": "1415-18-64ab845b1a217c6619552ccd",
+      "municipality_code": "1415",
+      "retrieved_at": "2026-12-02T00:09:20Z",
+      "sha256": "dbfcb3129dc18024c6645a485a133df1ddeb21a675ba7fc5bf66f1f369bba9ff",
+      "text": "pdf",
+      "url": "https://www.stenungsund.se/download/18.64ab845b1a217c6619552ccd/1796051351881/Lokala%20avfallsf%C3%B6reskrifter%20f%C3%B6r%20Stenungsunds%20kommun,%20fr%C3%A5n%202027-01-01.pdf"
+    },
+    {
+      "bytes": 255252,
+      "content_type": "application/pdf",
+      "id": "1415-18-64ab845b1a217c6619552f72",
+      "municipality_code": "1415",
+      "retrieved_at": "2026-12-02T00:09:17Z",
+      "sha256": "4c9332160ece5139a019c42a9e26fd2ae6d680496c5c53b1996c3ab3dbf09814",
+      "text": "pdf",
+      "url": "https://www.stenungsund.se/download/18.64ab845b1a217c6619552f72/1796051994262/Handl%C3%A4ggning%20av%20avgifter%20-%20Sektor%20socialtj%C3%A4nst.pdf"
+    },
+    {
       "bytes": 458410,
       "content_type": "application/pdf",
       "id": "1415-18-65c67a0c19812a3405e63202",
@@ -25905,14 +26105,14 @@
       "url": "https://www.orust.se/download/18.1c4985fe183bfdb97a25fa/1665396996080/Lokala%20f%C3%B6reskrifter%20f%C3%B6r%20skydd%20av%20grundvattent%C3%A4kter%20p%C3%A5%20Vind%C3%B6n%20inkl%20%20kartbilaga%20-%20regler.pdf"
     },
     {
-      "bytes": 280585,
+      "bytes": 298744,
       "content_type": "application/pdf",
       "id": "1421-18-1c4985fe183bfdb97a2602",
       "municipality_code": "1421",
-      "retrieved_at": "2026-11-17T14:44:16Z",
-      "sha256": "7b809654450c2f25acf47f58e5c3a66526d0bbf7a1e5d8fd025ec082666e6758",
+      "retrieved_at": "2026-12-02T00:09:30Z",
+      "sha256": "f739df8f76166879fcfdb0859787bd40d86dc577c1f3be5e730d8297a8872f79",
       "text": "pdf",
-      "url": "https://www.orust.se/download/18.1c4985fe183bfdb97a2602/1794842348434/Parkering%20-%20taxa.pdf"
+      "url": "https://www.orust.se/download/18.1c4985fe183bfdb97a2602/1795608983179/Parkering%20-%20taxa.pdf"
     },
     {
       "bytes": 24679,
@@ -28307,6 +28507,16 @@
       "sha256": "93ecbb8e85c9328d1588d3804c2c868d58df396d419d446f5dfde51dc33ac7e8",
       "text": "pdf",
       "url": "https://www.grastorp.se/download/18.7012916f1875001995113d7a/1682597514182/Antagen%20maxtaxa%20f%C3%B6r%20%C3%A4ldre%20och%20handikappomsorg%20%20att%20g%C3%A4lla%20fr%C3%A5n%20och%20med%202023-01-01.pdf"
+    },
+    {
+      "bytes": 3763624,
+      "content_type": "application/pdf",
+      "id": "1444-18-71a751441a1c9ca9043ad3b",
+      "municipality_code": "1444",
+      "retrieved_at": "2026-12-02T00:10:06Z",
+      "sha256": "d10f9001084b317f60fe61912761dd8621f43724585587305a58dca26800f900",
+      "text": "ocr",
+      "url": "https://www.grastorp.se/download/18.71a751441a1c9ca9043ad3b/1795679966294/Till%C3%A4mpningsregler%20och%20taxa%202026-2027.pdf"
     },
     {
       "bytes": 672900,
@@ -31674,14 +31884,14 @@
       "url": "https://www.molndal.se/download/18.2b0d235319ac082de3c3ab1/1764666998894/taxa-last-cykelgarage.pdf"
     },
     {
-      "bytes": 375625,
+      "bytes": 364801,
       "content_type": "application/pdf",
       "id": "1481-18-5ba77e9a19a7d80c6e0118e7",
       "municipality_code": "1481",
-      "retrieved_at": "2026-10-30T13:11:13Z",
-      "sha256": "e2ba985c6ad5f0f74a77885eb6ec4e323c08d64d387b8a0d4c5aaa4887c2450c",
+      "retrieved_at": "2026-12-02T00:14:29Z",
+      "sha256": "4d82aef4025f930878e0877024b230b54d1ec015b260ec8f7733cc539ba03bbf",
       "text": "pdf",
-      "url": "https://www.molndal.se/download/18.5ba77e9a19a7d80c6e0118e7/1763991801989/arrendetaxa-antagen.pdf"
+      "url": "https://www.molndal.se/download/18.5ba77e9a19a7d80c6e0118e7/1796140183056/arrendetaxa-antagen.pdf"
     },
     {
       "bytes": 315486,
@@ -31752,6 +31962,16 @@
       "sha256": "00e95343a4615a2b06ede034b9c8f534fd565b6f48924d6c58d129ed638e682e",
       "text": "pdf",
       "url": "https://www.molndal.se/download/18.7607784b19b2bf95883a27/1788970026024/prislista-bn.pdf"
+    },
+    {
+      "bytes": 617407,
+      "content_type": "application/pdf",
+      "id": "1481-18-7a900fdd1a217e1d46317744",
+      "municipality_code": "1481",
+      "retrieved_at": "2026-12-02T00:14:27Z",
+      "sha256": "73e4e534a9b081d46d568882047b6cd3b1ede1a2914ed7bb27dd65bb716b4c7b",
+      "text": "pdf",
+      "url": "https://www.molndal.se/download/18.7a900fdd1a217e1d46317744/1796130215290/renhallningstaxa_2027.pdf"
     },
     {
       "bytes": 483690,
@@ -33064,34 +33284,94 @@
       "url": "https://www.stromstad.se/download/18.54105e1c185ce9037522a37b/1675153235587/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandel,%20(KF%202022-09-08).pdf"
     },
     {
+      "bytes": 1289124,
+      "content_type": "application/pdf",
+      "id": "1486-18-542cca8f1a22bb3f5ee4f5",
+      "municipality_code": "1486",
+      "retrieved_at": "2026-12-02T00:14:42Z",
+      "sha256": "7caccbbcf60bf5d6219b8aa031a73764ed73cbbc42f3aec5ef4d835ef3001c00",
+      "text": "pdf",
+      "url": "https://www.stromstad.se/download/18.542cca8f1a22bb3f5ee4f5/1796043843255/Milj%C3%B6-%20och%20byggn%C3%A4mndens%20taxor%202027%20-%20hela%20dokumentet.pdf"
+    },
+    {
+      "bytes": 871719,
+      "content_type": "application/pdf",
+      "id": "1486-18-542cca8f1a22bb3f5ee4f6",
+      "municipality_code": "1486",
+      "retrieved_at": "2026-12-02T00:14:45Z",
+      "sha256": "f06e296e347954c2203968ce78dc2598410cf79f29484702310827978ce58d61",
+      "text": "pdf",
+      "url": "https://www.stromstad.se/download/18.542cca8f1a22bb3f5ee4f6/1796043876853/Plan-%20och%20bygglov%20inklusive%20kart%20och%20m%C3%A4t%20-%20taxor%202027.pdf"
+    },
+    {
+      "bytes": 614574,
+      "content_type": "application/pdf",
+      "id": "1486-18-542cca8f1a22bb3f5ee4f8",
+      "municipality_code": "1486",
+      "retrieved_at": "2026-12-02T00:14:47Z",
+      "sha256": "c87d458179ee107319f2bb9174762575b5e1666b78de9dff542b9ae42e897a79",
+      "text": "pdf",
+      "url": "https://www.stromstad.se/download/18.542cca8f1a22bb3f5ee4f8/1796043903737/Endast%20kartmaterial%20-%20taxor%202027.pdf"
+    },
+    {
+      "bytes": 636395,
+      "content_type": "application/pdf",
+      "id": "1486-18-542cca8f1a22bb3f5ee4fb",
+      "municipality_code": "1486",
+      "retrieved_at": "2026-12-02T00:14:53Z",
+      "sha256": "6179e78ea51b6553971516c0a168844930beeadf79186e4181cb6d3f17d64189",
+      "text": "pdf",
+      "url": "https://www.stromstad.se/download/18.542cca8f1a22bb3f5ee4fb/1796043928024/Alkohollagen%20-%20taxor%202027.pdf"
+    },
+    {
+      "bytes": 834129,
+      "content_type": "application/pdf",
+      "id": "1486-18-542cca8f1a22bb3f5ee5b7",
+      "municipality_code": "1486",
+      "retrieved_at": "2026-12-02T00:14:59Z",
+      "sha256": "5cea3d2db5dc1bf9193f427cf9e52f7b8cd25680ee945d08839619c6d98a5df9",
+      "text": "pdf",
+      "url": "https://www.stromstad.se/download/18.542cca8f1a22bb3f5ee5b7/1796045679961/R%C3%A4ddningstj%C3%A4nsten%20-%20taxor%202027.pdf"
+    },
+    {
+      "bytes": 937185,
+      "content_type": "application/pdf",
+      "id": "1486-18-542cca8f1a22bb3f5ee5b8",
+      "municipality_code": "1486",
+      "retrieved_at": "2026-12-02T00:15:06Z",
+      "sha256": "9ec72d945903967afd83a45b6f03652b092b8fe237b3976838919c589eb1c0a9",
+      "text": "pdf",
+      "url": "https://www.stromstad.se/download/18.542cca8f1a22bb3f5ee5b8/1796045693419/Milj%C3%B6-%20och%20h%C3%A4lsoskydd%20-%20taxor%202027.pdf"
+    },
+    {
       "bytes": 890845,
       "content_type": "application/pdf",
       "id": "1486-18-5959cbe819b2c053056dd553",
       "municipality_code": "1486",
-      "retrieved_at": "2026-10-30T13:56:07Z",
+      "retrieved_at": "2026-12-02T00:14:57Z",
       "sha256": "882414bea58ee68f632702b886a153fa5e3e9446300af5992b87d25163dfe317",
       "text": "pdf",
-      "url": "https://www.stromstad.se/download/18.5959cbe819b2c053056dd553/1768464260365/R%C3%A4ddningstj%C3%A4nstens%20taxor%202026.pdf"
+      "url": "https://www.stromstad.se/download/18.5959cbe819b2c053056dd553/1768464260365/R%C3%A4ddningstj%C3%A4nsten%20-%20taxor%202026.pdf"
     },
     {
       "bytes": 831543,
       "content_type": "application/pdf",
       "id": "1486-18-5959cbe819b2c053056dd555",
       "municipality_code": "1486",
-      "retrieved_at": "2026-10-30T13:56:06Z",
+      "retrieved_at": "2026-12-02T00:14:50Z",
       "sha256": "f3904e0094138b93578218e59d54c7851e44947c66a0df0f5af0823d8c85a125",
       "text": "pdf",
-      "url": "https://www.stromstad.se/download/18.5959cbe819b2c053056dd555/1768464321657/Alkohollagen%20taxor%202026.pdf"
+      "url": "https://www.stromstad.se/download/18.5959cbe819b2c053056dd555/1768464321657/Alkohollagen%20-%20taxor%202026.pdf"
     },
     {
       "bytes": 1365191,
       "content_type": "application/pdf",
       "id": "1486-18-5959cbe819b2c053056dd75c",
       "municipality_code": "1486",
-      "retrieved_at": "2026-10-30T13:56:08Z",
+      "retrieved_at": "2026-12-02T00:15:04Z",
       "sha256": "149b2920abd405223a2a2d54b473d66b54f24712484e832ab0f55f337af5d831",
       "text": "pdf",
-      "url": "https://www.stromstad.se/download/18.5959cbe819b2c053056dd75c/1768465065608/Milj%C3%B6-%20och%20h%C3%A4lsoskydd%20taxor%202026.pdf"
+      "url": "https://www.stromstad.se/download/18.5959cbe819b2c053056dd75c/1768465065608/Milj%C3%B6-%20och%20h%C3%A4lsoskydd%20-%20taxor%202026.pdf"
     },
     {
       "bytes": 57370,
@@ -35414,237 +35694,237 @@
       "url": "https://lidkoping.se/download/18.85d5a119e3f043b621282d/1781086846558/Lokala%20h%C3%A4lsoskyddsf%C3%B6reskrifter%20Lidk%C3%B6pings%20kommun.pdf"
     },
     {
-      "bytes": 8149,
+      "bytes": 8142,
       "content_type": "text/markdown",
       "id": "1495-1583",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:16:53Z",
-      "sha256": "ee83ef61742419400993e02c2aec0836ea0fe0e7f4d83f7e41e03ff6624557f3",
+      "retrieved_at": "2026-12-02T00:17:13Z",
+      "sha256": "45499c31de1dfc1b91a0845570525c574b0f82b8d53a7dbaf173054a6e765fb9",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/avgifterforkopiorochallmannahandlingar.1583.html"
     },
     {
-      "bytes": 49205,
+      "bytes": 49198,
       "content_type": "text/markdown",
       "id": "1495-1594",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:16:52Z",
-      "sha256": "94d46466c4e71ed7d2d1fd3e9580870063f4c8c913f6d6bbff9f024293529497",
+      "retrieved_at": "2026-12-02T00:17:12Z",
+      "sha256": "3303ed278debb36bf4859c18fd2e5fe59d6bbd3cfcfd354c3ba7cc3ac5a7d966",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/avfallstaxa2026.1594.html"
     },
     {
-      "bytes": 25433,
+      "bytes": 25426,
       "content_type": "text/markdown",
       "id": "1495-1595",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:03Z",
-      "sha256": "115ac115ea28cd6abc7e827b5cd5165c627da5858af7e2c0032f8fdfe12b7ecf",
+      "retrieved_at": "2026-12-02T00:17:25Z",
+      "sha256": "248238470e7cb3b520e523244ebd161f3e770681931a700d7ed78c544a04a37f",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/taxaforskarakommunsallmannavattenochavloppsanlaggning.1595.html"
     },
     {
-      "bytes": 43876,
+      "bytes": 43869,
       "content_type": "text/markdown",
       "id": "1495-1622",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:16Z",
-      "sha256": "57c1066cde95f8583aa065c6794a1bf5e506505bdab23a1985c12af9ad326ae9",
+      "retrieved_at": "2026-12-02T00:17:39Z",
+      "sha256": "bd8eee820251762a675031f380cc02a4061487dc8a8010f02b93f96206aded8e",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/foreskrifter/avfallsforeskrifter.1622.html"
     },
     {
-      "bytes": 49825,
+      "bytes": 49818,
       "content_type": "text/markdown",
       "id": "1495-1716",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:16:57Z",
-      "sha256": "1022191f658f7b7aaacb5b773d18ee83e5dddeafda0b972ebdd6fa918ebfb6a9",
+      "retrieved_at": "2026-12-02T00:17:17Z",
+      "sha256": "d467649bbeaad5b38bb1ae9dcc38655c2c62142c046cfe260b12f4e803be997d",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/planochbygglovstaxainklusivekartochmattaxa.1716.html"
     },
     {
-      "bytes": 29642,
+      "bytes": 29635,
       "content_type": "text/markdown",
       "id": "1495-1717",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:16:54Z",
-      "sha256": "4dfaac6f4e0fd52b87ea993b31af9668b4701cfb6862622bcac0469907e3f5a8",
+      "retrieved_at": "2026-12-02T00:17:14Z",
+      "sha256": "051e8aa56cc425e972f5933d20176224191fcee694a1b69d0b39a2a6b29ac61b",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/avgifterochtillampningsanvisningarinomomsorgomaldreochfunktionshindrade.1717.html"
     },
     {
-      "bytes": 5277,
+      "bytes": 5270,
       "content_type": "text/markdown",
       "id": "1495-1718",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:02Z",
-      "sha256": "f876a7d76cb58e7be7e3f6d5b5d29b0a0d376f19b59db1e8c3ccc87e65d85bff",
+      "retrieved_at": "2026-12-02T00:17:24Z",
+      "sha256": "6df636205dbc0126a7f6d670044b42fa75ed24e887fa4fcdbfa3d69f420670bd",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/taxaforraddningstjanstenstillsynenligtlagenomskyddmotolyckorsfs2003778ochlagenombrandfarligaochexplosivavarorsfs20101011.1718.html"
     },
     {
-      "bytes": 5467,
+      "bytes": 5460,
       "content_type": "text/markdown",
       "id": "1495-1719",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:01Z",
-      "sha256": "4f9de6c5005c0f84bcc6ed60a62f86c873a50b7daa45ace348d8a093b9eed6cb",
+      "retrieved_at": "2026-12-02T00:17:22Z",
+      "sha256": "678a26570e1fcd1f5ffa20d5d3819a7f8657d832295790c69e5686014d5bce96",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/taxaforraddningstjanstenstillstandsprovningenligtlagenombrandfarligaochexplosivavaror.1719.html"
     },
     {
-      "bytes": 13919,
+      "bytes": 13912,
       "content_type": "text/markdown",
       "id": "1495-1871",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:00Z",
-      "sha256": "5ab559a166dde88ae2dde364668639de2620856ee8fe43e053250c2ca91f50ab",
+      "retrieved_at": "2026-12-02T00:17:21Z",
+      "sha256": "719d321e21758dc2a8f857c5409378fdfd52225d444e50dacc9ed63f957cd31f",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/taxaforoffentligkontrollinomlivsmedelsomradetochmaterialikontaktmedlivsmedel.1871.html"
     },
     {
-      "bytes": 4487,
+      "bytes": 4480,
       "content_type": "text/markdown",
       "id": "1495-1927",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:20Z",
-      "sha256": "eeff2e6917e6cb787bcadde14715fdb7efc95df91305b2310bc8ac78a6367b63",
+      "retrieved_at": "2026-12-02T00:17:43Z",
+      "sha256": "c4202224970a322cdbe3bcddd371a61a74ca8490e8d34a3e2e7505909dd8f15e",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/foreskrifter/foreskrifteromavgiftsnormerforvissaupplatelseravoffentligmarkiskarakommun.1927.html"
     },
     {
-      "bytes": 5030,
+      "bytes": 5023,
       "content_type": "text/markdown",
       "id": "1495-1928",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:21Z",
-      "sha256": "0bd0a913e28e964ef9bd489dca5bc88fa2461abbd1f88c64fb68cdec7e96c7a8",
+      "retrieved_at": "2026-12-02T00:17:46Z",
+      "sha256": "dd159440b22cd01e607d0818e632ba2f7b8ea0ac324623fec7dcb30219626815",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/foreskrifter/foreskriftforkommunaltbidragtillenskildvag.1928.html"
     },
     {
-      "bytes": 5398,
+      "bytes": 5391,
       "content_type": "text/markdown",
       "id": "1495-1931",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:17Z",
-      "sha256": "8be37a9d123099aab7cc8fbadbc61823408e08a41e3749a1b634d652e075b252",
+      "retrieved_at": "2026-12-02T00:17:41Z",
+      "sha256": "06b92d4f8f449c1d0aa5f00cc6d30028472b0e26d6b7c058cb15a7016533c102",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/foreskrifter/foreskrifterforgangbanerenhallning.1931.html"
     },
     {
-      "bytes": 5579,
+      "bytes": 5572,
       "content_type": "text/markdown",
       "id": "1495-1932",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:19Z",
-      "sha256": "2aed9bc6e3edb1ebe1cb5393ee1e7a13a9de5def47ce4252afff7904392cf686",
+      "retrieved_at": "2026-12-02T00:17:42Z",
+      "sha256": "1149bbd21a49f210c850459def688c04fac69e021e30f32d2d149200f541458e",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/foreskrifter/foreskrifterfortorghandel.1932.html"
     },
     {
-      "bytes": 7123,
+      "bytes": 7116,
       "content_type": "text/markdown",
       "id": "1495-1933",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:22Z",
-      "sha256": "dfa584ce2f764a120bc69fe60bfe9cf95f4d26415c6f63736238d9651f5d478a",
+      "retrieved_at": "2026-12-02T00:17:47Z",
+      "sha256": "7288bb87e56b258dbe21c06fd32bf94057371c7a7ae458e75c3d972efd8ec646",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/foreskrifter/lokalaforeskrifterforattskyddamanniskorshalsaochmiljo.1933.html"
     },
     {
-      "bytes": 11913,
+      "bytes": 11906,
       "content_type": "text/markdown",
       "id": "1495-1935",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:15Z",
-      "sha256": "5dfd916d959d7467a7507879de82b6e4fbfa377d41d818676ff5e93ffcdbb5b3",
+      "retrieved_at": "2026-12-02T00:17:38Z",
+      "sha256": "9dde86b21a4f9281b346a6e996f9a5ddaff7e04c438d15a740682d4181766532",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/foreskrifter/allmannalokalaordningsforeskrifter.1935.html"
     },
     {
-      "bytes": 11310,
+      "bytes": 11303,
       "content_type": "text/markdown",
       "id": "1495-2223",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:04Z",
-      "sha256": "7f5e9795177e0f03b6e70912e54136fc8a9f85807632189830e1186496c4b01b",
+      "retrieved_at": "2026-12-02T00:17:27Z",
+      "sha256": "3bff2831502350fb1544c2ab4ad06626153a23a20f03e5bf240b4f8c4e7b0710",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/taxaforsotning.2223.html"
     },
     {
-      "bytes": 6595,
+      "bytes": 6588,
       "content_type": "text/markdown",
       "id": "1495-2224",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:10Z",
-      "sha256": "5c63af36956ad736679a8d942632d161c4ae3f4eed3761147e34c07187ae0f69",
+      "retrieved_at": "2026-12-02T00:17:30Z",
+      "sha256": "426fc1fe489690b4447dd4b7869bc86de2931fdb0d5ad01acedfc9cda9748bbd",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/taxafortillsynoverhandelmedvissareceptfrialakemedel.2224.html"
     },
     {
-      "bytes": 7417,
+      "bytes": 7410,
       "content_type": "text/markdown",
       "id": "1495-2225",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:11Z",
-      "sha256": "cc0383b05ad97d6bb9a284722ed6dfaec346df06215d85c6c6f78d0fdc310f21",
+      "retrieved_at": "2026-12-02T00:17:31Z",
+      "sha256": "ee48b02ec92390ceb9597bee14568bc5ed0f11299435188ffaa17a1333eb16e9",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/taxaforupplatelseavoffentligmarksamtkvarteretsaturnusiskarakommun.2225.html"
     },
     {
-      "bytes": 7714,
+      "bytes": 7707,
       "content_type": "text/markdown",
       "id": "1495-2226",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:16:58Z",
-      "sha256": "35e88fbfcd094b1962110636dd6581db0a1b6b1e1dcb5f0f9957815821f3acc9",
+      "retrieved_at": "2026-12-02T00:17:19Z",
+      "sha256": "97fd9c9623fadf1204daf78b4df8efaa61424512333e5037795242f6643f79da",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/reglerochavgifterforanvandandetavskarastadshuslokaler.2226.html"
     },
     {
-      "bytes": 9098,
+      "bytes": 9091,
       "content_type": "text/markdown",
       "id": "1495-2227",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:13Z",
-      "sha256": "30f82c1b0a68fe2373b6c0dbbfc42938c8893bd80218547275e1765238c622b3",
+      "retrieved_at": "2026-12-02T00:17:32Z",
+      "sha256": "d82a411a663fa6c657b4715bbc01c9db430eb1a0a775909559faa80abc937330",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/taxaochreglerforbrandskyddskontroll.2227.html"
     },
     {
-      "bytes": 16065,
+      "bytes": 16058,
       "content_type": "text/markdown",
       "id": "1495-2233",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:16:56Z",
-      "sha256": "8c8f7bd0d19352c54b27c300a1fa7df41821689282fe45ada76cfc938ead42f7",
+      "retrieved_at": "2026-12-02T00:17:16Z",
+      "sha256": "bdc37b992d607ef7ad3cd21d7ddce32ee13f398acaa07a1a64852ec118219bfb",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/bestammelserochtaxaforprovningochtillsyngallandealkohollagenlagomtobakochliknandeprodukterlagomtobaksfrianikotinprodukterochlagomvissareceptfrialakemedel.2233.html"
     },
     {
-      "bytes": 10224,
+      "bytes": 10217,
       "content_type": "text/markdown",
       "id": "1495-3352",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:14Z",
-      "sha256": "2d4ba9fb50ee9f338ab15f2c71e634008217c9269e1c3da73b3f5c9f2df87858",
+      "retrieved_at": "2026-12-02T00:17:37Z",
+      "sha256": "0aa046db1880a64929dfd868b7d34c609531cf2f67fdbb1a0919e0a49b58817c",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/taxorochavgifterforfritidsenheten.3352.html"
     },
     {
-      "bytes": 6922,
+      "bytes": 6915,
       "content_type": "text/markdown",
       "id": "1495-810",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:16:59Z",
-      "sha256": "50e00f0b33187afb05af12e631b566180a0dbd27b4a8d21aec739d8f23e86254",
+      "retrieved_at": "2026-12-02T00:17:20Z",
+      "sha256": "c01a7023a1f2cd9002be993a24d8cb0834c64035d79c4f2aa8b15a19a59d5260",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/taxaforoffentligkontrollenligtlagomfoderochanimaliskabiprodukter.810.html"
     },
     {
-      "bytes": 6342,
+      "bytes": 6335,
       "content_type": "text/markdown",
       "id": "1495-812",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:08Z",
-      "sha256": "c2122e6c8d96ec4a755301764c9ca084101f84fe7ee933e43391ee3aab4ebaa5",
+      "retrieved_at": "2026-12-02T00:17:28Z",
+      "sha256": "92b9973979b31cda8d91e1361b8c81cb3bcb7a52eecb3c93619ef70a8ec5b8a0",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/taxafortillsynenligtlagenomsprangamnesprekursorer.812.html"
     },
     {
-      "bytes": 7954,
+      "bytes": 7947,
       "content_type": "text/markdown",
       "id": "1495-813",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:17:09Z",
-      "sha256": "bc2999331bc7c67f59834754bd76a73ccb5d86ae120376e3a994389bb603b836",
+      "retrieved_at": "2026-12-02T00:17:29Z",
+      "sha256": "297de173608d9995a6434cc106ae4a628c7135fc17a1b998ae602736f89347a4",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/taxafortillsynenligtstralskyddslagen.813.html"
     },
     {
-      "bytes": 16520,
+      "bytes": 16513,
       "content_type": "text/markdown",
       "id": "1495-875",
       "municipality_code": "1495",
-      "retrieved_at": "2026-11-24T16:16:51Z",
-      "sha256": "05aa4de72f3fe649a1683deb775351bc54cc4ce149e1d27328d26bfce5b57fb7",
+      "retrieved_at": "2026-12-02T00:17:10Z",
+      "sha256": "60a2671ff0cc42e6eb61455754b035c8b81f83ea3a995a6e114c94a1fda00545",
       "url": "https://www.skara.se/kommunochpolitik/styrandedokument/taxorochavgifter/allmannabestammelsertaxaforprovningochtillsynenligtmiljobalken.875.html"
     },
     {
@@ -40549,6 +40829,16 @@
       "url": "https://kungsor.se/download/18.1c08460a19bfede515357a85/1769594888965/Taxa%20f%C3%B6r%20st%C3%A4llplats%20f%C3%B6r%20husbil.pdf"
     },
     {
+      "bytes": 190072,
+      "content_type": "application/pdf",
+      "id": "1960-18-2087c4771a217f650118c8ba",
+      "municipality_code": "1960",
+      "retrieved_at": "2026-12-02T00:21:27Z",
+      "sha256": "9de22ddb69d4f7b21796ee63b792af9fe405b6656abe9fecbc0beeae7f6d9e55",
+      "text": "pdf",
+      "url": "https://kungsor.se/download/18.2087c4771a217f650118c8ba/1796127579375/Avgift%20f%C3%B6r%20att%20ans%C3%B6ka%20om%20godk%C3%A4nnande%20som%20enskilt%20huvudman%20f%C3%B6rskola%20fritidshem%20eller%20pedagogisk%20omsorg.pdf"
+    },
+    {
       "bytes": 179692,
       "content_type": "application/pdf",
       "id": "1960-18-28fe64fb19be11b006c960aa",
@@ -41767,6 +42057,16 @@
       "sha256": "78b679926dcf967e2880666fba7a3d96ccdb1ccd42cdb27e2acaeee867302912",
       "text": "pdf",
       "url": "https://www.sala.se/resources/files/_Nystruktur/Styrdokument/08%20Taxor%20och%20avgifter/Taxa%20f%C3%B6r%20kontroll%20enligt%20%20livsmedelslagen%20(2006.804),%20Lagen%20%20om%20kontroll%20av%20skyddade%20beteckningar%20%20p%C3%A5%20jordbruksprodukter%20och%20livsmedel%20%20(2009.1424)%20och%20lagen%20om%20kontroll%20av%20%20ekologisk%20produktion%20(2013.363).pdf"
+    },
+    {
+      "bytes": 219217,
+      "content_type": "application/pdf",
+      "id": "1981-taxa-for-kontroll-enligt-livsmedelslagen-m-m",
+      "municipality_code": "1981",
+      "retrieved_at": "2026-12-02T00:21:42Z",
+      "sha256": "78b679926dcf967e2880666fba7a3d96ccdb1ccd42cdb27e2acaeee867302912",
+      "text": "pdf",
+      "url": "https://www.sala.se/resources/files/_Nystruktur/Styrdokument/08%20Taxor%20och%20avgifter/Taxa%20f%C3%B6r%20kontroll%20enligt%20livsmedelslagen%20m.m.pdf"
     },
     {
       "bytes": 229604,
@@ -44189,6 +44489,16 @@
       "url": "https://morakommun.se/download/18.3d51dcc71a0adc762f473a17/1790329773887/Socialn%C3%A4mndens%20taxor%20och%20avgifter%202027.pdf"
     },
     {
+      "bytes": 349079,
+      "content_type": "application/pdf",
+      "id": "2062-18-5e1ab7481a1f8556373362f5",
+      "municipality_code": "2062",
+      "retrieved_at": "2026-12-02T00:22:43Z",
+      "sha256": "6cdf43180143c33ea1becfeb12731fd92b0dac6747831a8f206a657365822463",
+      "text": "pdf",
+      "url": "https://morakommun.se/download/18.5e1ab7481a1f8556373362f5/1795682078535/Socialn%C3%A4mndens%20taxor%20och%20avgifter%202027.pdf"
+    },
+    {
       "bytes": 501891,
       "content_type": "application/pdf",
       "id": "2062-18-6746d5b41a08647cb756212",
@@ -46529,21 +46839,21 @@
       "url": "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Ansoknings--och-tillsynsavgifter-for-serveringstillstand.html"
     },
     {
-      "bytes": 2316,
+      "bytes": 1830,
       "content_type": "text/markdown",
       "id": "2184-avgift-for-forskola-och-fritidshem",
       "municipality_code": "2184",
-      "retrieved_at": "2026-10-30T20:32:25Z",
-      "sha256": "361f20875e643636d86460253d9b3997fceb53ecbc56e9f54a64e30b75da88a5",
+      "retrieved_at": "2026-12-02T00:24:06Z",
+      "sha256": "932d7a2807c2ef204b6c5f75528894008fa7dae4227e4f727ca2b326d925411a",
       "url": "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Avgift-for-forskola-och-fritidshem.html"
     },
     {
-      "bytes": 659,
+      "bytes": 661,
       "content_type": "text/markdown",
       "id": "2184-avgift-for-kulturskolan",
       "municipality_code": "2184",
-      "retrieved_at": "2026-10-30T20:32:26Z",
-      "sha256": "92134ee7e327e4649ec208800748e5327075e9c45b13ff6e9a32b24b01e0aa66",
+      "retrieved_at": "2026-12-02T00:24:06Z",
+      "sha256": "14e0cf46387dab6ce3ad974e6fa3c208707739a95e9bd3106be132418e91a577",
       "url": "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Avgift-for-Kulturskolan.html"
     },
     {
@@ -46658,30 +46968,30 @@
       "url": "https://hudiksvall.se/rest-api/graph-service/preview?documentId=01BIVRHKHCR7EECNU26JAZGHEH2YM3JIMN&currentPageId=4.7d94bc1917448464f8b8405e&name=VA-taxa%202026.pdf&fileType=pdf"
     },
     {
-      "bytes": 1422,
+      "bytes": 2654,
       "content_type": "text/markdown",
       "id": "2184-taxor-for-hyra-av-fritidsgardarna",
       "municipality_code": "2184",
-      "retrieved_at": "2026-10-30T20:32:33Z",
-      "sha256": "1f6da0ae5a05083e843438737873b9430ff8a2590d0b7864f0009b2feed70f00",
+      "retrieved_at": "2026-12-02T00:24:13Z",
+      "sha256": "cdcd6f515d1ed24abbe992059b44139eaa2a8b4949f67159f49194c02572edab",
       "url": "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Taxor-for-hyra-av-fritidsgardarna.html"
     },
     {
-      "bytes": 12843,
+      "bytes": 13048,
       "content_type": "text/markdown",
       "id": "2184-taxor-for-hyra-av-gymnastiksalar-idrottshallar-och-idrottsplatser",
       "municipality_code": "2184",
-      "retrieved_at": "2026-10-30T20:32:34Z",
-      "sha256": "e5be2ec2427180ec8862700b2d0fa0929f642316d550db49996ab1a8fbfadfe7",
+      "retrieved_at": "2026-12-02T00:24:15Z",
+      "sha256": "9fd38b974b8a73adc5083d492c21a9cccca845f2fbb68d3d199d6c5785c64a48",
       "url": "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Taxor-for-hyra-av-gymnastiksalar-idrottshallar-och-idrottsplatser.html"
     },
     {
-      "bytes": 456,
+      "bytes": 816,
       "content_type": "text/markdown",
       "id": "2184-taxor-for-hyra-av-hudiksvalls-teater",
       "municipality_code": "2184",
-      "retrieved_at": "2026-10-30T20:32:35Z",
-      "sha256": "847e7cc69323c93bc44e93fe148eab4256c8343e3206653de660c9b345e06baf",
+      "retrieved_at": "2026-12-02T00:24:15Z",
+      "sha256": "eef4eb750507e6aaa3d54cef56ced2c851e3c0a31691dd63a5ab47c32beaa3ae",
       "url": "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Taxor-for-hyra-av-Hudiksvalls-teater.html"
     },
     {
@@ -46692,6 +47002,15 @@
       "retrieved_at": "2026-10-30T20:32:36Z",
       "sha256": "118f8861d2a693306413198b2ff9d1aad3eea2ca0fd2222d0c524c1d12655622",
       "url": "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Taxor-for-hyra-av-skollokaler.html"
+    },
+    {
+      "bytes": 508,
+      "content_type": "text/markdown",
+      "id": "2184-taxor-for-hyra-av-utstallningslokalen-316-kubik",
+      "municipality_code": "2184",
+      "retrieved_at": "2026-12-02T00:24:17Z",
+      "sha256": "2ab82af83d3a7e619ba5586478e8c8198f385f9be7e928e2bea8dedd7b0e14bd",
+      "url": "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Taxor-for-hyra-av-utstallningslokalen-316-Kubik.html"
     },
     {
       "bytes": 274333,
@@ -46714,12 +47033,12 @@
       "url": "https://hudiksvall.se/rest-api/graph-service/preview?documentId=01BIVRHKECU7YV2QJ6RFD3G6QY2LBNUVAG&currentPageId=4.7d94bc1917448464f8b78a52&name=Taxa%20f%C3%B6r%20kommunal%20avfall%20och%20slamt%C3%B6mning%20maj%202026.pdf&fileType=pdf"
     },
     {
-      "bytes": 838,
+      "bytes": 1569,
       "content_type": "text/markdown",
       "id": "2184-taxor-for-mulle-meck",
       "municipality_code": "2184",
-      "retrieved_at": "2026-10-30T20:32:41Z",
-      "sha256": "9b9b130a913615c11aaf841d09cc29f9056aebf6b54b6d93913dd1599d881ab4",
+      "retrieved_at": "2026-12-02T00:24:25Z",
+      "sha256": "2c9b4066831d96811472f2c20c4d8175d7259e72e7de2b3c3740936b39899736",
       "url": "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Taxor-for-Mulle-Meck.html"
     },
     {
@@ -46731,6 +47050,15 @@
       "sha256": "9fad030191eefc34323fcefedb17f2a6b5008449a501ea6c499b5438ed13247d",
       "text": "pdf",
       "url": "https://hudiksvall.se/rest-api/graph-service/preview?documentId=01BIVRHKAT3YKTDLD3FJCL6AW2NPSVIVTA&currentPageId=4.7965c49116156f9d28f654d2&name=Taxa%20f%C3%B6r%20offentlig%20kontroll%20inom%20livsmedels-%20och%20foderomr%C3%A5dena.pdf&fileType=pdf"
+    },
+    {
+      "bytes": 7662,
+      "content_type": "text/markdown",
+      "id": "2184-taxor-och-avgifter-for-badhusen",
+      "municipality_code": "2184",
+      "retrieved_at": "2026-12-02T00:24:29Z",
+      "sha256": "4d1f379b00c7b84b8b135d8f1eeca78bfd66777fcab4ef8e52521ee68d0d3cb8",
+      "url": "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Taxor-och-avgifter-for-badhusen.html"
     },
     {
       "bytes": 7513,
@@ -48759,14 +49087,14 @@
       "url": "https://are.se/download/18.25c48a5b194a7cb85186382/1738146339507/Parkeringsavgifter%20i%20centrala%20%C3%85re.pdf"
     },
     {
-      "bytes": 98509,
+      "bytes": 155217,
       "content_type": "application/pdf",
       "id": "2321-18-25c48a5b194a7cb85186383",
       "municipality_code": "2321",
-      "retrieved_at": "2026-10-30T14:07:54Z",
-      "sha256": "54da2678425a09baa269d3cb845270e336927c8b78b74f3c5e29c6633e38c693",
+      "retrieved_at": "2026-12-02T00:25:15Z",
+      "sha256": "57178ba20f8218f14663689e289f7e3ae4b425d312c0ef983627a7cf80e3b33c",
       "text": "pdf",
-      "url": "https://are.se/download/18.25c48a5b194a7cb85186383/1738146339542/Taxa%20f%C3%B6r%20felparkeringsavgift%20i%20%C3%85re%20kommun.pdf"
+      "url": "https://are.se/download/18.25c48a5b194a7cb85186383/1795770370966/Taxa%20f%C3%B6r%20felparkeringsavgift%20i%20%C3%85re%20kommun.pdf"
     },
     {
       "bytes": 205748,
@@ -54780,6 +55108,16 @@
       "url": "https://www.pitea.se/BOKHYLLAN/Styrande%20dokument/15.%20Kommunal%20f%C3%B6reskrift/Lokala%20ordnings-%20och%20s%C3%A4kerhetsf%C3%B6reskrifter%20f%C3%B6r%20Pite%C3%A5%20Hamn.pdf"
     },
     {
+      "bytes": 327384,
+      "content_type": "application/pdf",
+      "id": "2581-15-riktlinjer-for-hastighetsgranser",
+      "municipality_code": "2581",
+      "retrieved_at": "2026-12-02T00:28:07Z",
+      "sha256": "e962e8b4cff43cec0454f8c7227b32c2607c1fe8354f55c792f406e3cfdb5b88",
+      "text": "pdf",
+      "url": "https://www.pitea.se/BOKHYLLAN/Styrande%20dokument/15.%20Kommunal%20f%C3%B6reskrift/Riktlinjer%20f%C3%B6r%20hastighetsgr%C3%A4nser.pdf"
+    },
+    {
       "bytes": 476032,
       "content_type": "application/pdf",
       "id": "2581-15-taxa-for-allmanna-vatten-och-avloppsanlaggningar",
@@ -55820,6 +56158,12 @@
       "municipality_code": "1280",
       "reason": "robots.txt disallows the document URL",
       "url": "https://malmo.se/download/18.101fe1f419377e181aa1265/1733911700525/Hamnordning%20f%C3%B6r%20Malm%C3%B6%20hamn%20och%20Limhamns%20norra%20hamn%20250101.pdf"
+    },
+    {
+      "id": "1280-18-308d947e1a1a75d58d1497a",
+      "municipality_code": "1280",
+      "reason": "robots.txt disallows the document URL",
+      "url": "https://malmo.se/download/18.308d947e1a1a75d58d1497a/1796037387021/Taxa%20f%C3%B6r%20uppl%C3%A5telser%20p%C3%A5%20offentlig%20plats%202027.pdf"
     },
     {
       "id": "1280-18-50574bcf196ed960a5523b7d",

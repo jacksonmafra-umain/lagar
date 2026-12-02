@@ -15,8 +15,8 @@ eli: null
 language: "sv"
 authoritative: false
 source: "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Taxor-for-hyra-av-Hudiksvalls-teater.html"
-source_sha256: "847e7cc69323c93bc44e93fe148eab4256c8343e3206653de660c9b345e06baf"
-fetched_at: "2026-10-30T20:32:35Z"
+source_sha256: "eef4eb750507e6aaa3d54cef56ced2c851e3c0a31691dd63a5ab47c32beaa3ae"
+fetched_at: "2026-12-02T00:24:15Z"
 issuer: "Hudiksvalls kommun"
 region_code: "21"
 municipality_code: "2184"
@@ -72,3 +72,39 @@ Förvaltningar och verksamheter inom Hudiksvalls kommun
 Övriga
 
 1 850 kronor
+
+Hyra heldag 2027
+
+**För vem?**
+
+**Taxa per heldag**
+
+Ideella föreningar
+
+850 kronor
+
+Förvaltningar och verksamheter inom Hudiksvalls kommun
+
+850 kronor
+
+Övriga
+
+3 200 kronor
+
+Hyra halvdag 2027
+
+**För vem?**
+
+**Taxa per halvdag**
+
+Ideella föreningar
+
+530 kronor
+
+Förvaltningar och verksamheter inom Hudiksvalls kommun
+
+530 kronor
+
+Övriga
+
+1 900 kronor
