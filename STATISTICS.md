@@ -1,6 +1,6 @@
 # Corpus statistics
 
-Generated 2026-12-02T00:30:54Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-03T05:21:53Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
@@ -8,10 +8,10 @@ The corpus holds 55,065 documents in 8 layers.
 
 | layer | type | documents | sections (§) | words |
 | --- | --- | ---: | ---: | ---: |
-| fundamental | fundamental_law | 4 | 496 | 33,595 |
-| sfs | act | 3,000 | 93,824 | 8,816,373 |
-| sfs | ordinance | 6,592 | 101,907 | 6,891,426 |
-| sfs | other_statute | 1,838 | 12,465 | 1,343,577 |
+| fundamental | fundamental_law | 4 | 907 | 61,455 |
+| sfs | act | 3,000 | 93,900 | 8,826,439 |
+| sfs | ordinance | 6,592 | 102,322 | 6,930,533 |
+| sfs | other_statute | 1,838 | 12,476 | 1,345,076 |
 | sfs | treaty | 3,515 | 75 | 2,002,459 |
 | agency | agency_regulation | 5,485 | 61,400 | 14,315,308 |
 | case_law | case_report | 16,406 | 715 | 55,715,883 |
@@ -375,7 +375,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 - Documents checked: 55,065
 - Schema errors: 0; duplicate ids: 0; path mismatches: 0
 - Text-quality flags: print_only 259, replacement_character 97, short_body 548
-- Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,014 of 40,075 (mostly older amending acts, which are not collected as documents of their own)
+- Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,174 of 40,235 (mostly older amending acts, which are not collected as documents of their own)
 
 ### SFS text against the official PDF
 
