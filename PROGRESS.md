@@ -13,7 +13,7 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | agency | TSFS (Transportstyrelsen) | 623 | 622 | counted | 100.0% |
 | agency | PFS (Pensionsmyndigheten) | 83 | 81 | counted | 100.0% |
 | agency | PMFS (Polisen) | 51 | 50 | counted | 100.0% |
-| agency | PRVFS (PRV) | 17 | 17 | counted | 100.0% |
+| agency | PRVFS (PRV) | 18 | 17 | counted | 100.0% |
 | agency | RA-FS (Riksarkivet) | 93 | 93 | counted | 100.0% |
 | agency | RFS (Riksdagen) | 22 | 22 | counted | 100.0% |
 | agency | RGKFS (Riksgälden) | 6 | 6 | counted | 100.0% |
@@ -27,7 +27,7 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | agency | SKSFS (Skogsstyrelsen) | 18 | 18 | counted | 100.0% |
 | agency | SSMFS (SSM) | 41 | 41 | counted | 100.0% |
 | agency | STAFS (Swedac) | 189 | 187 | counted | 100.0% |
-| agency | STEMFS (Energimyndigheten) | 65 | 65 | counted | 100.0% |
+| agency | STEMFS (Energimyndigheten) | 67 | 65 | counted | 100.0% |
 | agency | TRVFS (Trafikverket) | 42 | 42 | counted | 100.0% |
 | agency | TVFS (Tillväxtverket) | 10 | 10 | counted | 100.0% |
 | agency | UFS (Upphandlingsmyndigheten) | 5 | 5 | counted | 100.0% |
@@ -35,15 +35,15 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | agency | VALFS (Valmyndigheten) | 17 | 17 | counted | 100.0% |
 | agency | VRFS (Vetenskapsrådet) | 3 | 3 | counted | 100.0% |
 | agency | ÅFS (Åklagarmyndigheten) | 23 | 23 | counted | 100.0% |
-| agency | MIGRFS (Migrationsverket) | 21 | 21 | counted | 100.0% |
+| agency | MIGRFS (Migrationsverket) | 22 | 21 | counted | 100.0% |
 | agency | KAMFS (Kammarkollegiet) | 74 | 74 | counted | 100.0% |
 | agency | KRFS (Statens kulturråd) | 12 | 12 | counted | 100.0% |
 | agency | KFMFS (Kronofogdemyndigheten) | 6 | 6 | counted | 100.0% |
 | agency | KFS (Kommerskollegium) | 4 | 4 | counted | 100.0% |
 | agency | MEMYFS (Mediemyndigheten) | 4 | 4 | counted | 100.0% |
-| agency | NFS (Naturvårdsverket) | 165 | 166 | counted | 99.4% |
+| agency | NFS (Naturvårdsverket) | 166 | 166 | counted | 100.0% |
 | agency | FKFS (Försäkringskassan) | 147 | 147 | counted | 100.0% |
-| agency | KOVFS (Konsumentverket) | 22 | 22 | counted | 100.0% |
+| agency | KOVFS (Konsumentverket) | 23 | 22 | counted | 100.0% |
 | agency | HVMFS (HaV) | 21 | 21 | counted | 100.0% |
 | agency | MCFFS (MCF) | 11 | 11 | counted | 100.0% |
 | agency | AFFS (Arbetsförmedlingen) | 9 | 9 | counted | 100.0% |
@@ -191,13 +191,13 @@ Targets:
 
 ## Integrity
 
-Audit of 55068 documents (2026-12-03T05:41:44Z):
+Audit of 55074 documents (2026-12-03T07:42:44Z):
 
 - schema errors: 0
 - duplicate ids: 0
 - path mismatches: 0
 - text-quality flags: 904
-- cross-references not in the corpus: 40174 of 40235 (informational, the corpus is partial)
+- cross-references not in the corpus: 40178 of 40239 (informational, the corpus is partial)
 
 ## Public service links
 

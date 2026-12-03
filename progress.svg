@@ -33,7 +33,7 @@
 <text x="16" y="311" fill="#007270">PRVFS (PRV)</text>
 <rect x="240" y="300" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="300" width="260" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="311" text-anchor="end" fill="#007270">17 / 17 (100.0%)</text>
+<text x="704" y="311" text-anchor="end" fill="#007270">18 / 17 (100.0%)</text>
 <text x="16" y="347" fill="#007270">RA-FS (Riksarkivet)</text>
 <rect x="240" y="336" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="336" width="260" height="16" rx="8" fill="#0f7c7a"/>
@@ -89,7 +89,7 @@
 <text x="16" y="815" fill="#007270">STEMFS (Energimyndigheten)</text>
 <rect x="240" y="804" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="804" width="260" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="815" text-anchor="end" fill="#007270">65 / 65 (100.0%)</text>
+<text x="704" y="815" text-anchor="end" fill="#007270">67 / 65 (100.0%)</text>
 <text x="16" y="851" fill="#007270">TRVFS (Trafikverket)</text>
 <rect x="240" y="840" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="840" width="260" height="16" rx="8" fill="#0f7c7a"/>
@@ -121,7 +121,7 @@
 <text x="16" y="1103" fill="#007270">MIGRFS (Migrationsverket)</text>
 <rect x="240" y="1092" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="1092" width="260" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="1103" text-anchor="end" fill="#007270">21 / 21 (100.0%)</text>
+<text x="704" y="1103" text-anchor="end" fill="#007270">22 / 21 (100.0%)</text>
 <text x="16" y="1139" fill="#007270">KAMFS (Kammarkollegiet)</text>
 <rect x="240" y="1128" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="1128" width="260" height="16" rx="8" fill="#0f7c7a"/>
@@ -144,8 +144,8 @@
 <text x="704" y="1283" text-anchor="end" fill="#007270">4 / 4 (100.0%)</text>
 <text x="16" y="1319" fill="#007270">NFS (Naturvårdsverket)</text>
 <rect x="240" y="1308" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
-<rect x="240" y="1308" width="258" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="1319" text-anchor="end" fill="#007270">165 / 166 (99.4%)</text>
+<rect x="240" y="1308" width="260" height="16" rx="8" fill="#0f7c7a"/>
+<text x="704" y="1319" text-anchor="end" fill="#007270">166 / 166 (100.0%)</text>
 <text x="16" y="1355" fill="#007270">FKFS (Försäkringskassan)</text>
 <rect x="240" y="1344" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="1344" width="260" height="16" rx="8" fill="#0f7c7a"/>
@@ -153,7 +153,7 @@
 <text x="16" y="1391" fill="#007270">KOVFS (Konsumentverket)</text>
 <rect x="240" y="1380" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="1380" width="260" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="1391" text-anchor="end" fill="#007270">22 / 22 (100.0%)</text>
+<text x="704" y="1391" text-anchor="end" fill="#007270">23 / 22 (100.0%)</text>
 <text x="16" y="1427" fill="#007270">HVMFS (HaV)</text>
 <rect x="240" y="1416" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="1416" width="260" height="16" rx="8" fill="#0f7c7a"/>

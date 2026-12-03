@@ -7,7 +7,7 @@ number: "STEMFS 2016:5"
 issued: "2016-12-05"
 in_force: null
 repealed: null
-amended_by: ["STEMFS 2020:1", "STEMFS 2020:10"]
+amended_by: ["STEMFS 2020:1", "STEMFS 2020:10", "STEMFS 2021:15"]
 amended_through: null
 reprinted_by: []
 ministry: null
@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=8a8729666ac94a86875e2a1b09f07b70&res=1ea5ebbc35e948a3b2995028c40c3c71&lr=False&fn=STEMFS%202016_5-UPPH%C3%84VD.pdf&elp=portal&elt=t&eloid=8a8729666ac94a86875e2a1b09f07b70"
 source_sha256: "62fdf4a1f701701a58443ba1f5cfa9c342834dd37fd3f1e5b60a988cf58f1f15"
-fetched_at: "2026-11-03T13:08:38Z"
+fetched_at: "2026-12-03T06:12:19Z"
 issuer: "Statens energimyndighet"
 ---
 # Statens energimyndighets föreskrifter om uppgifter till energistatistik
@@ -31,6 +31,7 @@ Version: Grundförfattning
 
 - STEMFS 2020:1
 - STEMFS 2020:10
+- STEMFS 2021:15
 
 ## Dokument
 

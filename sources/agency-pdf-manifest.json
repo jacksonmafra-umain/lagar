@@ -8151,7 +8151,7 @@
           "bytes": 47853,
           "sha256": "4fb840de5d507add78dbbc2630e5cc4ffb7787d1cf83017ce211066bb7677b8b",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-11-25T16:03:39Z"
+          "retrieved_at": "2026-12-03T05:31:32Z"
         }
       ]
     },
@@ -13820,6 +13820,14 @@
           "retrieved_at": "2026-10-30T08:45:25Z"
         },
         {
+          "label": "FKFS 2026:13",
+          "url": "https://lagrummet.forsakringskassan.se/download/18.7ed4a2e51a22eeeca572/1796116018328/AFKFS2613.pdf",
+          "bytes": 64127,
+          "sha256": "788d5b2b2e07ddc4ef444b13f8af021b64fba47f7ace81ec9ff26da811489f85",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-03T05:13:05Z"
+        },
+        {
           "label": "FKFS 2026:8",
           "url": "https://lagrummet.forsakringskassan.se/download/18.26f8668819e7ba3adef649/1783347985632/AFKFS2608.pdf",
           "bytes": 21791,
@@ -13999,11 +14007,11 @@
         },
         {
           "label": "FKFS 2026:11",
-          "url": "https://lagrummet.forsakringskassan.se/download/18.23e756691a1a62ce85815/1793794454660/AFKF2611.pdf",
+          "url": "https://lagrummet.forsakringskassan.se/download/18.23e756691a1a62ce85815/1793794454660/AFKFS2611.pdf",
           "bytes": 64969,
           "sha256": "178b36c3d77d31c845da372a4faddc4dc93839dd83e84a9491ef3f9595e1974c",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-11-12T14:38:39Z"
+          "retrieved_at": "2026-12-03T05:12:50Z"
         }
       ]
     },
@@ -19670,6 +19678,20 @@
       ]
     },
     {
+      "number": "KOVFS 2026:2",
+      "detail_url": "https://publikationer.konsumentverket.se/produkter-och-tjanster/gemensamt-for-alla-produkter-och-tjanster/kovfs-20262-konsumentverkets-foreskrifter-om-prisinformation",
+      "files": [
+        {
+          "label": "KOVFS 2026:2",
+          "url": "https://publikationer.konsumentverket.se/downloads/kovfs-20262-konsumentverkets-foreskrifter-om-prisinformation/2996/view",
+          "bytes": 129448,
+          "sha256": "23eb9a4956460d3706d9f2b1c17c029170d2b580f1cf7e31e55c927daf3dfbd3",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-03T07:40:19Z"
+        }
+      ]
+    },
+    {
       "number": "KRFS 2012:2",
       "detail_url": "https://www.kulturradet.se/globalassets/start/om-oss/sa-arbetar-kulturradet/sa-styrs-vi/forfattningssamling/forfattningssamling-dokument/forfattningssamling/riksantikvarieambetet/krfs_2012_2_riksantikvarieambetet_foreskrift_om_kyrkliga_kulturminnen_tg.pdf",
       "files": [
@@ -22502,6 +22524,20 @@
           "sha256": "1b4ef8cf9261e0fd604dcb2df90b3b4e899d0148378320f180149b391557586c",
           "content_type": "application/pdf",
           "retrieved_at": "2026-10-30T08:35:22Z"
+        }
+      ]
+    },
+    {
+      "number": "MIGRFS 2026:15",
+      "detail_url": "https://www.migrationsverket.se/download/18.df540231a208c383fb492/1796195366924/MIGRFS_%202026_15.pdf",
+      "files": [
+        {
+          "label": "MIGRFS 2026:15",
+          "url": "https://www.migrationsverket.se/download/18.df540231a208c383fb492/1796195366924/MIGRFS_%202026_15.pdf",
+          "bytes": 21146,
+          "sha256": "85f20fc48a98d1e5ca29b5b6338cd9bc352a3c63bcbcc0fdea8a1498c78d437f",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-03T07:26:39Z"
         }
       ]
     },
@@ -27180,6 +27216,20 @@
       ]
     },
     {
+      "number": "NFS 2026:11",
+      "detail_url": "https://www.naturvardsverket.se/lagar-och-regler/foreskrifter-och-allmanna-rad/2026/nfs-202611---forteckning-over-naturomraden",
+      "files": [
+        {
+          "label": "Ladda ner",
+          "url": "https://www.naturvardsverket.se/globalassets/nfs/2026/nfs-2026-11.pdf",
+          "bytes": 5839657,
+          "sha256": "02584f37592fdc91c56c0530d67c9b3e1ebb97add8287044ffb00f28f24f6aeb",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-03T07:33:34Z"
+        }
+      ]
+    },
+    {
       "number": "PFS 2010:1",
       "detail_url": "https://www.pensionsmyndigheten.se/content/dam/pensionsmyndigheten/blanketter---broschyrer---faktablad/om-pensionsmyndigheten/lagar-och-regler/f%C3%B6reskrifter/2010/PFS_2010_1.pdf",
       "files": [
@@ -29309,15 +29359,15 @@
     },
     {
       "number": "PRVFS 2026:1",
-      "detail_url": "https://www.prv.se/globalassets/dokument/om-prv/prvfs/26prvfs-1_o2.pdf",
+      "detail_url": "https://www.prv.se/globalassets/dokument/om-prv/prvfs/26prvfs-1_o3.pdf",
       "files": [
         {
           "label": "PRVFS 2026:1",
-          "url": "https://www.prv.se/globalassets/dokument/om-prv/prvfs/26prvfs-1_o2.pdf",
-          "bytes": 433510,
-          "sha256": "768d285fec04eb8179ff222db91e02e29c9a0dd4c78341426a78741b51124014",
+          "url": "https://www.prv.se/globalassets/dokument/om-prv/prvfs/26prvfs-1_o3.pdf",
+          "bytes": 588147,
+          "sha256": "77752b8be3eba18a8e84e8ee9dda75a3578a46bb5f329e77c3b5a12bbfc7e99b",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T00:45:18Z"
+          "retrieved_at": "2026-12-03T06:00:23Z"
         }
       ]
     },
@@ -29346,6 +29396,20 @@
           "sha256": "39823fde6477f1e055e93753e6f7ef3a8b6867061dbc2ff56cdf5953ffabaa62",
           "content_type": "application/pdf",
           "retrieved_at": "2026-10-30T00:45:16Z"
+        }
+      ]
+    },
+    {
+      "number": "PRVFS 2026:5",
+      "detail_url": "https://www.prv.se/globalassets/dokument/om-prv/prvfs/26prvfs-5_p145.pdf",
+      "files": [
+        {
+          "label": "PRVFS 2026:5",
+          "url": "https://www.prv.se/globalassets/dokument/om-prv/prvfs/26prvfs-5_p145.pdf",
+          "bytes": 309199,
+          "sha256": "d76310ccd1308180c643d31561b9fe781f914b88aeee7d52315d04e2a46a351f",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-03T06:00:21Z"
         }
       ]
     },
@@ -77641,6 +77705,34 @@
           "sha256": "7064cfce54fb4c5d931bd7590842ac3df6171e9bee161f2486517847a94af9f7",
           "content_type": "application/pdf",
           "retrieved_at": "2026-10-30T01:11:33Z"
+        }
+      ]
+    },
+    {
+      "number": "STEMFS 2026:3",
+      "detail_url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=fb4cf6968fe94b7991bc1cb1101cec8a&res=626e7b42c3a2417eaab0881fc29c2fec&lr=False&fn=STEMFS%202026_3webb.pdf&elp=portal&elt=t&eloid=fb4cf6968fe94b7991bc1cb1101cec8a",
+      "files": [
+        {
+          "label": "STEMFS 2026:3",
+          "url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=fb4cf6968fe94b7991bc1cb1101cec8a&res=626e7b42c3a2417eaab0881fc29c2fec&lr=False&fn=STEMFS%202026_3webb.pdf&elp=portal&elt=t&eloid=fb4cf6968fe94b7991bc1cb1101cec8a",
+          "bytes": 831933,
+          "sha256": "134db31f6b75b92d75ac6ee00c1de7c9c425e78fbdebc728dffd3b56caca8221",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-03T06:03:38Z"
+        }
+      ]
+    },
+    {
+      "number": "STEMFS 2026:5",
+      "detail_url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=98bb24a469a74cfa81ce810361b7e2ec&res=a6b97b5d1a104f668019f4dd4612d95d&lr=False&fn=STEMFS%202026_5webb.pdf&elp=portal&elt=t&eloid=98bb24a469a74cfa81ce810361b7e2ec",
+      "files": [
+        {
+          "label": "STEMFS 2026:5",
+          "url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=98bb24a469a74cfa81ce810361b7e2ec&res=a6b97b5d1a104f668019f4dd4612d95d&lr=False&fn=STEMFS%202026_5webb.pdf&elp=portal&elt=t&eloid=98bb24a469a74cfa81ce810361b7e2ec",
+          "bytes": 231781,
+          "sha256": "9a4c3004e10cc6884c6f09d79c8fe1793d6dd9a11e9bfc776a0b79829516e034",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-03T06:03:28Z"
         }
       ]
     },
