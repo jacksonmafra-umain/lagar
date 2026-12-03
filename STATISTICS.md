@@ -1,10 +1,10 @@
 # Corpus statistics
 
-Generated 2026-12-03T05:21:53Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-03T05:40:32Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
-The corpus holds 55,065 documents in 8 layers.
+The corpus holds 55,068 documents in 8 layers.
 
 | layer | type | documents | sections (§) | words |
 | --- | --- | ---: | ---: | ---: |
@@ -15,7 +15,7 @@ The corpus holds 55,065 documents in 8 layers.
 | sfs | treaty | 3,515 | 75 | 2,002,459 |
 | agency | agency_regulation | 5,485 | 61,400 | 14,315,308 |
 | case_law | case_report | 16,406 | 715 | 55,715,883 |
-| case_law | case_notice | 71 | 4 | 93,635 |
+| case_law | case_notice | 74 | 5 | 113,796 |
 | eu | eu_regulation | 40 | 0 | 2,194,180 |
 | eu | eu_directive | 28 | 0 | 651,177 |
 | eu | eu_decision | 2 | 0 | 14,266 |
@@ -78,7 +78,7 @@ Documents per host of their `source`, per layer (the ten largest).
 
 | host | documents |
 | --- | ---: |
-| rattspraxis.etjanst.domstol.se | 16,477 |
+| rattspraxis.etjanst.domstol.se | 16,480 |
 
 ### eu
 
@@ -131,12 +131,12 @@ Documents per host of their `source`, per layer (the ten largest).
 | fundamental | 4 | 0 | 0 | 0 |
 | sfs | 14,393 | 257 | 35 | 260 |
 | agency | 293 | 4,440 | 740 | 12 |
-| case_law | 16,477 | 0 | 0 | 0 |
+| case_law | 16,480 | 0 | 0 | 0 |
 | eu | 676 | 0 | 0 | 0 |
 | region | 422 | 10,836 | 428 | 34 |
 | municipality | 202 | 5,032 | 292 | 166 |
 | service | 66 | 0 | 0 | 0 |
-| **all** | **32,533** (59.1 %) | **20,565** (37.3 %) | **1,495** (2.7 %) | **472** (0.9 %) |
+| **all** | **32,536** (59.1 %) | **20,565** (37.3 %) | **1,495** (2.7 %) | **472** (0.9 %) |
 
 OCR text is marked `text_source: ocr` in the frontmatter and may contain misread characters; the PDF stays the authoritative source.
 
@@ -372,7 +372,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 
 ### Corpus audit
 
-- Documents checked: 55,065
+- Documents checked: 55,068
 - Schema errors: 0; duplicate ids: 0; path mismatches: 0
 - Text-quality flags: print_only 259, replacement_character 97, short_body 548
 - Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,174 of 40,235 (mostly older amending acts, which are not collected as documents of their own)
