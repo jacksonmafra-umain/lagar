@@ -217,7 +217,7 @@
       {
         "name": "KOVFS",
         "status": "collected",
-        "documents": 22,
+        "documents": 23,
         "url": "https://publikationer.konsumentverket.se/filtrera-fram-forfattningssamling",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/179",
         "description": null,
@@ -297,7 +297,7 @@
       {
         "name": "MIGRFS",
         "status": "collected",
-        "documents": 21,
+        "documents": 22,
         "url": "https://www.migrationsverket.se/om-migrationsverket/styrning-och-uppfoljning/foreskrifter.html",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/187",
         "description": "Migrationsverket är förvaltningsmyndighet för frågor som rör uppehållstillstånd, arbetstillstånd, uppehållsrätt, visering, mottagande av asylsökande inklusive boenden, anvisning till kommuner av ensamkommande barn, anvisning till kommuner av nyanlända och personer med tillfälligt skydd, självmant återvändande, medborgarskap, och återvandring. Föreskrifterna innehåller bestämmelser på dessa områden.",
@@ -327,7 +327,7 @@
       {
         "name": "NFS",
         "status": "collected",
-        "documents": 165,
+        "documents": 166,
         "url": "https://www.naturvardsverket.se/nfs",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/190",
         "description": "Naturvårdsverket ansvarar för frågor som handlar om klimat och luft, mark, biologisk mångfald, förorenade områden, kretslopp och avfall, resurseffektivitet, miljöövervakning, jakt och vilt samt miljöforskning.",
@@ -357,7 +357,7 @@
       {
         "name": "PRVFS",
         "status": "collected",
-        "documents": 17,
+        "documents": 18,
         "url": "https://www.prv.se/sv/om-oss/var-verksamhet/styrdokument/prvs-forfattningssamling/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/193",
         "description": null,
@@ -487,7 +487,7 @@
       {
         "name": "STEMFS",
         "status": "collected",
-        "documents": 65,
+        "documents": 67,
         "url": "https://energimyndigheten.a-w2m.se/System/TemplateNavigate.aspx?p=Arkitektkopia&l=t&view=672&cat=%2FF%C3%B6reskrifter",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/209",
         "description": "Föreskrifter om bland annat försörjningsberedskap och säkerhetsskydd för olika energislag, klimat och hållbarhet på energiområdet, elcertifikat med mera.",
