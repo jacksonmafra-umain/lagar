@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-03T07:41:34Z",
- "documents": 55071,
+ "generated_at": "2026-12-03T05:41:58Z",
+ "documents": 55068,
  "layers": {
   "fundamental": {
    "documents": 4,
    "types": {
     "fundamental_law": {
      "documents": 4,
-     "sections": 496,
-     "words": 33595
+     "sections": 907,
+     "words": 61455
     }
    },
    "issuers": 1,
@@ -27,18 +27,18 @@
    "types": {
     "act": {
      "documents": 3000,
-     "sections": 93824,
-     "words": 8816373
+     "sections": 93900,
+     "words": 8826439
     },
     "ordinance": {
      "documents": 6592,
-     "sections": 101907,
-     "words": 6891426
+     "sections": 102322,
+     "words": 6930533
     },
     "other_statute": {
      "documents": 1838,
-     "sections": 12465,
-     "words": 1343577
+     "sections": 12476,
+     "words": 1345076
     },
     "treaty": {
      "documents": 3515,
@@ -59,18 +59,18 @@
    }
   },
   "agency": {
-   "documents": 5491,
+   "documents": 5485,
    "types": {
     "agency_regulation": {
-     "documents": 5491,
-     "sections": 61439,
-     "words": 14360887
+     "documents": 5485,
+     "sections": 61400,
+     "words": 14315308
     }
    },
    "issuers": 77,
    "text": {
     "web": 293,
-    "pdf": 4446,
+    "pdf": 4440,
     "ocr": 740,
     "none": 12
    },
@@ -80,7 +80,7 @@
     "transportstyrelsen.se": 709,
     "lagrummet.forsakringskassan.se": 368,
     "regelverk.swedac.se": 189,
-    "naturvardsverket.se": 166,
+    "naturvardsverket.se": 165,
     "domstol.se": 154,
     "socialstyrelsen.se": 126,
     "fi.se": 121,
@@ -88,7 +88,7 @@
     "polisen.se": 80,
     "mcf.se": 78,
     "kammarkollegiet.se": 74,
-    "energimyndigheten.a-w2m.se": 67,
+    "energimyndigheten.a-w2m.se": 65,
     "csn.se": 63,
     "forsvarsmakten.se": 61,
     "scb.se": 51,
@@ -103,14 +103,14 @@
     "havochvatten.se": 29,
     "tullverket.se": 24,
     "aklagare.se": 23,
-    "publikationer.konsumentverket.se": 23,
-    "migrationsverket.se": 22,
+    "publikationer.konsumentverket.se": 22,
     "data.riksdagen.se": 22,
+    "migrationsverket.se": 21,
     "lantmateriet.se": 20,
-    "prv.se": 18,
     "skogsstyrelsen.se": 18,
     "bfn.se": 17,
     "kriminalvarden.se": 17,
+    "prv.se": 17,
     "val.se": 17,
     "av.se": 15,
     "spelinspektionen.se": 15,
@@ -143,7 +143,7 @@
    }
   },
   "case_law": {
-   "documents": 16477,
+   "documents": 16480,
    "types": {
     "case_report": {
      "documents": 16406,
@@ -151,20 +151,20 @@
      "words": 55715883
     },
     "case_notice": {
-     "documents": 71,
-     "sections": 4,
-     "words": 93635
+     "documents": 74,
+     "sections": 5,
+     "words": 113796
     }
    },
    "issuers": 20,
    "text": {
-    "web": 16477,
+    "web": 16480,
     "pdf": 0,
     "ocr": 0,
     "none": 0
    },
    "hosts": {
-    "rattspraxis.etjanst.domstol.se": 16477
+    "rattspraxis.etjanst.domstol.se": 16480
    }
   },
   "eu": {
@@ -561,8 +561,8 @@
   }
  },
  "text": {
-  "web": 32533,
-  "pdf": 20571,
+  "web": 32536,
+  "pdf": 20565,
   "ocr": 1495,
   "none": 472
  },
@@ -585,7 +585,7 @@
  "pdf": {
   "agency": {
    "issuers": 75,
-   "documents": 5415,
+   "documents": 5409,
    "issuers_with_scans": 12,
    "scanned": 743,
    "ocr": 740,
@@ -630,8 +630,8 @@
    "pdf": 60
   },
   "agency: Konsumentverket": {
-   "documents": 23,
-   "pdf": 22,
+   "documents": 22,
+   "pdf": 21,
    "ocr": 1,
    "scanned": 1
   },
@@ -643,8 +643,8 @@
    "ocr": 1
   },
   "agency: Naturvårdsverket": {
-   "documents": 166,
-   "pdf": 157,
+   "documents": 165,
+   "pdf": 156,
    "ocr": 9,
    "scanned": 9
   },
@@ -681,8 +681,8 @@
    "none": 1
   },
   "agency: Statens energimyndighet": {
-   "documents": 67,
-   "pdf": 64,
+   "documents": 65,
+   "pdf": 62,
    "ocr": 3,
    "scanned": 3
   },
@@ -1697,7 +1697,7 @@
  },
  "quality": {
   "audit": {
-   "documents": 55071,
+   "documents": 55068,
    "schema_errors": 0,
    "duplicate_ids": 0,
    "path_mismatches": 0,
@@ -1706,8 +1706,8 @@
     "short_body": 548,
     "print_only": 259
    },
-   "unresolved_references": 40018,
-   "references": 40079
+   "unresolved_references": 40174,
+   "references": 40235
   },
   "sfs_pdf_verification": {
    "statuses": {
