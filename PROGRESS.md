@@ -191,7 +191,7 @@ Targets:
 
 ## Integrity
 
-Audit of 55074 documents (2026-12-04T06:04:57Z):
+Audit of 55074 documents (2026-12-04T14:01:13Z):
 
 - schema errors: 0
 - duplicate ids: 0
@@ -201,4 +201,6 @@ Audit of 55074 documents (2026-12-04T06:04:57Z):
 
 ## Public service links
 
-66 source pages checked: 66 ok, 0 moved, 0 dead, 0 failed (`sources/services-manifest.json`); details in [STATISTICS.md](STATISTICS.md).
+66 source pages checked: 65 ok, 0 moved, 0 dead, 1 failed (`sources/services-manifest.json`); details in [STATISTICS.md](STATISTICS.md).
+
+Failed: hemtjanst.

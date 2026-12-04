@@ -1,6 +1,6 @@
 # Corpus statistics
 
-Generated 2026-12-04T06:05:11Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-04T14:01:30Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
@@ -22,7 +22,7 @@ The corpus holds 55,074 documents in 8 layers.
 | eu | eu_judgment | 606 | 35 | 3,656,195 |
 | region | county_regulation | 11,720 | 14,273 | 11,040,578 |
 | municipality | municipal_regulation | 5,692 | 46,433 | 12,793,249 |
-| service | public_service | 66 | 0 | 2,991 |
+| service | public_service | 66 | 0 | 2,993 |
 
 Sections count paragraphs that open with a section number (`1 §`, `2 a §`); case law and EU documents have none.
 
@@ -366,7 +366,11 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 
 ### Source pages
 
-66 source pages checked: 66 ok, 0 moved, 0 dead, 0 failed (`sources/services-manifest.json`, written by the weekly services sync). A moved page redirects elsewhere and its curated `source` should be updated; a dead page answers 404 or 410; a failed page could not be read. The corpus keeps the last text read from a page that is moved, dead or failed.
+66 source pages checked: 65 ok, 0 moved, 0 dead, 1 failed (`sources/services-manifest.json`, written by the weekly services sync). A moved page redirects elsewhere and its curated `source` should be updated; a dead page answers 404 or 410; a failed page could not be read. The corpus keeps the last text read from a page that is moved, dead or failed.
+
+Failed:
+
+- hemtjanst: https://aldreguiden.se/robots.txt redirects to another host: https://www.aldreguiden.se/robots.txt (https://aldreguiden.se/mer-om-aldreomsorg/rattigheter/)
 
 ## Quality and accuracy
 

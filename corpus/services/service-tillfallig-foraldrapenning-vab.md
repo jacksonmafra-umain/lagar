@@ -15,8 +15,8 @@ eli: null
 language: "sv"
 authoritative: false
 source: "https://www.forsakringskassan.se/privatperson/familj-och-barn/vab-for-barn-under-12-ar"
-source_sha256: "41134d01b2498c0170d33d702a62e851611d96fc62e7d7c7b6d81a170a469839"
-fetched_at: "2026-11-13T12:18:52Z"
+source_sha256: "69236fb748609996d77d717845e6fd8c3ad5756073adfb5e69e982dbe93b1deb"
+fetched_at: "2026-12-04T13:57:34Z"
 issuer: "Försäkringskassan"
 based_on: ["sfs-2010-110"]
 audience: ["private"]
@@ -29,6 +29,6 @@ template: false
 ---
 # Vab för barn under 12 år
 
-När du avstår från att jobba eller går miste om ersättning från a‑kassa för att ta hand om ett sjukt barn kan du få tillfällig föräldrapenning (vab).
+När du avstår från att jobba eller går miste om ersättning från a‑kassa för att ta hand om ett sjukt barn kan du få ersättning för vab (tillfällig föräldrapenning).
 
 Källa: [Försäkringskassan](https://www.forsakringskassan.se/privatperson/familj-och-barn/vab-for-barn-under-12-ar)
