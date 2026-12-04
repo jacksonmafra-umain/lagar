@@ -1,6 +1,6 @@
 # Corpus statistics
 
-Generated 2026-12-04T13:59:53Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-04T14:01:30Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
