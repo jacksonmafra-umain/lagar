@@ -13,8 +13,8 @@
         "1920:859",
         "1921:21"
       ],
-      "total": 34025,
-      "unknown": 34001
+      "total": 34037,
+      "unknown": 34013
     },
     "amended_through": {
       "sample": [
@@ -29,8 +29,8 @@
         "1944:649",
         "1946:851"
       ],
-      "total": 5789,
-      "unknown": 5752
+      "total": 5790,
+      "unknown": 5753
     },
     "reprinted_by": {
       "sample": [
@@ -52,7 +52,7 @@
   "documents": 55074,
   "duplicate_ids": [],
   "fsck": null,
-  "generated_at": "2026-12-04T05:40:57Z",
+  "generated_at": "2026-12-04T06:03:38Z",
   "path_mismatches": [],
   "schema_errors": [],
   "text_quality": [
