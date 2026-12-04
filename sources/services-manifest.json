@@ -25,16 +25,16 @@
       "title": "Aktivitetsersättning för unga vuxna - Försäkringskassan"
     },
     {
-      "fetched_at": "2026-11-13T12:32:00Z",
+      "fetched_at": "2026-12-04T13:58:31Z",
       "final_url": "https://polisen.se/tjanster-tillstand/ta-del-av-allman-handling/",
       "last_modified": null,
       "lead_source": "ingress",
       "result": "ok",
-      "sha256": "c72985a756a27bd55684f72bc6ed5e959884d029ed7a97ec7b321fc1767fe0ad",
+      "sha256": "267e2e74b4fc500590e5b9f16d1a0199ebafc9bc9b8ab194c4cdeddeee690328",
       "slug": "allman-handling-polisen",
       "source": "https://polisen.se/tjanster-tillstand/ta-del-av-allman-handling/",
       "status": 200,
-      "title": "Ta del av allmän handling | Polisen"
+      "title": "Ta del av allmän handling och förundersökning | Polisen"
     },
     {
       "fetched_at": "2026-11-13T12:31:22Z",
@@ -277,28 +277,29 @@
       "title": "Gravid och kan inte jobba – graviditetspenning - Försäkringskassan"
     },
     {
-      "fetched_at": "2026-11-13T13:00:01Z",
+      "error": "https://aldreguiden.se/robots.txt redirects to another host: https://www.aldreguiden.se/robots.txt",
+      "fetched_at": "2026-12-04T13:59:08Z",
       "final_url": "https://aldreguiden.se/mer-om-aldreomsorg/rattigheter/",
       "last_modified": null,
-      "lead_source": "ingress",
-      "result": "ok",
-      "sha256": "57a679590d169c2c8425c2de406db7c61518e857ce9e0dd0648215bbdf32b4ea",
+      "lead_source": null,
+      "result": "error",
+      "sha256": null,
       "slug": "hemtjanst",
       "source": "https://aldreguiden.se/mer-om-aldreomsorg/rattigheter/",
-      "status": 200,
-      "title": "Dina rättigheter - Äldreguiden"
+      "status": null,
+      "title": null
     },
     {
-      "fetched_at": "2026-11-13T12:31:52Z",
+      "fetched_at": "2026-12-04T13:58:23Z",
       "final_url": "https://polisen.se/tjanster-tillstand/hittegods/",
       "last_modified": null,
       "lead_source": "ingress",
       "result": "ok",
-      "sha256": "364cdc57f157348b182f1fd628b0dbe916101793ffe863eaff0cc9a39fa88079",
+      "sha256": "91168a3aa54217e6c817e0d7097359db7c940eefdbaef5148b8030a831491836",
       "slug": "hittegods-forlustanmalan",
       "source": "https://polisen.se/tjanster-tillstand/hittegods/",
       "status": 200,
-      "title": "Förlust och hittegods | Polisen"
+      "title": "Hittegods – har du hittat något? Regler, hittelön | Polisen"
     },
     {
       "fetched_at": "2026-11-13T12:31:29Z",
@@ -577,12 +578,12 @@
       "title": "Svenskt medborgarskap – Migrationsverket"
     },
     {
-      "fetched_at": "2026-11-13T12:31:11Z",
+      "fetched_at": "2026-12-04T13:57:34Z",
       "final_url": "https://www.forsakringskassan.se/privatperson/familj-och-barn/vab-for-barn-under-12-ar",
       "last_modified": null,
       "lead_source": "ingress",
       "result": "ok",
-      "sha256": "bfc987a2a59e2ae577b22a82e1efbebc3ac13df54b7d51003441e4811f540289",
+      "sha256": "83ea570909dfc5cde567b16424ad73795b5ffa5a76f59689bd19dd931f4873d1",
       "slug": "tillfallig-foraldrapenning-vab",
       "source": "https://www.forsakringskassan.se/privatperson/familj-och-barn/vab-for-barn-under-12-ar",
       "status": 200,
@@ -745,16 +746,16 @@
       "title": "Ha utländskt körkort i Sverige - Transportstyrelsen"
     },
     {
-      "fetched_at": "2026-11-13T12:31:58Z",
+      "fetched_at": "2026-12-04T13:58:29Z",
       "final_url": "https://polisen.se/tjanster-tillstand/vapen-regler-och-tillstand/ansok-om-vapentillstand/",
       "last_modified": null,
       "lead_source": "ingress",
       "result": "ok",
-      "sha256": "66abcfd15839fe6a2d7cb0b91d78c9c314c9a13210e79e05cb4830f9e58f8ea3",
+      "sha256": "f368345b1e6cf7ba60f66f718e222d1db4b36851839f3f88e6aede035322151c",
       "slug": "vapentillstand",
       "source": "https://polisen.se/tjanster-tillstand/vapen-regler-och-tillstand/ansok-om-vapentillstand/",
       "status": 200,
-      "title": "E-tjänster för vapentillstånd | Polisen"
+      "title": "Ansök om vapenlicens i polisens e-tjänst | Polisen"
     },
     {
       "fetched_at": "2026-11-13T13:00:08Z",

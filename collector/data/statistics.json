@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:05:11Z",
+ "generated_at": "2026-12-04T13:59:53Z",
  "documents": 55074,
  "layers": {
   "fundamental": {
@@ -533,7 +533,7 @@
     "public_service": {
      "documents": 66,
      "sections": 0,
-     "words": 2991
+     "words": 2993
     }
    },
    "issuers": 12,
@@ -2258,10 +2258,18 @@
   },
   "links": {
    "checked": 66,
-   "ok": 66,
+   "ok": 65,
    "moved": [],
    "dead": [],
-   "failed": []
+   "failed": [
+    {
+     "slug": "hemtjanst",
+     "source": "https://aldreguiden.se/mer-om-aldreomsorg/rattigheter/",
+     "result": "error",
+     "status": null,
+     "error": "https://aldreguiden.se/robots.txt redirects to another host: https://www.aldreguiden.se/robots.txt"
+    }
+   ]
   }
  }
 }
