@@ -181,6 +181,15 @@
       "url": "https://publications.europa.eu/resource/cellar/e56fc708-95ab-11f1-9262-01aa75ed71a1.0024.02/DOC_1"
     },
     {
+      "bytes": 1755396,
+      "celex": "02017R0745-20261109",
+      "content_type": "application/xhtml+xml",
+      "id": "eu-02017r0745-20261109",
+      "retrieved_at": "2026-12-04T05:38:32Z",
+      "sha256": "da6447db4f103fad19ad1dabc395522d3073abef4b48e20616fa3c3c7d75f339",
+      "url": "https://publications.europa.eu/resource/cellar/6b8f1c36-d230-11f1-9458-01aa75ed71a1.0023.02/DOC_1"
+    },
+    {
       "bytes": 989849,
       "celex": "02018L1972-20241018",
       "content_type": "application/xhtml+xml",
