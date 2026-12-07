@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T14:30:57Z",
- "documents": 55074,
+ "generated_at": "2026-12-07T16:25:02Z",
+ "documents": 55085,
  "layers": {
   "fundamental": {
    "documents": 4,
@@ -203,23 +203,23 @@
    }
   },
   "region": {
-   "documents": 11720,
+   "documents": 11731,
    "types": {
     "county_regulation": {
-     "documents": 11720,
-     "sections": 14273,
-     "words": 11040578
+     "documents": 11731,
+     "sections": 14302,
+     "words": 11047816
     }
    },
    "issuers": 21,
    "text": {
-    "web": 422,
-    "pdf": 10836,
+    "web": 423,
+    "pdf": 10846,
     "ocr": 428,
     "none": 34
    },
    "hosts": {
-    "lansstyrelsen.se": 11720
+    "lansstyrelsen.se": 11731
    }
   },
   "municipality": {
@@ -561,8 +561,8 @@
   }
  },
  "text": {
-  "web": 32536,
-  "pdf": 20571,
+  "web": 32537,
+  "pdf": 20581,
   "ocr": 1495,
   "none": 472
  },
@@ -601,7 +601,7 @@
   },
   "region": {
    "issuers": 21,
-   "documents": 11659,
+   "documents": 11670,
    "issuers_with_scans": 15,
    "scanned": 462,
    "ocr": 428,
@@ -1590,10 +1590,10 @@
    "scanned": 1
   },
   "region: Länsstyrelsen i Blekinge län": {
-   "documents": 981,
+   "documents": 983,
    "ocr": 112,
    "scanned": 123,
-   "pdf": 858,
+   "pdf": 860,
    "none": 11
   },
   "region: Länsstyrelsen i Dalarnas län": {
@@ -1610,15 +1610,15 @@
    "scanned": 1
   },
   "region: Länsstyrelsen i Jämtlands län": {
-   "documents": 1651,
-   "pdf": 1626,
+   "documents": 1652,
+   "pdf": 1627,
    "ocr": 19,
    "scanned": 25,
    "none": 6
   },
   "region: Länsstyrelsen i Kalmar län": {
-   "documents": 1419,
-   "pdf": 1333,
+   "documents": 1422,
+   "pdf": 1336,
    "ocr": 81,
    "scanned": 86,
    "none": 5
@@ -1631,8 +1631,8 @@
    "pdf": 284
   },
   "region: Länsstyrelsen i Norrbottens län": {
-   "documents": 746,
-   "pdf": 744,
+   "documents": 747,
+   "pdf": 745,
    "ocr": 2,
    "scanned": 2
   },
@@ -1643,8 +1643,8 @@
    "pdf": 321
   },
   "region: Länsstyrelsen i Uppsala län": {
-   "documents": 391,
-   "pdf": 383,
+   "documents": 392,
+   "pdf": 384,
    "ocr": 8,
    "scanned": 8
   },
@@ -1697,7 +1697,7 @@
  },
  "quality": {
   "audit": {
-   "documents": 55074,
+   "documents": 55085,
    "schema_errors": 0,
    "duplicate_ids": 0,
    "path_mismatches": 0,

@@ -9458,6 +9458,21 @@
       "published": "2026-11-16"
     },
     {
+      "detail_url": "https://www.lansstyrelsen.se/uppsala/om-oss/om-lansstyrelsen-i-uppsala-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 96037,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-07T16:20:51Z",
+          "sha256": "f6e0fe20a7ba8dcc1f50446888e21137a3c8da037b0f632873a913edfea1a6a6",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.4df4c9ea1a235a922e5dfd/1796206667883/03FS%202026_18%20L%C3%A4nsstyrelsen%20i%20Uppsala%20l%C3%A4ns%20f%C3%B6reskrifter%20om%20L%C3%A5ngmossen%20naturreservat.pdf"
+        }
+      ],
+      "number": "03FS 2026:18",
+      "published": "2026-12-04"
+    },
+    {
       "detail_url": "https://www.lansstyrelsen.se/sodermanland/om-oss/om-lansstyrelsen-i-sodermanlands-lan/lanets-forfattningssamling.html",
       "files": [
         {
@@ -55654,6 +55669,51 @@
       "published": "2026-11-20"
     },
     {
+      "detail_url": "https://www.lansstyrelsen.se/kalmar/om-oss/om-lansstyrelsen-kalmar-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 371444,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-07T16:21:29Z",
+          "sha256": "1684ccde599c93af5bbb6847adbbf4f95de476e1d6a3a6ac6983424526e281e2",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022df77/1796139055837/202621%20F%C3%B6reskrifter%20Moreravinen.pdf"
+        }
+      ],
+      "number": "08FS 2026:21",
+      "published": null
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/kalmar/om-oss/om-lansstyrelsen-kalmar-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 475999,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-07T16:21:31Z",
+          "sha256": "5dc90e885dc9a204747f78252f89e4b030588a9041b52c682af493aae11748c6",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022df78/1796139055868/202622%20F%C3%B6reskrifter%20N%C3%B6tebro.pdf"
+        }
+      ],
+      "number": "08FS 2026:22",
+      "published": "2026-12-01"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/kalmar/om-oss/om-lansstyrelsen-kalmar-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 401701,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-07T16:21:32Z",
+          "sha256": "eaa84f01d0794a4d015f871aa157f67287952efb7af211ad7aae41a70e8eabb7",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.33c8c1631a235ad751b2993/1796223029310/202623%20F%C3%B6reskrift%20om%20ut%C3%B6kning%20av%20naturreservatet%20Skeppers%C3%A4ng%20i%20Borgholms%20kommun.pdf"
+        }
+      ],
+      "number": "08FS 2026:23",
+      "published": "2026-12-01"
+    },
+    {
       "detail_url": "https://www.lansstyrelsen.se/gotland/om-oss/om-lansstyrelsen-i-gotlands-lan/lanets-forfattningssamling.html",
       "files": [
         {
@@ -72150,6 +72210,36 @@
       "published": null
     },
     {
+      "detail_url": "https://www.lansstyrelsen.se/blekinge/om-oss/om-lansstyrelsen-blekinge/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 441416,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-07T16:21:46Z",
+          "sha256": "a8b477cb0c5075de7809a8af1ed28ff4f9d71b113a40fdab34028e276512915c",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2c0e30181a22c62a022d5d1/1796135398740/10FS%202026:15.pdf"
+        }
+      ],
+      "number": "10FS 2026:15",
+      "published": null
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/blekinge/om-oss/om-lansstyrelsen-blekinge/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 519647,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-07T16:21:47Z",
+          "sha256": "4842c395132e6fe6f18edef1a8dcb5390a781d39ad5bc9c5af7ebe84d5b732f1",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.7313d9e91a235a4c18d28c7/1796219522815/10FS%202026:16.pdf"
+        }
+      ],
+      "number": "10FS 2026:16",
+      "published": null
+    },
+    {
       "detail_url": "https://www.lansstyrelsen.se/skane/om-oss/om-lansstyrelsen-skane/lanets-forfattningssamling.html",
       "files": [
         {
@@ -81587,6 +81677,21 @@
       "published": "2026-11-09"
     },
     {
+      "detail_url": "https://www.lansstyrelsen.se/skane/om-oss/om-lansstyrelsen-skane/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 184131,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-07T16:22:01Z",
+          "sha256": "e2a076e754d4fa7f8b8b88a0e6f91adb1edc1ef85700448e45510c0d3da98833",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.7313d9e91a235a4c18d2020/1796215773774/FS%202026-22%20Sj%C3%B6trafik%20-%20Pr%C3%A4sttorpssj%C3%B6n%20-%20H%C3%B6%C3%B6rs%20kommun.pdf"
+        }
+      ],
+      "number": "12FS 2026:22",
+      "published": "2026-12-02"
+    },
+    {
       "detail_url": "https://www.lansstyrelsen.se/halland/om-oss/om-lansstyrelsen-i-hallands-lan/lanets-forfattningssamling/forfattningar-2021/forfattningar/2021-01-22-13-fs-20211.html",
       "files": [],
       "number": "13FS 2021:1",
@@ -90208,6 +90313,21 @@
       ],
       "number": "17FS 2026:14",
       "published": "2026-11-25"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/varmland/om-oss/om-lansstyrelsen-varmland/forfattningar.html",
+      "files": [
+        {
+          "bytes": 117393,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-07T16:22:53Z",
+          "sha256": "04ce8214b983740e125803c9d1e0fc55a3adc85a6a4332b766d6202e5dbb1d8e",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.661e9d8b1a2358b29ee7dd/1796202628624/17%20FS%202026_15%20Inr%C3%A4ttande%20av%20Billans%20NRV.pdf"
+        }
+      ],
+      "number": "17FS 2026:15",
+      "published": "2026-12-02"
     },
     {
       "detail_url": "https://www.lansstyrelsen.se/orebro/om-oss/lanets-forfattningssamling.html",
@@ -130105,6 +130225,20 @@
       "published": "2026-11-13"
     },
     {
+      "detail_url": "https://www.lansstyrelsen.se/gavleborg/om-oss/om-lansstyrelsen-i-gavleborgs-lan/lanets-forfattningssamling/forfattningar-2026/forfattningssamling-2026/2026-12-04-21fs-202613.html",
+      "files": [
+        {
+          "bytes": 574968,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-07T16:23:49Z",
+          "sha256": "c28d0ffd066ac6347b7748eaa5f7803694f96809ee57b38fee7b025535e302ad",
+          "url": "https://www.lansstyrelsen.se/download/18.4df4c9ea1a235a922e5181c4/1796361171858/Beslut%20om%20f%C3%B6rfattningssamling%20f%C3%B6r%20Ornskarpen.pdf"
+        }
+      ],
+      "number": "21FS 2026:13",
+      "published": null
+    },
+    {
       "detail_url": "https://www.lansstyrelsen.se/vasternorrland/om-oss/om-lansstyrelsen-i-vasternorrlands-lan/lanets-forfattningssamling.html",
       "files": [
         {
@@ -163194,6 +163328,21 @@
       "published": "2026-11-17"
     },
     {
+      "detail_url": "https://www.lansstyrelsen.se/jamtland/om-oss/om-lansstyrelsen-i-jamtlands-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 357185,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-07T16:24:06Z",
+          "sha256": "74306f495647a7aecf6ac40ba7bd3960ffcecd7d2b66408633af867585717309",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.7313d9e91a235a4c18d2c49/1796220574159/23FS%202026-14%20Dalkarlsk%C3%B6lens%20naturreservat,%20H%C3%A4rjedalens%20kommun.pdf"
+        }
+      ],
+      "number": "23FS 2026:14",
+      "published": "2026-12-02"
+    },
+    {
       "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",
       "files": [
         {
@@ -177525,6 +177674,21 @@
       ],
       "number": "25FS 2026:36",
       "published": "2026-11-10"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/norrbotten/om-oss/om-lansstyrelsen-i-norrbottens-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 223472,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-07T16:24:32Z",
+          "sha256": "5d8234959852d90d7c07681b63a4016ee0fad2ff5e8a05229188b975c757f710",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.119071ff1a22c479a5ab72b/1796118276180/25FS%202026_41%20A%2040%20L%C3%A4nsstyrelsen%20i%20Norrbottens%20l%C3%A4ns%20f%C3%B6reskrifter%20om%20fastst%C3%A4llande%20av%20vattenskyddsomr%C3%A5de%20och%20f%C3%B6reskrifter%20f%C3%B6r%20%C3%96vertorne%C3%A5%20vattent%C3%A4kt.pdf"
+        }
+      ],
+      "number": "25FS 2026:41",
+      "published": "2026-11-30"
     }
   ],
   "source": "https://www.lansstyrelsen.se",
