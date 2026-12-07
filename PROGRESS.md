@@ -191,7 +191,7 @@ Targets:
 
 ## Integrity
 
-Audit of 55088 documents (2026-12-07T17:37:44Z):
+Audit of 55088 documents (2026-12-07T17:39:22Z):
 
 - schema errors: 0
 - duplicate ids: 0
