@@ -953,7 +953,7 @@
       {
         "name": "Uppsala län",
         "status": "partial",
-        "documents": 391,
+        "documents": 392,
         "url": "https://www.lansstyrelsen.se/uppsala/om-oss/om-lansstyrelsen-i-uppsala-lan/lanets-forfattningssamling.html",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/224",
         "description": "Uppsala läns författningssamling innehåller bland annat föreskrifter om sjötrafik, natur- och kulturreservat och strandskydd. Föreskrifter om naturskydd finns även centralt hos Naturvårdsverket. Vägtrafikföreskrifter som länsstyrelsen beslutar om finns i Svensk trafikföreskriftssamling (STFS).",
@@ -1013,7 +1013,7 @@
       {
         "name": "Kalmar län",
         "status": "partial",
-        "documents": 1419,
+        "documents": 1422,
         "url": "https://www.lansstyrelsen.se/kalmar/om-oss/om-lansstyrelsen-kalmar-lan/lanets-forfattningssamling.html",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/229",
         "description": "Kalmars läns författningssamling innehåller bland annat föreskrifter om sjötrafik, natur- och kulturreservat och strandskydd. Föreskrifter om naturskydd finns även centralt hos Naturvårdsverket. Vägtrafikföreskrifter som länsstyrelsen beslutar om finns i Svensk trafikföreskriftssamling (STFS).",
@@ -1037,7 +1037,7 @@
       {
         "name": "Blekinge län",
         "status": "partial",
-        "documents": 981,
+        "documents": 983,
         "url": "https://www.lansstyrelsen.se/blekinge/om-oss/om-lansstyrelsen-blekinge/lanets-forfattningssamling.html",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/231",
         "description": "Blekinge läns författningssamling innehåller bland annat föreskrifter om sjötrafik, natur- och kulturreservat och strandskydd. Föreskrifter om naturskydd finns även centralt hos Naturvårdsverket. Vägtrafikföreskrifter som länsstyrelsen beslutar om finns i Svensk trafikföreskriftssamling (STFS).",
@@ -1049,7 +1049,7 @@
       {
         "name": "Skåne län",
         "status": "partial",
-        "documents": 627,
+        "documents": 628,
         "url": "https://www.lansstyrelsen.se/skane/om-oss/om-lansstyrelsen-skane/lanets-forfattningssamling.html",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/232",
         "description": "Skåne läns författningssamling innehåller bland annat föreskrifter om sjötrafik, natur- och kulturreservat och strandskydd. Föreskrifter om naturskydd finns även centralt hos Naturvårdsverket. Vägtrafikföreskrifter som länsstyrelsen beslutar om finns i Svensk trafikföreskriftssamling (STFS).",
@@ -1085,7 +1085,7 @@
       {
         "name": "Värmlands län",
         "status": "partial",
-        "documents": 275,
+        "documents": 276,
         "url": "https://www.lansstyrelsen.se/varmland/om-oss/om-lansstyrelsen-varmland/forfattningar.html",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/235",
         "description": "Värmlands läns författningssamling innehåller bland annat föreskrifter om sjötrafik, natur- och kulturreservat och strandskydd. Föreskrifter om naturskydd finns även centralt hos Naturvårdsverket. Vägtrafikföreskrifter som länsstyrelsen beslutar om finns i Svensk trafikföreskriftssamling (STFS).",
@@ -1133,7 +1133,7 @@
       {
         "name": "Gävleborgs län",
         "status": "partial",
-        "documents": 112,
+        "documents": 113,
         "url": "https://www.lansstyrelsen.se/gavleborg/om-oss/om-lansstyrelsen-i-gavleborgs-lan/lanets-forfattningssamling.html",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/239",
         "description": "Gävleborgs läns författningssamling innehåller bland annat föreskrifter om sjötrafik, natur- och kulturreservat och strandskydd. Föreskrifter om naturskydd finns även centralt hos Naturvårdsverket. Vägtrafikföreskrifter som länsstyrelsen beslutar om finns i Svensk trafikföreskriftssamling (STFS).",
@@ -1157,7 +1157,7 @@
       {
         "name": "Jämtlands län",
         "status": "partial",
-        "documents": 1651,
+        "documents": 1652,
         "url": "https://www.lansstyrelsen.se/jamtland/om-oss/om-lansstyrelsen-i-jamtlands-lan/lanets-forfattningssamling.html",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/241",
         "description": "Jämtlands läns författningssamling innehåller bland annat föreskrifter om sjötrafik, natur- och kulturreservat och strandskydd. Föreskrifter om naturskydd finns även centralt hos Naturvårdsverket. Vägtrafikföreskrifter som länsstyrelsen beslutar om finns i Svensk trafikföreskriftssamling (STFS).",
@@ -1181,7 +1181,7 @@
       {
         "name": "Norrbottens län",
         "status": "partial",
-        "documents": 746,
+        "documents": 747,
         "url": "https://www.lansstyrelsen.se/norrbotten/om-oss/om-lansstyrelsen-i-norrbottens-lan/lanets-forfattningssamling.html",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/243",
         "description": "Norrbottens läns författningssamling innehåller bland annat föreskrifter om sjötrafik, natur- och kulturreservat och strandskydd. Föreskrifter om naturskydd finns även centralt hos Naturvårdsverket. Vägtrafikföreskrifter som länsstyrelsen beslutar om finns i Svensk trafikföreskriftssamling (STFS).",
