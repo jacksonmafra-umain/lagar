@@ -88,7 +88,7 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | agency | KBMFS (KBM) | 1 | 1 | counted | 100.0% |
 | agency | AMSFS (AMS) | 1 | 1 | counted | 100.0% |
 | agency | RA-MS (Riksarkivet) | 1271 | 1270 | counted | 100.0% |
-| case_law | Case law | 16480 | 16640 | counted | 99.0% |
+| case_law | Case law | 16483 | 16640 | counted | 99.1% |
 | sfs | SÖ treaties | 3515 | 3515 | counted | 100.0% |
 | eu | EU law (curated list) | 70 | 70 | curated | 100.0% |
 | eu | EU judgments | 606 | 611 | counted | 99.2% |
@@ -191,7 +191,7 @@ Targets:
 
 ## Integrity
 
-Audit of 55085 documents (2026-12-07T16:26:09Z):
+Audit of 55088 documents (2026-12-07T17:37:44Z):
 
 - schema errors: 0
 - duplicate ids: 0

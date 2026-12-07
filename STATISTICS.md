@@ -1,10 +1,10 @@
 # Corpus statistics
 
-Generated 2026-12-07T16:26:23Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-07T17:38:01Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
-The corpus holds 55,085 documents in 8 layers.
+The corpus holds 55,088 documents in 8 layers.
 
 | layer | type | documents | sections (§) | words |
 | --- | --- | ---: | ---: | ---: |
@@ -14,7 +14,7 @@ The corpus holds 55,085 documents in 8 layers.
 | sfs | other_statute | 1,838 | 12,479 | 1,347,218 |
 | sfs | treaty | 3,515 | 75 | 2,002,459 |
 | agency | agency_regulation | 5,491 | 61,439 | 14,360,887 |
-| case_law | case_report | 16,406 | 715 | 55,715,883 |
+| case_law | case_report | 16,409 | 715 | 55,729,170 |
 | case_law | case_notice | 74 | 5 | 113,796 |
 | eu | eu_regulation | 40 | 0 | 2,194,342 |
 | eu | eu_directive | 28 | 0 | 651,177 |
@@ -78,7 +78,7 @@ Documents per host of their `source`, per layer (the ten largest).
 
 | host | documents |
 | --- | ---: |
-| rattspraxis.etjanst.domstol.se | 16,480 |
+| rattspraxis.etjanst.domstol.se | 16,483 |
 
 ### eu
 
@@ -131,12 +131,12 @@ Documents per host of their `source`, per layer (the ten largest).
 | fundamental | 4 | 0 | 0 | 0 |
 | sfs | 14,393 | 257 | 35 | 260 |
 | agency | 293 | 4,446 | 740 | 12 |
-| case_law | 16,480 | 0 | 0 | 0 |
+| case_law | 16,483 | 0 | 0 | 0 |
 | eu | 676 | 0 | 0 | 0 |
 | region | 423 | 10,846 | 428 | 34 |
 | municipality | 202 | 5,032 | 292 | 166 |
 | service | 66 | 0 | 0 | 0 |
-| **all** | **32,537** (59.1 %) | **20,581** (37.4 %) | **1,495** (2.7 %) | **472** (0.9 %) |
+| **all** | **32,540** (59.1 %) | **20,581** (37.4 %) | **1,495** (2.7 %) | **472** (0.9 %) |
 
 OCR text is marked `text_source: ocr` in the frontmatter and may contain misread characters; the PDF stays the authoritative source.
 
@@ -376,7 +376,7 @@ Failed:
 
 ### Corpus audit
 
-- Documents checked: 55,085
+- Documents checked: 55,088
 - Schema errors: 0; duplicate ids: 0; path mismatches: 0
 - Text-quality flags: print_only 259, replacement_character 97, short_body 548
 - Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,188 of 40,249 (mostly older amending acts, which are not collected as documents of their own)
