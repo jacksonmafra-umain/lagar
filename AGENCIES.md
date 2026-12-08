@@ -12,7 +12,7 @@ Which Swedish legal sources the corpus processes and which it does not, with the
 | not collected: blocked by a WAF | 5 |
 | not collected: API key needed | 1 |
 
-Other layers in the corpus: 4 fundamental laws, 11430 SFS statutes, 16483 case-law documents, 676 EU documents (a curated list, from the Publications Office Cellar).
+Other layers in the corpus: 4 fundamental laws, 11430 SFS statutes, 16494 case-law documents, 676 EU documents (a curated list, from the Publications Office Cellar).
 
 ## Agency regulation series
 
@@ -451,7 +451,7 @@ Every court in Sveriges Domstolar's rättspraxis API. Referat and notiser are co
 | code | court | status | documents | issue | note |
 | --- | --- | --- | ---: | --- | --- |
 | HDO | [Högsta domstolen](https://rattspraxis.etjanst.domstol.se/sok/sokning?filter=domstolskodLista%3D%255B%2522HDO%2522%255D%26arVagledande%3Dtrue%26sortering%3D%2522desc%2522) | collected | 5262 | - | - |
-| ADO | [Arbetsdomstolen](https://rattspraxis.etjanst.domstol.se/sok/sokning?filter=domstolskodLista%3D%255B%2522ADO%2522%255D%26arVagledande%3Dtrue%26sortering%3D%2522desc%2522) | collected | 2038 | - | - |
+| ADO | [Arbetsdomstolen](https://rattspraxis.etjanst.domstol.se/sok/sokning?filter=domstolskodLista%3D%255B%2522ADO%2522%255D%26arVagledande%3Dtrue%26sortering%3D%2522desc%2522) | collected | 2049 | - | - |
 | REGR | [Regeringsrätten](https://rattspraxis.etjanst.domstol.se/sok/sokning?filter=domstolskodLista%3D%255B%2522REGR%2522%255D%26arVagledande%3Dtrue%26sortering%3D%2522desc%2522) | collected | 1726 | - | - |
 | HSV | [Svea hovrätt](https://rattspraxis.etjanst.domstol.se/sok/sokning?filter=domstolskodLista%3D%255B%2522HSV%2522%255D%26arVagledande%3Dtrue%26sortering%3D%2522desc%2522) | collected | 1388 | - | - |
 | HFD | [Högsta förvaltningsdomstolen](https://rattspraxis.etjanst.domstol.se/sok/sokning?filter=domstolskodLista%3D%255B%2522HFD%2522%255D%26arVagledande%3Dtrue%26sortering%3D%2522desc%2522) | collected | 1234 | - | - |
