@@ -1,6 +1,6 @@
 # Corpus statistics
 
-Generated 2026-12-07T17:39:39Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-08T16:55:09Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
@@ -9,9 +9,9 @@ The corpus holds 55,088 documents in 8 layers.
 | layer | type | documents | sections (§) | words |
 | --- | --- | ---: | ---: | ---: |
 | fundamental | fundamental_law | 4 | 907 | 61,455 |
-| sfs | act | 3,000 | 93,882 | 8,824,019 |
-| sfs | ordinance | 6,592 | 102,345 | 6,932,712 |
-| sfs | other_statute | 1,838 | 12,479 | 1,347,218 |
+| sfs | act | 3,000 | 93,788 | 8,821,264 |
+| sfs | ordinance | 6,592 | 102,349 | 6,937,954 |
+| sfs | other_statute | 1,838 | 12,488 | 1,348,413 |
 | sfs | treaty | 3,515 | 75 | 2,002,459 |
 | agency | agency_regulation | 5,491 | 61,439 | 14,360,887 |
 | case_law | case_report | 16,409 | 715 | 55,729,170 |
@@ -379,7 +379,7 @@ Failed:
 - Documents checked: 55,088
 - Schema errors: 0; duplicate ids: 0; path mismatches: 0
 - Text-quality flags: print_only 259, replacement_character 97, short_body 548
-- Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,188 of 40,249 (mostly older amending acts, which are not collected as documents of their own)
+- Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,189 of 40,250 (mostly older amending acts, which are not collected as documents of their own)
 
 ### SFS text against the official PDF
 
