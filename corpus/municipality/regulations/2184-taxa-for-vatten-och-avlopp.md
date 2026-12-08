@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://hudiksvall.se/rest-api/graph-service/preview?documentId=01BIVRHKHCR7EECNU26JAZGHEH2YM3JIMN&currentPageId=4.7d94bc1917448464f8b8405e&name=VA-taxa%202026.pdf&fileType=pdf"
 source_sha256: "721535256672890f600d29b501f219ad4f4a68cde550cb369d2bd2e81f4b9742"
-fetched_at: "2026-10-31T21:35:28Z"
+fetched_at: "2026-12-08T17:12:51Z"
 issuer: "Hudiksvalls kommun"
 region_code: "21"
 municipality_code: "2184"
@@ -63,7 +63,7 @@ Förbrukningsavgiften är rörlig och beror på hur mycket vatten som förbrukas
 Mer information om vattenmätare:\
 Vattenmätare
 
-#### Aktuell VA-avgift
+#### Aktuell VA-avgift 2026
 
 - Grundavgift: 2 400 kronor per fastighet och år
 - Lägenhetsavgift: 2 025 kronor per lägenhet och år
@@ -76,6 +76,12 @@ Av den totala avgiften utgör kostnaden för vatten 40 procent och kostnaden fö
 VA-taxan i sin helhet hittar du via PDF här:
 
 - VA-taxa 2026.pdf
+
+#### Så blir VA-taxan 2027
+
+Från och med 1 januari 2027 kommer en ny taxa att gälla. De nya beloppen och kostnadsexempel hittar du va länken nedan.
+
+Taxa för vatten och avlopp 2027
 
 #### Exempel och förklaringar av VA-taxan
 
