@@ -88,12 +88,12 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | agency | KBMFS (KBM) | 1 | 1 | counted | 100.0% |
 | agency | AMSFS (AMS) | 1 | 1 | counted | 100.0% |
 | agency | RA-MS (Riksarkivet) | 1271 | 1270 | counted | 100.0% |
-| case_law | Case law | 16483 | 16640 | counted | 99.1% |
+| case_law | Case law | 16494 | 16640 | counted | 99.1% |
 | sfs | SÖ treaties | 3515 | 3515 | counted | 100.0% |
 | eu | EU law (curated list) | 70 | 70 | curated | 100.0% |
 | eu | EU judgments | 606 | 611 | counted | 99.2% |
 | region | Regional regulations | 11731 | unknown | unknown | - |
-| municipality | Municipal regulations | 5738 | unknown | unknown | - |
+| municipality | Municipal regulations | 5692 | unknown | unknown | - |
 | service | Public services | 66 | 66 | curated | 100.0% |
 
 Progress is capped at the target; a series without a known target has no percentage.
@@ -191,13 +191,13 @@ Targets:
 
 ## Integrity
 
-Audit of 55134 documents (2026-12-08T17:17:37Z):
+Audit of 55099 documents (2026-12-08T17:16:30Z):
 
 - schema errors: 0
 - duplicate ids: 0
 - path mismatches: 0
 - text-quality flags: 904
-- cross-references not in the corpus: 40188 of 40249 (informational, the corpus is partial)
+- cross-references not in the corpus: 40189 of 40250 (informational, the corpus is partial)
 
 ## Public service links
 
