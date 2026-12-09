@@ -57,7 +57,7 @@
 <text x="16" y="527" fill="#007270">SCB-FS (SCB)</text>
 <rect x="240" y="516" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="516" width="260" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="527" text-anchor="end" fill="#007270">51 / 51 (100.0%)</text>
+<text x="704" y="527" text-anchor="end" fill="#007270">52 / 51 (100.0%)</text>
 <text x="16" y="563" fill="#007270">SGU-FS (SGU)</text>
 <rect x="240" y="552" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="552" width="260" height="16" rx="8" fill="#0f7c7a"/>
@@ -89,7 +89,7 @@
 <text x="16" y="815" fill="#007270">STEMFS (Energimyndigheten)</text>
 <rect x="240" y="804" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="804" width="260" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="815" text-anchor="end" fill="#007270">67 / 65 (100.0%)</text>
+<text x="704" y="815" text-anchor="end" fill="#007270">70 / 65 (100.0%)</text>
 <text x="16" y="851" fill="#007270">TRVFS (Trafikverket)</text>
 <rect x="240" y="840" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="840" width="260" height="16" rx="8" fill="#0f7c7a"/>
@@ -145,7 +145,7 @@
 <text x="16" y="1319" fill="#007270">NFS (Naturvårdsverket)</text>
 <rect x="240" y="1308" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="1308" width="260" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="1319" text-anchor="end" fill="#007270">166 / 166 (100.0%)</text>
+<text x="704" y="1319" text-anchor="end" fill="#007270">169 / 166 (100.0%)</text>
 <text x="16" y="1355" fill="#007270">FKFS (Försäkringskassan)</text>
 <rect x="240" y="1344" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="1344" width="260" height="16" rx="8" fill="#0f7c7a"/>
@@ -201,7 +201,7 @@
 <text x="16" y="1823" fill="#007270">LMFS (LM)</text>
 <rect x="240" y="1812" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="1812" width="260" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="1823" text-anchor="end" fill="#007270">14 / 14 (100.0%)</text>
+<text x="704" y="1823" text-anchor="end" fill="#007270">15 / 14 (100.0%)</text>
 <text x="16" y="1859" fill="#007270">MTFS (TVA)</text>
 <rect x="240" y="1848" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="1848" width="260" height="16" rx="8" fill="#0f7c7a"/>
@@ -249,7 +249,7 @@
 <text x="16" y="2255" fill="#007270">DVFS (DV)</text>
 <rect x="240" y="2244" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="2244" width="260" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="2255" text-anchor="end" fill="#007270">154 / 154 (100.0%)</text>
+<text x="704" y="2255" text-anchor="end" fill="#007270">163 / 154 (100.0%)</text>
 <text x="16" y="2291" fill="#007270">EIFS (Ei)</text>
 <rect x="240" y="2280" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="2280" width="260" height="16" rx="8" fill="#0f7c7a"/>
@@ -329,7 +329,7 @@
 <text x="16" y="2975" fill="#007270">RA-MS (Riksarkivet)</text>
 <rect x="240" y="2964" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="2964" width="260" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="2975" text-anchor="end" fill="#007270">1271 / 1270 (100.0%)</text>
+<text x="704" y="2975" text-anchor="end" fill="#007270">1272 / 1270 (100.0%)</text>
 <text x="16" y="3011" fill="#7a2e4d">Case law</text>
 <rect x="240" y="3000" width="260" height="16" rx="8" fill="#7a2e4d" fill-opacity="0.18"/>
 <rect x="240" y="3000" width="258" height="16" rx="8" fill="#7a2e4d"/>

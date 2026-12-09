@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/4aacb6/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2005-7.pdf"
+source: "https://www.livsmedelsverket.se/4aacb6/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2005/livsfs-2005-7.pdf"
 source_sha256: "5982e5ca39a9b6ddfd631795a054f1a1548317c2b6fa568e57e30124feea184d"
-fetched_at: "2026-10-30T15:19:12Z"
+fetched_at: "2026-12-09T19:17:26Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om epidemiologisk utredning av livsmedelsburna utbrott
@@ -30,7 +30,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2005:7](<https://www.livsmedelsverket.se/4aacb6/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2005-7.pdf>)
+- [LIVSFS 2005:7](<https://www.livsmedelsverket.se/4aacb6/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2005/livsfs-2005-7.pdf>)
 
 ## Författningstext
 

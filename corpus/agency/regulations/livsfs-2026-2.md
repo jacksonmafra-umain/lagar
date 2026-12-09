@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/49e8c8/globalassets/om-oss/lagstiftning/alkoholhaltiga-drycker/livsfs-2026-2-tillg.pdf"
+source: "https://www.livsmedelsverket.se/4ae7d6/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2026/livsfs-2026-2-tillg.pdf"
 source_sha256: "eed4feb5d9965c117491319374698302e060316eace981c49e4756ecfdf2527e"
-fetched_at: "2026-10-31T05:04:28Z"
+fetched_at: "2026-12-09T19:16:23Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om vinprodukter
@@ -30,7 +30,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2026:2](<https://www.livsmedelsverket.se/49e8c8/globalassets/om-oss/lagstiftning/alkoholhaltiga-drycker/livsfs-2026-2-tillg.pdf>)
+- [LIVSFS 2026:2](<https://www.livsmedelsverket.se/4ae7d6/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2026/livsfs-2026-2-tillg.pdf>)
 
 ## Författningstext
 

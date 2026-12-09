@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T17:20:30Z",
- "documents": 55145,
+ "generated_at": "2026-12-09T21:51:01Z",
+ "documents": 55163,
  "layers": {
   "fundamental": {
    "documents": 4,
@@ -59,39 +59,39 @@
    }
   },
   "agency": {
-   "documents": 5491,
+   "documents": 5509,
    "types": {
     "agency_regulation": {
-     "documents": 5491,
-     "sections": 61439,
-     "words": 14360887
+     "documents": 5509,
+     "sections": 61692,
+     "words": 14397405
     }
    },
    "issuers": 77,
    "text": {
-    "web": 293,
-    "pdf": 4446,
+    "web": 294,
+    "pdf": 4463,
     "ocr": 740,
     "none": 12
    },
    "hosts": {
-    "foreskrifter.riksarkivet.se": 1364,
+    "foreskrifter.riksarkivet.se": 1365,
     "skolfs.skolverket.se": 965,
     "transportstyrelsen.se": 709,
     "lagrummet.forsakringskassan.se": 368,
     "regelverk.swedac.se": 189,
-    "naturvardsverket.se": 166,
-    "domstol.se": 154,
+    "naturvardsverket.se": 169,
+    "domstol.se": 163,
     "socialstyrelsen.se": 126,
     "fi.se": 121,
     "pensionsmyndigheten.se": 83,
     "polisen.se": 80,
     "mcf.se": 78,
     "kammarkollegiet.se": 74,
-    "energimyndigheten.a-w2m.se": 67,
+    "energimyndigheten.a-w2m.se": 70,
     "csn.se": 63,
     "forsvarsmakten.se": 61,
-    "scb.se": 51,
+    "scb.se": 52,
     "folkhalsomyndigheten.se": 49,
     "sjofartsverket.se": 48,
     "livsmedelsverket.se": 45,
@@ -106,7 +106,7 @@
     "publikationer.konsumentverket.se": 23,
     "migrationsverket.se": 22,
     "data.riksdagen.se": 22,
-    "lantmateriet.se": 20,
+    "lantmateriet.se": 21,
     "prv.se": 18,
     "skogsstyrelsen.se": 18,
     "bfn.se": 17,
@@ -561,8 +561,8 @@
   }
  },
  "text": {
-  "web": 32551,
-  "pdf": 20626,
+  "web": 32552,
+  "pdf": 20643,
   "ocr": 1496,
   "none": 472
  },
@@ -585,7 +585,7 @@
  "pdf": {
   "agency": {
    "issuers": 75,
-   "documents": 5415,
+   "documents": 5433,
    "issuers_with_scans": 12,
    "scanned": 743,
    "ocr": 740,
@@ -636,15 +636,15 @@
    "scanned": 1
   },
   "agency: Lantmäteriet": {
-   "documents": 20,
-   "pdf": 18,
+   "documents": 21,
+   "pdf": 19,
    "none": 1,
    "scanned": 2,
    "ocr": 1
   },
   "agency: Naturvårdsverket": {
-   "documents": 166,
-   "pdf": 157,
+   "documents": 169,
+   "pdf": 160,
    "ocr": 9,
    "scanned": 9
   },
@@ -655,10 +655,10 @@
    "scanned": 3
   },
   "agency: Riksarkivet": {
-   "documents": 1364,
+   "documents": 1365,
    "ocr": 705,
    "scanned": 707,
-   "pdf": 657,
+   "pdf": 658,
    "none": 2
   },
   "agency: Sametinget": {
@@ -681,8 +681,8 @@
    "none": 1
   },
   "agency: Statens energimyndighet": {
-   "documents": 67,
-   "pdf": 64,
+   "documents": 70,
+   "pdf": 67,
    "ocr": 3,
    "scanned": 3
   },
@@ -1697,7 +1697,7 @@
  },
  "quality": {
   "audit": {
-   "documents": 55145,
+   "documents": 55163,
    "schema_errors": 0,
    "duplicate_ids": 0,
    "path_mismatches": 0,
@@ -1706,8 +1706,8 @@
     "short_body": 548,
     "print_only": 259
    },
-   "unresolved_references": 40189,
-   "references": 40250
+   "unresolved_references": 40196,
+   "references": 40257
   },
   "sfs_pdf_verification": {
    "statuses": {

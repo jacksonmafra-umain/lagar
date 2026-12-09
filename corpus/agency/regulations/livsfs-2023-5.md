@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/4aa8ca/globalassets/om-oss/lagstiftning/forpackn---matrl-i-kontakt-m-livsm/livsfs-2023-5_tillg2.pdf"
+source: "https://www.livsmedelsverket.se/4ae57f/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2023/livsfs-2023-5_tillg2.pdf"
 source_sha256: "0393a5ec5d9d56c4a56842808da1554a65267f115d0430b01df31ac0e5bc451b"
-fetched_at: "2026-11-03T14:51:24Z"
+fetched_at: "2026-12-09T19:16:40Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om material och produkter avsedda att komma i kontakt med livsmedel
@@ -34,7 +34,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2023:5](<https://www.livsmedelsverket.se/4aa8ca/globalassets/om-oss/lagstiftning/forpackn---matrl-i-kontakt-m-livsm/livsfs-2023-5_tillg2.pdf>)
+- [LIVSFS 2023:5](<https://www.livsmedelsverket.se/4ae57f/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2023/livsfs-2023-5_tillg2.pdf>)
 
 ## Författningstext
 

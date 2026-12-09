@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/49f7aa/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2021-9_tillg.pdf"
+source: "https://www.livsmedelsverket.se/49f7aa/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2021/livsfs-2021-9_tillg.pdf"
 source_sha256: "c5ca962a7402be0e93bdc102eb8ca5f2b392dbf695ab62a8fcaaba468cf5c06b"
-fetched_at: "2026-10-31T05:04:52Z"
+fetched_at: "2026-12-09T19:16:48Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om planering av besiktning före och efter slakt
@@ -30,7 +30,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2021:9](<https://www.livsmedelsverket.se/49f7aa/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2021-9_tillg.pdf>)
+- [LIVSFS 2021:9](<https://www.livsmedelsverket.se/49f7aa/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2021/livsfs-2021-9_tillg.pdf>)
 
 ## Författningstext
 

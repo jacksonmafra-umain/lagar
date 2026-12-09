@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/49096c/globalassets/om-oss/lagstiftning/overgripande-lagstiftning/livsfs-2014-1-tryckv-140203.pdf"
+source: "https://www.livsmedelsverket.se/49096c/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2014/livsfs-2014-1-tryckv-140203.pdf"
 source_sha256: "70a38da24416fd23ae9812bc0c9bb8ead24d2f8dd48ddf44c347326b5dca897d"
-fetched_at: "2026-11-03T14:51:45Z"
+fetched_at: "2026-12-09T19:17:00Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets förteckning över gällande föreskrifter
@@ -28,7 +28,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2014:1](<https://www.livsmedelsverket.se/49096c/globalassets/om-oss/lagstiftning/overgripande-lagstiftning/livsfs-2014-1-tryckv-140203.pdf>)
+- [LIVSFS 2014:1](<https://www.livsmedelsverket.se/49096c/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2014/livsfs-2014-1-tryckv-140203.pdf>)
 
 ## Författningstext
 

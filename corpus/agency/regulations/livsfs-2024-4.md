@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/4a8177/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2024-4_web.pdf"
+source: "https://www.livsmedelsverket.se/4ae767/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2024/livsfs-2024-4_web.pdf"
 source_sha256: "8aa29f253371dec0baef83c2b0ad7682c9248e2837b00c0ea970ff98e5bb36a0"
-fetched_at: "2026-10-30T15:14:42Z"
+fetched_at: "2026-12-09T19:16:32Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om handelsnormer för hönsägg
@@ -30,7 +30,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2024:4](<https://www.livsmedelsverket.se/4a8177/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2024-4_web.pdf>)
+- [LIVSFS 2024:4](<https://www.livsmedelsverket.se/4ae767/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2024/livsfs-2024-4_web.pdf>)
 
 ## Författningstext
 

@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/49b4bc/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2023-2_web_tillg.pdf"
+source: "https://www.livsmedelsverket.se/49b4bc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2023/livsfs-2023-2_web_tillg.pdf"
 source_sha256: "6fbc95fd96074c22c544102a47df995d249d64068dd95e7fabf0831ffabdb62a"
-fetched_at: "2026-11-03T14:51:22Z"
+fetched_at: "2026-12-09T19:16:36Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter och allmänna råd om kontrollfrekvens för riskbaserad offentlig kontroll
@@ -33,7 +33,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2023:2](<https://www.livsmedelsverket.se/49b4bc/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2023-2_web_tillg.pdf>)
+- [LIVSFS 2023:2](<https://www.livsmedelsverket.se/49b4bc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2023/livsfs-2023-2_web_tillg.pdf>)
 
 ## Författningstext
 

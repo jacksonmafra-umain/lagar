@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/4a54a4/globalassets/om-oss/lagstiftning/berikn---kosttillsk---livsm-spec-gr-fsmp/livsfs-2022-4_tillg.pdf"
+source: "https://www.livsmedelsverket.se/4a54a4/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2022/livsfs-2022-4_tillg.pdf"
 source_sha256: "69530f43e412c40a1d2d5a1d0eb8baf89d824a160050bb0aa9d6f992e47a1a0e"
-fetched_at: "2026-10-31T05:04:46Z"
+fetched_at: "2026-12-09T19:16:43Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om livsmedel avsedda för särskilda grupper
@@ -30,7 +30,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2022:4](<https://www.livsmedelsverket.se/4a54a4/globalassets/om-oss/lagstiftning/berikn---kosttillsk---livsm-spec-gr-fsmp/livsfs-2022-4_tillg.pdf>)
+- [LIVSFS 2022:4](<https://www.livsmedelsverket.se/4a54a4/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2022/livsfs-2022-4_tillg.pdf>)
 
 ## Författningstext
 

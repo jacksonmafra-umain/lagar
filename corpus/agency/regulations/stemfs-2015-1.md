@@ -7,7 +7,7 @@ number: "STEMFS 2015:1"
 issued: "2015-06-08"
 in_force: "2015-06-18"
 repealed: null
-amended_by: ["STEMFS 2017:1"]
+amended_by: []
 amended_through: null
 reprinted_by: []
 ministry: null
@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=5fa7828bb131411f891bf98860ea1c8c&res=19ca3e593d13443b9b81e7d9ba471eaa&lr=False&fn=STEMFS%202015_1webb.pdf&elp=portal&elt=t&eloid=5fa7828bb131411f891bf98860ea1c8c"
 source_sha256: "2791fb0f3bae3da2ef6faaaec442303bae43a179b53d45e7a4a66c5953104e36"
-fetched_at: "2026-10-30T15:27:17Z"
+fetched_at: "2026-12-09T20:07:40Z"
 issuer: "Statens energimyndighet"
 ---
 # Statens energimyndighets föreskrifter om statligt stöd till energikartläggning; Föreskriften har ändrats, se STEMFS 2017:1.
@@ -27,10 +27,6 @@ Beslutad: 2015-06-08
 Utkom från tryck: 2015-06-17  
 Ikraftträdande: 2015-06-18  
 Version: Grundförfattning
-
-## Ändringsförfattningar
-
-- STEMFS 2017:1
 
 ## Dokument
 

@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/4a924d/globalassets/om-oss/lagstiftning/livsmedelshygien/livsfs-2024-6_web.pdf"
+source: "https://www.livsmedelsverket.se/4ae772/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2024/livsfs-2024-6_web.pdf"
 source_sha256: "a6344e69d1a07ef84e7b4b925d0f7b690c0a8d973646d288c617e302f42c54d9"
-fetched_at: "2026-10-31T05:04:38Z"
+fetched_at: "2026-12-09T19:16:33Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om jägares leveranser av små mängder vildsvin och kött av vildsvin
@@ -30,7 +30,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2024:6](<https://www.livsmedelsverket.se/4a924d/globalassets/om-oss/lagstiftning/livsmedelshygien/livsfs-2024-6_web.pdf>)
+- [LIVSFS 2024:6](<https://www.livsmedelsverket.se/4ae772/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2024/livsfs-2024-6_web.pdf>)
 
 ## Författningstext
 

@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/4aac40/globalassets/om-oss/lagstiftning/frammande-amnen---oonskade/livsfs-2012-3.pdf"
+source: "https://www.livsmedelsverket.se/4aac40/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2012/livsfs-2012-3.pdf"
 source_sha256: "6992aea38a97274919a9753a8bb7fb53fb9cc4ffacc6c2e4ed3c4165d507ff55"
-fetched_at: "2026-10-30T15:18:49Z"
+fetched_at: "2026-12-09T19:17:06Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om främmande ämnen i livsmedel
@@ -34,7 +34,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2012:3](<https://www.livsmedelsverket.se/4aac40/globalassets/om-oss/lagstiftning/frammande-amnen---oonskade/livsfs-2012-3.pdf>)
+- [LIVSFS 2012:3](<https://www.livsmedelsverket.se/4aac40/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2012/livsfs-2012-3.pdf>)
 
 ## Författningstext
 

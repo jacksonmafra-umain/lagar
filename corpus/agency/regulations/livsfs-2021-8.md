@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/49f122/globalassets/om-oss/lagstiftning/avgifter/livsfs-2021-8_tillg.pdf"
+source: "https://www.livsmedelsverket.se/49f122/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2021/livsfs-2021-8_tillg.pdf"
 source_sha256: "5bb13479b06a2c88a00b1b6ea94317b7360b1a6ff4b58d26ddb61fd720180be0"
-fetched_at: "2026-10-31T05:04:51Z"
+fetched_at: "2026-12-09T19:16:47Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om avgifter för offentlig kontroll och annan offentlig verksamhet
@@ -40,7 +40,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2021:8](<https://www.livsmedelsverket.se/49f122/globalassets/om-oss/lagstiftning/avgifter/livsfs-2021-8_tillg.pdf>)
+- [LIVSFS 2021:8](<https://www.livsmedelsverket.se/49f122/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2021/livsfs-2021-8_tillg.pdf>)
 
 ## Författningstext
 

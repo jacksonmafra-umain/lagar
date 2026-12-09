@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/4aa4dd/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2024-8_web.pdf"
+source: "https://www.livsmedelsverket.se/4ae780/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2024/livsfs-2024-8_web.pdf"
 source_sha256: "7a4646c8361a2bec57b50168f346042c8864aae595d0398cbf288d92d1d31f6d"
-fetched_at: "2026-11-03T14:51:21Z"
+fetched_at: "2026-12-09T19:16:35Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om handelsbeteckningar för fiskeri- och vattenbruksprodukter
@@ -30,7 +30,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2024:8](<https://www.livsmedelsverket.se/4aa4dd/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2024-8_web.pdf>)
+- [LIVSFS 2024:8](<https://www.livsmedelsverket.se/4ae780/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2024/livsfs-2024-8_web.pdf>)
 
 ## Författningstext
 
