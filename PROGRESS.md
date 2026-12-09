@@ -19,7 +19,7 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | agency | RGKFS (Riksgälden) | 6 | 6 | counted | 100.0% |
 | agency | RIFS (Revisorsinspektionen) | 14 | 14 | counted | 100.0% |
 | agency | RPSFS (Polisen) | 29 | 29 | counted | 100.0% |
-| agency | SCB-FS (SCB) | 51 | 51 | counted | 100.0% |
+| agency | SCB-FS (SCB) | 52 | 51 | counted | 100.0% |
 | agency | SGU-FS (SGU) | 6 | 6 | counted | 100.0% |
 | agency | SiSFS (SiS) | 30 | 30 | counted | 100.0% |
 | agency | SJÖFS (Sjöfartsverket) | 48 | 44 | counted | 100.0% |
@@ -27,7 +27,7 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | agency | SKSFS (Skogsstyrelsen) | 18 | 18 | counted | 100.0% |
 | agency | SSMFS (SSM) | 41 | 41 | counted | 100.0% |
 | agency | STAFS (Swedac) | 189 | 187 | counted | 100.0% |
-| agency | STEMFS (Energimyndigheten) | 67 | 65 | counted | 100.0% |
+| agency | STEMFS (Energimyndigheten) | 70 | 65 | counted | 100.0% |
 | agency | TRVFS (Trafikverket) | 42 | 42 | counted | 100.0% |
 | agency | TVFS (Tillväxtverket) | 10 | 10 | counted | 100.0% |
 | agency | UFS (Upphandlingsmyndigheten) | 5 | 5 | counted | 100.0% |
@@ -41,7 +41,7 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | agency | KFMFS (Kronofogdemyndigheten) | 6 | 6 | counted | 100.0% |
 | agency | KFS (Kommerskollegium) | 4 | 4 | counted | 100.0% |
 | agency | MEMYFS (Mediemyndigheten) | 4 | 4 | counted | 100.0% |
-| agency | NFS (Naturvårdsverket) | 166 | 166 | counted | 100.0% |
+| agency | NFS (Naturvårdsverket) | 169 | 166 | counted | 100.0% |
 | agency | FKFS (Försäkringskassan) | 147 | 147 | counted | 100.0% |
 | agency | KOVFS (Konsumentverket) | 23 | 22 | counted | 100.0% |
 | agency | HVMFS (HaV) | 21 | 21 | counted | 100.0% |
@@ -55,7 +55,7 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | agency | BFNAR (BFN) | 17 | 17 | counted | 100.0% |
 | agency | CSNFS (CSN) | 63 | 63 | counted | 100.0% |
 | agency | IMYFS (IMY) | 1 | 1 | counted | 100.0% |
-| agency | LMFS (LM) | 14 | 14 | counted | 100.0% |
+| agency | LMFS (LM) | 15 | 14 | counted | 100.0% |
 | agency | MTFS (TVA) | 3 | 3 | counted | 100.0% |
 | agency | KVFS (KV) | 17 | 17 | counted | 100.0% |
 | agency | LIVSFS (SLV) | 43 | 43 | counted | 100.0% |
@@ -67,7 +67,7 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | agency | STFS (Sametinget) | 13 | 13 | counted | 100.0% |
 | agency | SvKFS (Svenska kraftnät) | 6 | 6 | counted | 100.0% |
 | agency | TFS (Tullverket) | 24 | 24 | counted | 100.0% |
-| agency | DVFS (DV) | 154 | 154 | counted | 100.0% |
+| agency | DVFS (DV) | 163 | 154 | counted | 100.0% |
 | agency | EIFS (Ei) | 34 | 34 | counted | 100.0% |
 | agency | KBVFS (KBV) | 4 | 4 | counted | 100.0% |
 | agency | FFS (FM) | 61 | 68 | counted | 89.7% |
@@ -87,7 +87,7 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | agency | SÄIFS (SÄI) | 7 | 7 | counted | 100.0% |
 | agency | KBMFS (KBM) | 1 | 1 | counted | 100.0% |
 | agency | AMSFS (AMS) | 1 | 1 | counted | 100.0% |
-| agency | RA-MS (Riksarkivet) | 1271 | 1270 | counted | 100.0% |
+| agency | RA-MS (Riksarkivet) | 1272 | 1270 | counted | 100.0% |
 | case_law | Case law | 16494 | 16640 | counted | 99.1% |
 | sfs | SÖ treaties | 3515 | 3515 | counted | 100.0% |
 | eu | EU law (curated list) | 70 | 70 | curated | 100.0% |
@@ -191,13 +191,13 @@ Targets:
 
 ## Integrity
 
-Audit of 55145 documents (2026-12-08T17:20:02Z):
+Audit of 55163 documents (2026-12-09T21:52:32Z):
 
 - schema errors: 0
 - duplicate ids: 0
 - path mismatches: 0
 - text-quality flags: 904
-- cross-references not in the corpus: 40189 of 40250 (informational, the corpus is partial)
+- cross-references not in the corpus: 40196 of 40257 (informational, the corpus is partial)
 
 ## Public service links
 

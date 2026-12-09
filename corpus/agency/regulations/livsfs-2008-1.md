@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/4aac67/globalassets/om-oss/lagstiftning/galler-flera-foreskrifter/livsfs-2008-1-tryckv.pdf"
+source: "https://www.livsmedelsverket.se/4aac67/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2008/livsfs-2008-1-tryckv.pdf"
 source_sha256: "911e62fbde71ca32bd97fa0996665d3c37dbe4f6a596f8a726ac7f88dc2a9b19"
-fetched_at: "2026-10-31T05:05:18Z"
+fetched_at: "2026-12-09T19:17:14Z"
 issuer: "Livsmedelsverket"
 ---
 # LIVSFS 2008:1
@@ -30,7 +30,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2008:1](<https://www.livsmedelsverket.se/4aac67/globalassets/om-oss/lagstiftning/galler-flera-foreskrifter/livsfs-2008-1-tryckv.pdf>)
+- [LIVSFS 2008:1](<https://www.livsmedelsverket.se/4aac67/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2008/livsfs-2008-1-tryckv.pdf>)
 
 ## Författningstext
 

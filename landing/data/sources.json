@@ -67,7 +67,7 @@
       {
         "name": "DVFS",
         "status": "collected",
-        "documents": 154,
+        "documents": 163,
         "url": "https://www.domstol.se/om-sveriges-domstolar/for-dig-som-aktor-i-domstol/stod-for-aktorer-i-domstol/dvfs/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/164",
         "description": "Domstolsverkets författningssamling, DVFS, innehåller Domstolsverkets och Notarienämndens föreskrifter och allmänna råd.",
@@ -257,7 +257,7 @@
       {
         "name": "LMFS",
         "status": "collected",
-        "documents": 14,
+        "documents": 15,
         "url": "https://www.lantmateriet.se/sv/Om-Lantmateriet/Rattsinformation/Foreskrifter/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/183",
         "description": null,
@@ -327,7 +327,7 @@
       {
         "name": "NFS",
         "status": "collected",
-        "documents": 166,
+        "documents": 169,
         "url": "https://www.naturvardsverket.se/nfs",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/190",
         "description": "Naturvårdsverket ansvarar för frågor som handlar om klimat och luft, mark, biologisk mångfald, förorenade områden, kretslopp och avfall, resurseffektivitet, miljöövervakning, jakt och vilt samt miljöforskning.",
@@ -407,7 +407,7 @@
       {
         "name": "SCB-FS",
         "status": "collected",
-        "documents": 51,
+        "documents": 52,
         "url": "https://www.scb.se/om-scb/scbs-verksamhet/regelverk-och-policyer/foreskrifter/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/199",
         "description": "Föreskrifter om uppgiftsskyldighet till statistik, kvalitet och tillgängliggörande av statistik.",
@@ -487,7 +487,7 @@
       {
         "name": "STEMFS",
         "status": "collected",
-        "documents": 67,
+        "documents": 70,
         "url": "https://energimyndigheten.a-w2m.se/System/TemplateNavigate.aspx?p=Arkitektkopia&l=t&view=672&cat=%2FF%C3%B6reskrifter",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/209",
         "description": "Föreskrifter om bland annat försörjningsberedskap och säkerhetsskydd för olika energislag, klimat och hållbarhet på energiområdet, elcertifikat med mera.",

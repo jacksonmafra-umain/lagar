@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/4ad7b7/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2022-8_web_t.pdf"
+source: "https://www.livsmedelsverket.se/4ad7b7/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2022/livsfs-2022-8_web_t.pdf"
 source_sha256: "4211c7f2d4f78b91777f11ca67865230042b2cfae3f1dfac63a3134e327ef6eb"
-fetched_at: "2026-10-31T05:04:48Z"
+fetched_at: "2026-12-09T19:16:44Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om registrering och godkännande
@@ -34,7 +34,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2022:8](<https://www.livsmedelsverket.se/4ad7b7/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2022-8_web_t.pdf>)
+- [LIVSFS 2022:8](<https://www.livsmedelsverket.se/4ad7b7/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2022/livsfs-2022-8_web_t.pdf>)
 
 ## Författningstext
 

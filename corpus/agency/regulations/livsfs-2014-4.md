@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/48d6a4/globalassets/om-oss/lagstiftning/livsmedelsinfo-till-konsum---markning/livsfs-2014-4.pdf"
+source: "https://www.livsmedelsverket.se/48d6a4/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2014/livsfs-2014-4.pdf"
 source_sha256: "bdafb7c38c0339a9bbfe949d01beb108462349310b0d2b95f861141dc56603c6"
-fetched_at: "2026-11-25T15:55:28Z"
+fetched_at: "2026-12-09T19:17:01Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om livsmedelsinformation
@@ -39,7 +39,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2014:4](<https://www.livsmedelsverket.se/48d6a4/globalassets/om-oss/lagstiftning/livsmedelsinfo-till-konsum---markning/livsfs-2014-4.pdf>)
+- [LIVSFS 2014:4](<https://www.livsmedelsverket.se/48d6a4/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2014/livsfs-2014-4.pdf>)
 
 ## Författningstext
 

@@ -389,11 +389,11 @@
         },
         {
           "label": "BFNAR 2012:3 (konsoliderad version)",
-          "url": "https://www.bfn.se/wp-content/uploads/2020/06/bfnar12-3kons3-1.pdf",
-          "bytes": 179772,
-          "sha256": "884a526c3acc6539b06359a769d0c3354bffb17b1ea87823b8233c0faef15664",
+          "url": "https://www.bfn.se/wp-content/uploads/bfnar2012-3kons3.pdf",
+          "bytes": 159157,
+          "sha256": "757a318344e9aaaf9824b64e69b707bf82f88f56128ddd588e0b752b73b36fd1",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T14:27:11Z"
+          "retrieved_at": "2026-12-09T19:12:56Z"
         }
       ]
     },
@@ -463,15 +463,15 @@
     },
     {
       "number": "BFNAR 2019:3",
-      "detail_url": "https://www.bfn.se/wp-content/uploads/2020/05/bfnar19-3.pdf",
+      "detail_url": "https://www.bfn.se/wp-content/uploads/bfnar2019-3.pdf",
       "files": [
         {
           "label": "BFNAR 2019:3",
-          "url": "https://www.bfn.se/wp-content/uploads/2020/05/bfnar19-3.pdf",
-          "bytes": 12106,
-          "sha256": "c4ca1a30455e366423bab9b2bae8384cc7ac814babc7b1019978532200028c87",
+          "url": "https://www.bfn.se/wp-content/uploads/bfnar2019-3.pdf",
+          "bytes": 126149,
+          "sha256": "cceefc923c20f31239d9f81fc866dab53327daa5a3bc4c5571dc381df3fb88c8",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T14:27:03Z"
+          "retrieved_at": "2026-12-09T19:12:47Z"
         }
       ]
     },
@@ -4430,6 +4430,132 @@
       ]
     },
     {
+      "number": "DVFS 2026:7",
+      "detail_url": "https://www.domstol.se/om-sveriges-domstolar/for-dig-som-aktor-i-domstol/stod-for-aktorer-i-domstol/dvfs/2026/dvfs-20267/",
+      "files": [
+        {
+          "label": "DVFS 2026:7",
+          "url": "https://www.domstol.se/globalassets/filer/gemensamt-innehall/for-professionella-aktorer/dvfs/2026/dvfs_2026-7.pdf",
+          "bytes": 193571,
+          "sha256": "1b3bdd6ca7d8dd955f4511fdc9055edddd4a535a928bd9f2bdea60df22c14af9",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T19:19:06Z"
+        }
+      ]
+    },
+    {
+      "number": "DVFS 2026:8",
+      "detail_url": "https://www.domstol.se/om-sveriges-domstolar/for-dig-som-aktor-i-domstol/stod-for-aktorer-i-domstol/dvfs/2026/dvfs-20268/",
+      "files": [
+        {
+          "label": "DVFS 2026:8",
+          "url": "https://www.domstol.se/globalassets/filer/gemensamt-innehall/for-professionella-aktorer/dvfs/2026/dvfs_2026-8.pdf",
+          "bytes": 121474,
+          "sha256": "ce799fe931adeab63fbfddc66f7aa03f9544398ac2085e2130b29e374c0a862e",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T19:19:04Z"
+        }
+      ]
+    },
+    {
+      "number": "DVFS 2026:9",
+      "detail_url": "https://www.domstol.se/om-sveriges-domstolar/for-dig-som-aktor-i-domstol/stod-for-aktorer-i-domstol/dvfs/2026/dvfs-20269/",
+      "files": [
+        {
+          "label": "DVFS 2026:9",
+          "url": "https://www.domstol.se/globalassets/filer/gemensamt-innehall/for-professionella-aktorer/dvfs/2026/dvfs_2026-9.pdf",
+          "bytes": 163173,
+          "sha256": "af4400274b7059f09eafa351024ab8986984c936ed1662ddbe2ef8b5e4f626a4",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T19:19:02Z"
+        }
+      ]
+    },
+    {
+      "number": "DVFS 2026:10",
+      "detail_url": "https://www.domstol.se/om-sveriges-domstolar/for-dig-som-aktor-i-domstol/stod-for-aktorer-i-domstol/dvfs/2026/dvfs-202610/",
+      "files": [
+        {
+          "label": "DVFS 2026:10",
+          "url": "https://www.domstol.se/globalassets/filer/gemensamt-innehall/for-professionella-aktorer/dvfs/2026/dvfs_2026-10.pdf",
+          "bytes": 148183,
+          "sha256": "7b725f6b5abe58040620719982f24d8f3eaa03800568f0438cf3b5d2f7543732",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T19:18:59Z"
+        }
+      ]
+    },
+    {
+      "number": "DVFS 2026:11",
+      "detail_url": "https://www.domstol.se/om-sveriges-domstolar/for-dig-som-aktor-i-domstol/stod-for-aktorer-i-domstol/dvfs/2026/dvfs-202611/",
+      "files": [
+        {
+          "label": "DVFS 2026:11",
+          "url": "https://www.domstol.se/globalassets/filer/gemensamt-innehall/for-professionella-aktorer/dvfs/2026/dvfs_2026-11.pdf",
+          "bytes": 102992,
+          "sha256": "edabe78f895799757914536d2d34fa9a78f59636174c334f3a0179ee2f5bf1d9",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T19:18:57Z"
+        }
+      ]
+    },
+    {
+      "number": "DVFS 2026:12",
+      "detail_url": "https://www.domstol.se/om-sveriges-domstolar/for-dig-som-aktor-i-domstol/stod-for-aktorer-i-domstol/dvfs/2026/dvfs-202612/",
+      "files": [
+        {
+          "label": "DVFS 2026:12",
+          "url": "https://www.domstol.se/globalassets/filer/gemensamt-innehall/for-professionella-aktorer/dvfs/2026/dvfs_2026-12.pdf",
+          "bytes": 131357,
+          "sha256": "212b8730d187d4b5e449122ba1a46b60ba4970f1ca429096984a381b56d94e51",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T19:18:55Z"
+        }
+      ]
+    },
+    {
+      "number": "DVFS 2026:13",
+      "detail_url": "https://www.domstol.se/om-sveriges-domstolar/for-dig-som-aktor-i-domstol/stod-for-aktorer-i-domstol/dvfs/2026/dvfs-202613/",
+      "files": [
+        {
+          "label": "DVFS 2026:13",
+          "url": "https://www.domstol.se/globalassets/filer/gemensamt-innehall/for-professionella-aktorer/dvfs/2026/dvfs_2026-13.pdf",
+          "bytes": 125618,
+          "sha256": "ab6cbf2f1d645736c824fc288ac77ccdfbbd9b621e7d3443d257651741580afb",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T19:18:53Z"
+        }
+      ]
+    },
+    {
+      "number": "DVFS 2026:14",
+      "detail_url": "https://www.domstol.se/om-sveriges-domstolar/for-dig-som-aktor-i-domstol/stod-for-aktorer-i-domstol/dvfs/2026/dvfs-202614/",
+      "files": [
+        {
+          "label": "DVFS 2026:14",
+          "url": "https://www.domstol.se/globalassets/filer/gemensamt-innehall/for-professionella-aktorer/dvfs/2026/dvfs_2026-14.pdf",
+          "bytes": 137429,
+          "sha256": "bba76343c9c052328fff9ab14112631ceaaac0f82ef70d9325e430ed32d1031f",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T19:18:50Z"
+        }
+      ]
+    },
+    {
+      "number": "DVFS 2026:15",
+      "detail_url": "https://www.domstol.se/om-sveriges-domstolar/for-dig-som-aktor-i-domstol/stod-for-aktorer-i-domstol/dvfs/2026/dvfs-202615/",
+      "files": [
+        {
+          "label": "DVFS 2026:15",
+          "url": "https://www.domstol.se/globalassets/filer/gemensamt-innehall/for-professionella-aktorer/dvfs/2026/dvfs_2026-15.pdf",
+          "bytes": 109434,
+          "sha256": "be206261dd86432ed52419a9346ca99f564989e42dc86ecce2b26027fc6bf696",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T19:18:48Z"
+        }
+      ]
+    },
+    {
       "number": "EIFS 2009:3",
       "detail_url": "https://ei.se/om-oss/publikationer/publikationer/foreskrifter-fjarrvarme-och-fjarrkyla/2009/foreskrift-eifs-20093",
       "files": [
@@ -8151,7 +8277,7 @@
           "bytes": 47853,
           "sha256": "4fb840de5d507add78dbbc2630e5cc4ffb7787d1cf83017ce211066bb7677b8b",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-12-03T05:31:32Z"
+          "retrieved_at": "2026-12-09T19:29:57Z"
         }
       ]
     },
@@ -21093,57 +21219,57 @@
     },
     {
       "number": "LIVSFS 2003:11",
-      "detail_url": "https://www.livsmedelsverket.se/4aacff/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2003-11.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aacff/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2003/livsfs-2003-11.pdf",
       "files": [
         {
           "label": "LIVSFS 2003:11",
-          "url": "https://www.livsmedelsverket.se/4aacff/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2003-11.pdf",
+          "url": "https://www.livsmedelsverket.se/4aacff/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2003/livsfs-2003-11.pdf",
           "bytes": 117344,
           "sha256": "36aa8289dfc70333dad1dc20d53f8f80db403b4595dc1db94f53a21dcd942f9d",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-31T00:22:57Z"
+          "retrieved_at": "2026-12-09T19:17:32Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2003:13",
-      "detail_url": "https://www.livsmedelsverket.se/4aacfe/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2003-13.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aacfe/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2003/livsfs-2003-13.pdf",
       "files": [
         {
           "label": "LIVSFS 2003:13",
-          "url": "https://www.livsmedelsverket.se/4aacfe/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2003-13.pdf",
+          "url": "https://www.livsmedelsverket.se/4aacfe/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2003/livsfs-2003-13.pdf",
           "bytes": 181908,
           "sha256": "d10ac98937a0140754bb499c19fdc7b635aef45690a4c5c42ab64b3d369d9bad",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-31T00:22:56Z"
+          "retrieved_at": "2026-12-09T19:17:32Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2003:39",
-      "detail_url": "https://www.livsmedelsverket.se/4aacb7/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2003-39.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aacb7/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2003/livsfs-2003-39.pdf",
       "files": [
         {
           "label": "LIVSFS 2003:39",
-          "url": "https://www.livsmedelsverket.se/4aacb7/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2003-39.pdf",
+          "url": "https://www.livsmedelsverket.se/4aacb7/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2003/livsfs-2003-39.pdf",
           "bytes": 104497,
           "sha256": "6b1ba7132d47e30095ba9261d39ff59fc08975590ca1b4f6eedb576f6c6d4477",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-31T00:22:55Z"
+          "retrieved_at": "2026-12-09T19:17:30Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2003:45",
-      "detail_url": "https://www.livsmedelsverket.se/4aacb2/globalassets/om-oss/lagstiftning/dricksvatten---naturl-mineralv---kallv/livsfs-2003-45.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aacb2/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2003/livsfs-2003-45.pdf",
       "files": [
         {
           "label": "LIVSFS 2003:45",
-          "url": "https://www.livsmedelsverket.se/4aacb2/globalassets/om-oss/lagstiftning/dricksvatten---naturl-mineralv---kallv/livsfs-2003-45.pdf",
+          "url": "https://www.livsmedelsverket.se/4aacb2/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2003/livsfs-2003-45.pdf",
           "bytes": 196413,
           "sha256": "85abe57a0e2d8a3908583cd2f136ab2cb4d90234d47e3e22bbcabadc466c2b2d",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-31T00:22:54Z"
+          "retrieved_at": "2026-12-09T19:17:29Z"
         }
       ]
     },
@@ -21163,85 +21289,85 @@
     },
     {
       "number": "LIVSFS 2005:7",
-      "detail_url": "https://www.livsmedelsverket.se/4aacb6/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2005-7.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aacb6/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2005/livsfs-2005-7.pdf",
       "files": [
         {
           "label": "LIVSFS 2005:7",
-          "url": "https://www.livsmedelsverket.se/4aacb6/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2005-7.pdf",
+          "url": "https://www.livsmedelsverket.se/4aacb6/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2005/livsfs-2005-7.pdf",
           "bytes": 12415,
           "sha256": "5982e5ca39a9b6ddfd631795a054f1a1548317c2b6fa568e57e30124feea184d",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:23:01Z"
+          "retrieved_at": "2026-12-09T19:17:26Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2005:9",
-      "detail_url": "https://www.livsmedelsverket.se/4aabbc/globalassets/om-oss/lagstiftning/livsmedelsinfo-till-konsum---markning/livsfs-2005-9-grund.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aabbc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2005/livsfs-2005-9-grund.pdf",
       "files": [
         {
           "label": "LIVSFS 2005:9",
-          "url": "https://www.livsmedelsverket.se/4aabbc/globalassets/om-oss/lagstiftning/livsmedelsinfo-till-konsum---markning/livsfs-2005-9-grund.pdf",
+          "url": "https://www.livsmedelsverket.se/4aabbc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2005/livsfs-2005-9-grund.pdf",
           "bytes": 131038,
           "sha256": "fc21c05830aa47d94609c5cb6d99a1cf571bb402554d7ebca24dc7a52e2dda27",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:23:01Z"
+          "retrieved_at": "2026-12-09T19:17:25Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2005:11",
-      "detail_url": "https://www.livsmedelsverket.se/4aaccc/globalassets/om-oss/lagstiftning/alkoholhaltiga-drycker/livsfs-2005-11.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aaccc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2005/livsfs-2005-11.pdf",
       "files": [
         {
           "label": "LIVSFS 2005:11",
-          "url": "https://www.livsmedelsverket.se/4aaccc/globalassets/om-oss/lagstiftning/alkoholhaltiga-drycker/livsfs-2005-11.pdf",
+          "url": "https://www.livsmedelsverket.se/4aaccc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2005/livsfs-2005-11.pdf",
           "bytes": 23863,
           "sha256": "a8534ad8207ec50e0274c9fe0c2cdbe49e81119f7dff8a90737b1cc1d4f3d643",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:58Z"
+          "retrieved_at": "2026-12-09T19:17:24Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2005:20",
-      "detail_url": "https://www.livsmedelsverket.se/49f2b3/globalassets/om-oss/lagstiftning/livsmedelshygien/livsfs-2005-20.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/49f2b3/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2005/livsfs-2005-20.pdf",
       "files": [
         {
           "label": "LIVSFS 2005:20",
-          "url": "https://www.livsmedelsverket.se/49f2b3/globalassets/om-oss/lagstiftning/livsmedelshygien/livsfs-2005-20.pdf",
+          "url": "https://www.livsmedelsverket.se/49f2b3/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2005/livsfs-2005-20.pdf",
           "bytes": 93021,
           "sha256": "ba418cfbfd13cb50c12fab5231836bc8e4ece4b02c45dc1f11dbd0a81d59bc56",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:57Z"
+          "retrieved_at": "2026-12-09T19:17:23Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2005:21",
-      "detail_url": "https://www.livsmedelsverket.se/4aacc3/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2005-21.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aacc3/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2005/livsfs-2005-21.pdf",
       "files": [
         {
           "label": "LIVSFS 2005:21",
-          "url": "https://www.livsmedelsverket.se/4aacc3/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2005-21.pdf",
+          "url": "https://www.livsmedelsverket.se/4aacc3/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2005/livsfs-2005-21.pdf",
           "bytes": 40076,
           "sha256": "28760689f483573bad5331e8397b724bc96537546ce565404099982ced823ee2",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:56Z"
+          "retrieved_at": "2026-12-09T19:17:22Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2005:22",
-      "detail_url": "https://www.livsmedelsverket.se/4aacc2/globalassets/om-oss/lagstiftning/export---import---handel-eu/livsfs-2005-22.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aacc2/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2005/livsfs-2005-22.pdf",
       "files": [
         {
           "label": "LIVSFS 2005:22",
-          "url": "https://www.livsmedelsverket.se/4aacc2/globalassets/om-oss/lagstiftning/export---import---handel-eu/livsfs-2005-22.pdf",
+          "url": "https://www.livsmedelsverket.se/4aacc2/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2005/livsfs-2005-22.pdf",
           "bytes": 38332,
           "sha256": "2f08481577a3b2676ab139f33deb126e7a57344da9322645eb78e43258fd6675",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:55Z"
+          "retrieved_at": "2026-12-09T19:17:22Z"
         }
       ]
     },
@@ -21261,15 +21387,15 @@
     },
     {
       "number": "LIVSFS 2006:12",
-      "detail_url": "https://www.livsmedelsverket.se/4aac7f/globalassets/om-oss/lagstiftning/livsmedelshygien/livsfs-2006-12.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aac7f/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2006/livsfs-2006-12.pdf",
       "files": [
         {
           "label": "LIVSFS 2006:12",
-          "url": "https://www.livsmedelsverket.se/4aac7f/globalassets/om-oss/lagstiftning/livsmedelshygien/livsfs-2006-12.pdf",
+          "url": "https://www.livsmedelsverket.se/4aac7f/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2006/livsfs-2006-12.pdf",
           "bytes": 44744,
           "sha256": "dfc6cf235cd62c4ff27c97ea23d9837d3d229b76b4cacc0a454be6278e38010d",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:52Z"
+          "retrieved_at": "2026-12-09T19:17:19Z"
         }
       ]
     },
@@ -21289,407 +21415,407 @@
     },
     {
       "number": "LIVSFS 2007:13",
-      "detail_url": "https://www.livsmedelsverket.se/4aac6b/globalassets/om-oss/lagstiftning/galler-flera-foreskrifter/livsfs-2007-13-gallande-forfattningar.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aac6b/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2007/livsfs-2007-13-gallande-forfattningar.pdf",
       "files": [
         {
           "label": "LIVSFS 2007:13",
-          "url": "https://www.livsmedelsverket.se/4aac6b/globalassets/om-oss/lagstiftning/galler-flera-foreskrifter/livsfs-2007-13-gallande-forfattningar.pdf",
+          "url": "https://www.livsmedelsverket.se/4aac6b/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2007/livsfs-2007-13-gallande-forfattningar.pdf",
           "bytes": 81181,
           "sha256": "88fc65a73924f68c70941cf0b01f90f719011c9646c056442d139bb99e96bfec",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:47Z"
+          "retrieved_at": "2026-12-09T19:17:17Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2008:1",
-      "detail_url": "https://www.livsmedelsverket.se/4aac67/globalassets/om-oss/lagstiftning/galler-flera-foreskrifter/livsfs-2008-1-tryckv.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aac67/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2008/livsfs-2008-1-tryckv.pdf",
       "files": [
         {
           "label": "LIVSFS 2008:1",
-          "url": "https://www.livsmedelsverket.se/4aac67/globalassets/om-oss/lagstiftning/galler-flera-foreskrifter/livsfs-2008-1-tryckv.pdf",
+          "url": "https://www.livsmedelsverket.se/4aac67/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2008/livsfs-2008-1-tryckv.pdf",
           "bytes": 193958,
           "sha256": "911e62fbde71ca32bd97fa0996665d3c37dbe4f6a596f8a726ac7f88dc2a9b19",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:45Z"
+          "retrieved_at": "2026-12-09T19:17:14Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2009:13",
-      "detail_url": "https://www.livsmedelsverket.se/4aaba0/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2009-13.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aaba0/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2009/livsfs-2009-13.pdf",
       "files": [
         {
           "label": "LIVSFS 2009:13",
-          "url": "https://www.livsmedelsverket.se/4aaba0/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2009-13.pdf",
+          "url": "https://www.livsmedelsverket.se/4aaba0/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2009/livsfs-2009-13.pdf",
           "bytes": 19774,
           "sha256": "5eca02ac4711920581b6927f3c2c39256224519147ee1a2df746cac252223ed9",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:42Z"
+          "retrieved_at": "2026-12-09T19:17:12Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2010:10",
-      "detail_url": "https://www.livsmedelsverket.se/4aab9e/globalassets/om-oss/lagstiftning/avgifter/livsfs-2010-10-ej-kons.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aab9e/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2010/livsfs-2010-10-ej-kons.pdf",
       "files": [
         {
           "label": "LIVSFS 2010:10",
-          "url": "https://www.livsmedelsverket.se/4aab9e/globalassets/om-oss/lagstiftning/avgifter/livsfs-2010-10-ej-kons.pdf",
+          "url": "https://www.livsmedelsverket.se/4aab9e/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2010/livsfs-2010-10-ej-kons.pdf",
           "bytes": 10126,
           "sha256": "30aaef509f992c24f5b483462f690815192a8370424bf88aa0aa7a13ebf93490",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:40Z"
+          "retrieved_at": "2026-12-09T19:17:10Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2011:12",
-      "detail_url": "https://www.livsmedelsverket.se/4aab9b/globalassets/om-oss/lagstiftning/tillsatser---e-nummer---aromer---enzymer/livsfs-2011-12-ej-kons.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aab9b/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2011/livsfs-2011-12-ej-kons.pdf",
       "files": [
         {
           "label": "LIVSFS 2011:12",
-          "url": "https://www.livsmedelsverket.se/4aab9b/globalassets/om-oss/lagstiftning/tillsatser---e-nummer---aromer---enzymer/livsfs-2011-12-ej-kons.pdf",
+          "url": "https://www.livsmedelsverket.se/4aab9b/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2011/livsfs-2011-12-ej-kons.pdf",
           "bytes": 44621,
           "sha256": "fcebb4b50a5abf3950fa424e7c82a8a38a2be0b086a3e5ace3abc8bea0a4b806",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:38Z"
+          "retrieved_at": "2026-12-09T19:17:08Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2012:3",
-      "detail_url": "https://www.livsmedelsverket.se/4aac40/globalassets/om-oss/lagstiftning/frammande-amnen---oonskade/livsfs-2012-3.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aac40/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2012/livsfs-2012-3.pdf",
       "files": [
         {
           "label": "LIVSFS 2012:3",
-          "url": "https://www.livsmedelsverket.se/4aac40/globalassets/om-oss/lagstiftning/frammande-amnen---oonskade/livsfs-2012-3.pdf",
+          "url": "https://www.livsmedelsverket.se/4aac40/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2012/livsfs-2012-3.pdf",
           "bytes": 33555,
           "sha256": "6992aea38a97274919a9753a8bb7fb53fb9cc4ffacc6c2e4ed3c4165d507ff55",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:36Z"
+          "retrieved_at": "2026-12-09T19:17:06Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2014:1",
-      "detail_url": "https://www.livsmedelsverket.se/49096c/globalassets/om-oss/lagstiftning/overgripande-lagstiftning/livsfs-2014-1-tryckv-140203.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/49096c/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2014/livsfs-2014-1-tryckv-140203.pdf",
       "files": [
         {
           "label": "LIVSFS 2014:1",
-          "url": "https://www.livsmedelsverket.se/49096c/globalassets/om-oss/lagstiftning/overgripande-lagstiftning/livsfs-2014-1-tryckv-140203.pdf",
+          "url": "https://www.livsmedelsverket.se/49096c/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2014/livsfs-2014-1-tryckv-140203.pdf",
           "bytes": 334858,
           "sha256": "70a38da24416fd23ae9812bc0c9bb8ead24d2f8dd48ddf44c347326b5dca897d",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:31Z"
+          "retrieved_at": "2026-12-09T19:17:00Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2014:4",
-      "detail_url": "https://www.livsmedelsverket.se/48d6a4/globalassets/om-oss/lagstiftning/livsmedelsinfo-till-konsum---markning/livsfs-2014-4.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/48d6a4/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2014/livsfs-2014-4.pdf",
       "files": [
         {
           "label": "LIVSFS 2014:4",
-          "url": "https://www.livsmedelsverket.se/48d6a4/globalassets/om-oss/lagstiftning/livsmedelsinfo-till-konsum---markning/livsfs-2014-4.pdf",
+          "url": "https://www.livsmedelsverket.se/48d6a4/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2014/livsfs-2014-4.pdf",
           "bytes": 95109,
           "sha256": "bdafb7c38c0339a9bbfe949d01beb108462349310b0d2b95f861141dc56603c6",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:31Z"
+          "retrieved_at": "2026-12-09T19:17:01Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2014:22",
-      "detail_url": "https://www.livsmedelsverket.se/4aabb7/globalassets/om-oss/lagstiftning/frammande-amnen---oonskade/livsfs-2014-22.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aabb7/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2014/livsfs-2014-22.pdf",
       "files": [
         {
           "label": "LIVSFS 2014:22",
-          "url": "https://www.livsmedelsverket.se/4aabb7/globalassets/om-oss/lagstiftning/frammande-amnen---oonskade/livsfs-2014-22.pdf",
+          "url": "https://www.livsmedelsverket.se/4aabb7/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2014/livsfs-2014-22.pdf",
           "bytes": 16144,
           "sha256": "cb2eab0460e9b9d7f27a26a9f316b9afd16b15313926a98496a3de2a632ce028",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:32Z"
+          "retrieved_at": "2026-12-09T19:17:02Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2014:25",
-      "detail_url": "https://www.livsmedelsverket.se/4aabb3/globalassets/om-oss/lagstiftning/tillsatser---e-nummer---aromer---enzymer/livsfs-2014-25-tryckfil.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aabb3/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2014/livsfs-2014-25-tryckfil.pdf",
       "files": [
         {
           "label": "LIVSFS 2014:25",
-          "url": "https://www.livsmedelsverket.se/4aabb3/globalassets/om-oss/lagstiftning/tillsatser---e-nummer---aromer---enzymer/livsfs-2014-25-tryckfil.pdf",
+          "url": "https://www.livsmedelsverket.se/4aabb3/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2014/livsfs-2014-25-tryckfil.pdf",
           "bytes": 14363,
           "sha256": "fb88c24c0f75e48e5a476d9805e8483a5e20201ffd5ef8bb5e48cd93f4f3cee3",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:33Z"
+          "retrieved_at": "2026-12-09T19:17:03Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2016:13",
-      "detail_url": "https://www.livsmedelsverket.se/4aa77c/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2016-13_web_slutversionen.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aa77c/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2016/livsfs-2016-13_web_slutversionen.pdf",
       "files": [
         {
           "label": "LIVSFS 2016:13",
-          "url": "https://www.livsmedelsverket.se/4aa77c/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2016-13_web_slutversionen.pdf",
+          "url": "https://www.livsmedelsverket.se/4aa77c/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2016/livsfs-2016-13_web_slutversionen.pdf",
           "bytes": 63387,
           "sha256": "03f8a09240fe0b8440ded3e642ac6c0d383259c01d8fc56eb758409b2504060f",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:28Z"
+          "retrieved_at": "2026-12-09T19:16:58Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2021:8",
-      "detail_url": "https://www.livsmedelsverket.se/49f122/globalassets/om-oss/lagstiftning/avgifter/livsfs-2021-8_tillg.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/49f122/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2021/livsfs-2021-8_tillg.pdf",
       "files": [
         {
           "label": "LIVSFS 2021:8",
-          "url": "https://www.livsmedelsverket.se/49f122/globalassets/om-oss/lagstiftning/avgifter/livsfs-2021-8_tillg.pdf",
+          "url": "https://www.livsmedelsverket.se/49f122/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2021/livsfs-2021-8_tillg.pdf",
           "bytes": 289254,
           "sha256": "5bb13479b06a2c88a00b1b6ea94317b7360b1a6ff4b58d26ddb61fd720180be0",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:16Z"
+          "retrieved_at": "2026-12-09T19:16:47Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2021:9",
-      "detail_url": "https://www.livsmedelsverket.se/49f7aa/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2021-9_tillg.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/49f7aa/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2021/livsfs-2021-9_tillg.pdf",
       "files": [
         {
           "label": "LIVSFS 2021:9",
-          "url": "https://www.livsmedelsverket.se/49f7aa/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2021-9_tillg.pdf",
+          "url": "https://www.livsmedelsverket.se/49f7aa/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2021/livsfs-2021-9_tillg.pdf",
           "bytes": 149414,
           "sha256": "c5ca962a7402be0e93bdc102eb8ca5f2b392dbf695ab62a8fcaaba468cf5c06b",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:17Z"
+          "retrieved_at": "2026-12-09T19:16:48Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2021:12",
-      "detail_url": "https://www.livsmedelsverket.se/4ade49/globalassets/om-oss/lagstiftning/ekologiska-livsmedel/livsfs-2021-12_web_t.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4ade49/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2021/livsfs-2021-12_web_t.pdf",
       "files": [
         {
           "label": "LIVSFS 2021:12",
-          "url": "https://www.livsmedelsverket.se/4ade49/globalassets/om-oss/lagstiftning/ekologiska-livsmedel/livsfs-2021-12_web_t.pdf",
+          "url": "https://www.livsmedelsverket.se/4ade49/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2021/livsfs-2021-12_web_t.pdf",
           "bytes": 223963,
           "sha256": "6802f466a32869ec86d7bc3e49af4b9342a2e0de63e3341e4addfd07b311f78e",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:19Z"
+          "retrieved_at": "2026-12-09T19:16:50Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2022:4",
-      "detail_url": "https://www.livsmedelsverket.se/4a54a4/globalassets/om-oss/lagstiftning/berikn---kosttillsk---livsm-spec-gr-fsmp/livsfs-2022-4_tillg.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4a54a4/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2022/livsfs-2022-4_tillg.pdf",
       "files": [
         {
           "label": "LIVSFS 2022:4",
-          "url": "https://www.livsmedelsverket.se/4a54a4/globalassets/om-oss/lagstiftning/berikn---kosttillsk---livsm-spec-gr-fsmp/livsfs-2022-4_tillg.pdf",
+          "url": "https://www.livsmedelsverket.se/4a54a4/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2022/livsfs-2022-4_tillg.pdf",
           "bytes": 169482,
           "sha256": "69530f43e412c40a1d2d5a1d0eb8baf89d824a160050bb0aa9d6f992e47a1a0e",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:12Z"
+          "retrieved_at": "2026-12-09T19:16:43Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2022:8",
-      "detail_url": "https://www.livsmedelsverket.se/4ad7b7/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2022-8_web_t.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4ad7b7/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2022/livsfs-2022-8_web_t.pdf",
       "files": [
         {
           "label": "LIVSFS 2022:8",
-          "url": "https://www.livsmedelsverket.se/4ad7b7/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2022-8_web_t.pdf",
+          "url": "https://www.livsmedelsverket.se/4ad7b7/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2022/livsfs-2022-8_web_t.pdf",
           "bytes": 166589,
           "sha256": "4211c7f2d4f78b91777f11ca67865230042b2cfae3f1dfac63a3134e327ef6eb",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:14Z"
+          "retrieved_at": "2026-12-09T19:16:44Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2022:12",
-      "detail_url": "https://www.livsmedelsverket.se/4af3b1/globalassets/om-oss/lagstiftning/dricksvatten---naturl-mineralv---kallv/livsfs-2022-12_web_t.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4af3b1/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2022/livsfs-2022-12_web_t.pdf",
       "files": [
         {
           "label": "LIVSFS 2022:12",
-          "url": "https://www.livsmedelsverket.se/4af3b1/globalassets/om-oss/lagstiftning/dricksvatten---naturl-mineralv---kallv/livsfs-2022-12_web_t.pdf",
+          "url": "https://www.livsmedelsverket.se/4af3b1/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2022/livsfs-2022-12_web_t.pdf",
           "bytes": 650778,
           "sha256": "8333264d2383806b8defc69cb317cb20ed733b691d32b2a222dbfea9ed0c512a",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:15Z"
+          "retrieved_at": "2026-12-09T19:16:45Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2023:2",
-      "detail_url": "https://www.livsmedelsverket.se/49b4bc/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2023-2_web_tillg.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/49b4bc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2023/livsfs-2023-2_web_tillg.pdf",
       "files": [
         {
           "label": "LIVSFS 2023:2",
-          "url": "https://www.livsmedelsverket.se/49b4bc/globalassets/om-oss/lagstiftning/offentlig-kontroll/livsfs-2023-2_web_tillg.pdf",
+          "url": "https://www.livsmedelsverket.se/49b4bc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2023/livsfs-2023-2_web_tillg.pdf",
           "bytes": 226362,
           "sha256": "6fbc95fd96074c22c544102a47df995d249d64068dd95e7fabf0831ffabdb62a",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:07Z"
+          "retrieved_at": "2026-12-09T19:16:36Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2023:3",
-      "detail_url": "https://www.livsmedelsverket.se/49b5cc/globalassets/om-oss/lagstiftning/berikn---kosttillsk---livsm-spec-gr-fsmp/livsfs-2023-3_web_t.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/49b5cc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2023/livsfs-2023-3_web_t.pdf",
       "files": [
         {
           "label": "LIVSFS 2023:3",
-          "url": "https://www.livsmedelsverket.se/49b5cc/globalassets/om-oss/lagstiftning/berikn---kosttillsk---livsm-spec-gr-fsmp/livsfs-2023-3_web_t.pdf",
+          "url": "https://www.livsmedelsverket.se/49b5cc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2023/livsfs-2023-3_web_t.pdf",
           "bytes": 165529,
           "sha256": "52beaf4aea50f128e2bc587d58ac67b47a9a551c6754cef0582973978fe61710",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:07Z"
+          "retrieved_at": "2026-12-09T19:16:37Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2023:5",
-      "detail_url": "https://www.livsmedelsverket.se/4aa8ca/globalassets/om-oss/lagstiftning/forpackn---matrl-i-kontakt-m-livsm/livsfs-2023-5_tillg2.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4ae57f/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2023/livsfs-2023-5_tillg2.pdf",
       "files": [
         {
           "label": "LIVSFS 2023:5",
-          "url": "https://www.livsmedelsverket.se/4aa8ca/globalassets/om-oss/lagstiftning/forpackn---matrl-i-kontakt-m-livsm/livsfs-2023-5_tillg2.pdf",
+          "url": "https://www.livsmedelsverket.se/4ae57f/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2023/livsfs-2023-5_tillg2.pdf",
           "bytes": 426031,
           "sha256": "0393a5ec5d9d56c4a56842808da1554a65267f115d0430b01df31ac0e5bc451b",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:09Z"
+          "retrieved_at": "2026-12-09T19:16:39Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2024:2",
-      "detail_url": "https://www.livsmedelsverket.se/4930e9/globalassets/om-oss/lagstiftning/snus-tuggtobak/livsfs-2024-2_web-t.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4ae76f/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2024/livsfs-2024-2_web-t.pdf",
       "files": [
         {
           "label": "LIVSFS 2024:2",
-          "url": "https://www.livsmedelsverket.se/4930e9/globalassets/om-oss/lagstiftning/snus-tuggtobak/livsfs-2024-2_web-t.pdf",
+          "url": "https://www.livsmedelsverket.se/4ae76f/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2024/livsfs-2024-2_web-t.pdf",
           "bytes": 305491,
           "sha256": "49d0c618fa10e89f91c46605ab15c42e2bd29625ca571419632607470b436330",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:01Z"
+          "retrieved_at": "2026-12-09T19:16:31Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2024:4",
-      "detail_url": "https://www.livsmedelsverket.se/4a8177/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2024-4_web.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4ae767/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2024/livsfs-2024-4_web.pdf",
       "files": [
         {
           "label": "LIVSFS 2024:4",
-          "url": "https://www.livsmedelsverket.se/4a8177/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2024-4_web.pdf",
+          "url": "https://www.livsmedelsverket.se/4ae767/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2024/livsfs-2024-4_web.pdf",
           "bytes": 154921,
           "sha256": "8aa29f253371dec0baef83c2b0ad7682c9248e2837b00c0ea970ff98e5bb36a0",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:02Z"
+          "retrieved_at": "2026-12-09T19:16:32Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2024:6",
-      "detail_url": "https://www.livsmedelsverket.se/4a924d/globalassets/om-oss/lagstiftning/livsmedelshygien/livsfs-2024-6_web.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4ae772/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2024/livsfs-2024-6_web.pdf",
       "files": [
         {
           "label": "LIVSFS 2024:6",
-          "url": "https://www.livsmedelsverket.se/4a924d/globalassets/om-oss/lagstiftning/livsmedelshygien/livsfs-2024-6_web.pdf",
+          "url": "https://www.livsmedelsverket.se/4ae772/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2024/livsfs-2024-6_web.pdf",
           "bytes": 196021,
           "sha256": "a6344e69d1a07ef84e7b4b925d0f7b690c0a8d973646d288c617e302f42c54d9",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:03Z"
+          "retrieved_at": "2026-12-09T19:16:33Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2024:8",
-      "detail_url": "https://www.livsmedelsverket.se/4aa4dd/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2024-8_web.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4ae780/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2024/livsfs-2024-8_web.pdf",
       "files": [
         {
           "label": "LIVSFS 2024:8",
-          "url": "https://www.livsmedelsverket.se/4aa4dd/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2024-8_web.pdf",
+          "url": "https://www.livsmedelsverket.se/4ae780/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2024/livsfs-2024-8_web.pdf",
           "bytes": 617766,
           "sha256": "7a4646c8361a2bec57b50168f346042c8864aae595d0398cbf288d92d1d31f6d",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:22:05Z"
+          "retrieved_at": "2026-12-09T19:16:35Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2025:3",
-      "detail_url": "https://www.livsmedelsverket.se/4ae690/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2025-3-tillg.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4ae7bc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2025/livsfs-2025-3-tillg.pdf",
       "files": [
         {
           "label": "LIVSFS 2025:3",
-          "url": "https://www.livsmedelsverket.se/4ae690/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2025-3-tillg.pdf",
+          "url": "https://www.livsmedelsverket.se/4ae7bc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2025/livsfs-2025-3-tillg.pdf",
           "bytes": 222670,
           "sha256": "dc7e7ffcaff9b59bed112acfa959bfe9eef999e960280b68340236f98474eb5c",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:21:55Z"
+          "retrieved_at": "2026-12-09T19:16:25Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2025:4",
-      "detail_url": "https://www.livsmedelsverket.se/4ae67a/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2025-4-tillg.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4ae7a4/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2025/livsfs-2025-4-tillg.pdf",
       "files": [
         {
           "label": "LIVSFS 2025:4",
-          "url": "https://www.livsmedelsverket.se/4ae67a/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2025-4-tillg.pdf",
+          "url": "https://www.livsmedelsverket.se/4ae7a4/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2025/livsfs-2025-4-tillg.pdf",
           "bytes": 258956,
           "sha256": "3a1c6d92dc5afe0f04d330dee8ab4b3fc3028e11988484ce6ca261336130de5c",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:21:56Z"
+          "retrieved_at": "2026-12-09T19:16:26Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2025:5",
-      "detail_url": "https://www.livsmedelsverket.se/4ae6a3/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2025-5-tillg.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4ae7b3/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2025/livsfs-2025-5-tillg.pdf",
       "files": [
         {
           "label": "LIVSFS 2025:5",
-          "url": "https://www.livsmedelsverket.se/4ae6a3/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2025-5-tillg.pdf",
+          "url": "https://www.livsmedelsverket.se/4ae7b3/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2025/livsfs-2025-5-tillg.pdf",
           "bytes": 199847,
           "sha256": "389d48b02dcd77ea0f97705446adfb751a9112b8dcd5065885f3b8c31dde6906",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:21:57Z"
+          "retrieved_at": "2026-12-09T19:16:27Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2025:6",
-      "detail_url": "https://www.livsmedelsverket.se/4af339/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2025-6-tillg.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4ae7c2/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2025/livsfs-2025-6-tillg.pdf",
       "files": [
         {
           "label": "LIVSFS 2025:6",
-          "url": "https://www.livsmedelsverket.se/4af339/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2025-6-tillg.pdf",
+          "url": "https://www.livsmedelsverket.se/4ae7c2/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2025/livsfs-2025-6-tillg.pdf",
           "bytes": 277606,
           "sha256": "7c2c0e72cf911ed9a921bb551d2b0115b43959d3efc31bfd7c3c6f80c7544946",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:21:58Z"
+          "retrieved_at": "2026-12-09T19:16:28Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2026:2",
-      "detail_url": "https://www.livsmedelsverket.se/49e8c8/globalassets/om-oss/lagstiftning/alkoholhaltiga-drycker/livsfs-2026-2-tillg.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4ae7d6/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2026/livsfs-2026-2-tillg.pdf",
       "files": [
         {
           "label": "LIVSFS 2026:2",
-          "url": "https://www.livsmedelsverket.se/49e8c8/globalassets/om-oss/lagstiftning/alkoholhaltiga-drycker/livsfs-2026-2-tillg.pdf",
+          "url": "https://www.livsmedelsverket.se/4ae7d6/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2026/livsfs-2026-2-tillg.pdf",
           "bytes": 176881,
           "sha256": "eed4feb5d9965c117491319374698302e060316eace981c49e4756ecfdf2527e",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T15:21:53Z"
+          "retrieved_at": "2026-12-09T19:16:23Z"
         }
       ]
     },
@@ -21886,6 +22012,20 @@
           "sha256": "8d9f30f97d968069f41967d75e87fbfcb72803e069de682d70d06d4869fa10aa",
           "content_type": "application/pdf",
           "retrieved_at": "2026-10-30T14:29:06Z"
+        }
+      ]
+    },
+    {
+      "number": "LMFS 2026:4",
+      "detail_url": "https://www.lantmateriet.se/globalassets/om-lantmateriet/rattsinformation/foreskrifter/lmfs-2026-4.pdf",
+      "files": [
+        {
+          "label": "LMFS 2026:4",
+          "url": "https://www.lantmateriet.se/globalassets/om-lantmateriet/rattsinformation/foreskrifter/lmfs-2026-4.pdf",
+          "bytes": 349769,
+          "sha256": "7eb2cee39415c4f0aacc31cc27accd1910f87b71037613b70facd424378cb837",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T19:14:36Z"
         }
       ]
     },
@@ -27226,6 +27366,56 @@
           "sha256": "02584f37592fdc91c56c0530d67c9b3e1ebb97add8287044ffb00f28f24f6aeb",
           "content_type": "application/pdf",
           "retrieved_at": "2026-12-03T07:33:34Z"
+        }
+      ]
+    },
+    {
+      "number": "NFS 2026:13",
+      "detail_url": "https://www.naturvardsverket.se/lagar-och-regler/foreskrifter-och-allmanna-rad/2026/nfs-202613",
+      "files": [
+        {
+          "label": "Ladda ner",
+          "url": "https://www.naturvardsverket.se/globalassets/nfs/2026/nfs-2026-14.pdf",
+          "bytes": 246576,
+          "sha256": "666eade47433c3215ef0c1297886a7b457e341c8e1f294eb9375b5247d0a0cb9",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T21:41:10Z"
+        },
+        {
+          "label": "Ladda ner",
+          "url": "https://www.naturvardsverket.se/globalassets/nfs/2026/nfs-2026-13.pdf",
+          "bytes": 289388,
+          "sha256": "34de5e115da78e123663064c0d6233e7f0c4ac438e338e5ec6931c78d27f4515",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T21:41:11Z"
+        }
+      ]
+    },
+    {
+      "number": "NFS 2026:15",
+      "detail_url": "https://www.naturvardsverket.se/lagar-och-regler/foreskrifter-och-allmanna-rad/2026/nfs-202615",
+      "files": [
+        {
+          "label": "Ladda ner",
+          "url": "https://www.naturvardsverket.se/globalassets/nfs/2026/nfs-2026-15.pdf",
+          "bytes": 213267,
+          "sha256": "a9ee544dd89a476a95e29658c7f8bea01fc46ba734efe1d5fc8bd79bd9d55e3a",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T21:41:08Z"
+        }
+      ]
+    },
+    {
+      "number": "NFS 2026:16",
+      "detail_url": "https://www.naturvardsverket.se/lagar-och-regler/foreskrifter-och-allmanna-rad/2026/nfs-202616",
+      "files": [
+        {
+          "label": "Ladda ner",
+          "url": "https://www.naturvardsverket.se/globalassets/nfs/2026/nfs-2026-16.pdf",
+          "bytes": 178062,
+          "sha256": "dba0bdf6459f1d36d27f7078d86951e9f212ac76c0af05d045cffe2ac36593a3",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T21:41:06Z"
         }
       ]
     },
@@ -48510,6 +48700,20 @@
       ]
     },
     {
+      "number": "RA-MS 2026:59",
+      "detail_url": "https://foreskrifter.riksarkivet.se/api/rams/pdf/rams%2FRA-MS%202026-59.pdf",
+      "files": [
+        {
+          "label": "RA-MS 2026:59",
+          "url": "https://foreskrifter.riksarkivet.se/api/rams/pdf/rams%2FRA-MS%202026-59.pdf",
+          "bytes": 206133,
+          "sha256": "34ace7f369423d3d83bddc7532c279cbc3aa274ae50287b7aef70611ca9ff510",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T20:13:00Z"
+        }
+      ]
+    },
+    {
       "number": "RFFS 1977:1",
       "detail_url": "https://lagrummet.forsakringskassan.se/foreskrifter/dokument?id=18.3d0ede8b171aacde18e22330",
       "files": [
@@ -56100,6 +56304,20 @@
       ]
     },
     {
+      "number": "SCB-FS 2026:21",
+      "detail_url": "https://www.scb.se/link/b740912a92ac468994cd2d5a12f05d05.aspx",
+      "files": [
+        {
+          "label": "SCB-FS 2026:21",
+          "url": "https://www.scb.se/contentassets/0daa18ec1fd9453689827518cd7ef1da/93031-foreskrift-scb-fs-2026-21.pdf",
+          "bytes": 2136966,
+          "sha256": "d00c7d49de494d93cf91d0139ec45aa2a0647cb81843a8c8275f12725d667508",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T19:57:21Z"
+        }
+      ]
+    },
+    {
       "number": "SGU-FS 2015:1",
       "detail_url": "https://www.sgu.se/globalassets/om-sgu/verksamhet/foreskrifter/sgu-foreskrifter-2015-1.pdf",
       "files": [
@@ -59823,6 +60041,14 @@
           "sha256": "8cbe377ccd282d5426cb2b6ed366071dc3cb228e285b2c658f65651198a432da",
           "content_type": "application/pdf",
           "retrieved_at": "2026-10-30T02:14:30Z"
+        },
+        {
+          "label": "SKOLFS 2016:11 (senaste lydelse)",
+          "url": "https://skolfs.skolverket.se/api/document/SENASTE_LYDELSE/2016:11/pdf",
+          "bytes": 233138,
+          "sha256": "60606fb04798303e58a16e0f71ad0a46d203e1e145c4ad6be3aaf0abf62cca7f",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T21:13:35Z"
         }
       ]
     },
@@ -72586,29 +72812,29 @@
     },
     {
       "number": "SLVFS 1997:20",
-      "detail_url": "https://www.livsmedelsverket.se/497a38/globalassets/om-oss/lagstiftning/nummerordning---upphord-lagstiftning/1997/slvfs-1997-20.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/497a38/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/1997/slvfs-1997-20.pdf",
       "files": [
         {
           "label": "SLVFS 1997:20",
-          "url": "https://www.livsmedelsverket.se/497a38/globalassets/om-oss/lagstiftning/nummerordning---upphord-lagstiftning/1997/slvfs-1997-20.pdf",
+          "url": "https://www.livsmedelsverket.se/497a38/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/1997/slvfs-1997-20.pdf",
           "bytes": 198387,
           "sha256": "9cd344e996bb63e947e350bcbe1a07d2c95b35424236d4a26bcdd1d1b92a2883",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-31T00:17:55Z"
+          "retrieved_at": "2026-12-09T19:50:12Z"
         }
       ]
     },
     {
       "number": "SLVFS 2002:9",
-      "detail_url": "https://www.livsmedelsverket.se/4aacc9/globalassets/om-oss/lagstiftning/nummerordning---upphord-lagstiftning/2002/slvfs-2002-9-forteckning.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4aacc9/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2002/slvfs-2002-9-forteckning.pdf",
       "files": [
         {
           "label": "SLVFS 2002:9",
-          "url": "https://www.livsmedelsverket.se/4aacc9/globalassets/om-oss/lagstiftning/nummerordning---upphord-lagstiftning/2002/slvfs-2002-9-forteckning.pdf",
+          "url": "https://www.livsmedelsverket.se/4aacc9/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2002/slvfs-2002-9-forteckning.pdf",
           "bytes": 434091,
           "sha256": "02f7896f08f2b111d437c99fbf452dd57f0023b14ae977c4c22f5e523d95c230",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-31T00:17:41Z"
+          "retrieved_at": "2026-12-09T19:49:59Z"
         }
       ]
     },
@@ -77723,6 +77949,20 @@
       ]
     },
     {
+      "number": "STEMFS 2026:4",
+      "detail_url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=08319cb820f2479d8db0f6253c512e63&res=3b8ab5190400455fb07fdca32fe3f04f&lr=False&fn=STEMFS%202026_4webb.pdf&elp=portal&elt=t&eloid=08319cb820f2479d8db0f6253c512e63",
+      "files": [
+        {
+          "label": "STEMFS 2026:4",
+          "url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=08319cb820f2479d8db0f6253c512e63&res=3b8ab5190400455fb07fdca32fe3f04f&lr=False&fn=STEMFS%202026_4webb.pdf&elp=portal&elt=t&eloid=08319cb820f2479d8db0f6253c512e63",
+          "bytes": 850899,
+          "sha256": "a8e9886c8c54809d3e142ec4efcb0eaf319133da7c851003acd414185316366e",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T19:58:11Z"
+        }
+      ]
+    },
+    {
       "number": "STEMFS 2026:5",
       "detail_url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=98bb24a469a74cfa81ce810361b7e2ec&res=a6b97b5d1a104f668019f4dd4612d95d&lr=False&fn=STEMFS%202026_5webb.pdf&elp=portal&elt=t&eloid=98bb24a469a74cfa81ce810361b7e2ec",
       "files": [
@@ -77733,6 +77973,34 @@
           "sha256": "9a4c3004e10cc6884c6f09d79c8fe1793d6dd9a11e9bfc776a0b79829516e034",
           "content_type": "application/pdf",
           "retrieved_at": "2026-12-03T06:03:28Z"
+        }
+      ]
+    },
+    {
+      "number": "STEMFS 2026:6",
+      "detail_url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=08dafbd7e2e54d4899c1d3b04410a1af&res=98778f397f814c57823eaef1313667f2&lr=False&fn=STEMFS%202026_6webb.pdf&elp=portal&elt=t&eloid=08dafbd7e2e54d4899c1d3b04410a1af",
+      "files": [
+        {
+          "label": "STEMFS 2026:6",
+          "url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=08dafbd7e2e54d4899c1d3b04410a1af&res=98778f397f814c57823eaef1313667f2&lr=False&fn=STEMFS%202026_6webb.pdf&elp=portal&elt=t&eloid=08dafbd7e2e54d4899c1d3b04410a1af",
+          "bytes": 686745,
+          "sha256": "05872ad19752224391f758b76efab03f851e5c54119ca4f2d551303d398b1661",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T19:58:30Z"
+        }
+      ]
+    },
+    {
+      "number": "STEMFS 2026:7",
+      "detail_url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=9c8e825653254671bf41637c1fe74997&res=b7c499733bb94614829b292b087b6783&lr=False&fn=STEMFS%202026_7webb.pdf&elp=portal&elt=t&eloid=9c8e825653254671bf41637c1fe74997",
+      "files": [
+        {
+          "label": "STEMFS 2026:7",
+          "url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=9c8e825653254671bf41637c1fe74997&res=b7c499733bb94614829b292b087b6783&lr=False&fn=STEMFS%202026_7webb.pdf&elp=portal&elt=t&eloid=9c8e825653254671bf41637c1fe74997",
+          "bytes": 152079,
+          "sha256": "fc7f58de54370a6b6e3bbbee0a59494022e2dc8bc78638316224e8b713086ad6",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-09T19:58:00Z"
         }
       ]
     },

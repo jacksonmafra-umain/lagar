@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/4ae67a/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2025-4-tillg.pdf"
+source: "https://www.livsmedelsverket.se/4ae7a4/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2025/livsfs-2025-4-tillg.pdf"
 source_sha256: "3a1c6d92dc5afe0f04d330dee8ab4b3fc3028e11988484ce6ca261336130de5c"
-fetched_at: "2026-11-03T14:51:12Z"
+fetched_at: "2026-12-09T19:16:26Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om fruktjuice och fruktnektar
@@ -30,7 +30,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2025:4](<https://www.livsmedelsverket.se/4ae67a/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2025-4-tillg.pdf>)
+- [LIVSFS 2025:4](<https://www.livsmedelsverket.se/4ae7a4/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2025/livsfs-2025-4-tillg.pdf>)
 
 ## Författningstext
 

@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/4930e9/globalassets/om-oss/lagstiftning/snus-tuggtobak/livsfs-2024-2_web-t.pdf"
+source: "https://www.livsmedelsverket.se/4ae76f/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2024/livsfs-2024-2_web-t.pdf"
 source_sha256: "49d0c618fa10e89f91c46605ab15c42e2bd29625ca571419632607470b436330"
-fetched_at: "2026-10-31T05:04:36Z"
+fetched_at: "2026-12-09T19:16:31Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om snus, snusliknande produkter och tuggtobak
@@ -30,7 +30,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2024:2](<https://www.livsmedelsverket.se/4930e9/globalassets/om-oss/lagstiftning/snus-tuggtobak/livsfs-2024-2_web-t.pdf>)
+- [LIVSFS 2024:2](<https://www.livsmedelsverket.se/4ae76f/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2024/livsfs-2024-2_web-t.pdf>)
 
 ## Författningstext
 

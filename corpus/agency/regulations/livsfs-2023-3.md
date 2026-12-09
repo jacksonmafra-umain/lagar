@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/49b5cc/globalassets/om-oss/lagstiftning/berikn---kosttillsk---livsm-spec-gr-fsmp/livsfs-2023-3_web_t.pdf"
+source: "https://www.livsmedelsverket.se/49b5cc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2023/livsfs-2023-3_web_t.pdf"
 source_sha256: "52beaf4aea50f128e2bc587d58ac67b47a9a551c6754cef0582973978fe61710"
-fetched_at: "2026-11-03T14:51:23Z"
+fetched_at: "2026-12-09T19:16:37Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om kosttillskott
@@ -30,7 +30,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2023:3](<https://www.livsmedelsverket.se/49b5cc/globalassets/om-oss/lagstiftning/berikn---kosttillsk---livsm-spec-gr-fsmp/livsfs-2023-3_web_t.pdf>)
+- [LIVSFS 2023:3](<https://www.livsmedelsverket.se/49b5cc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2023/livsfs-2023-3_web_t.pdf>)
 
 ## Författningstext
 

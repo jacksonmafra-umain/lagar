@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/4ae6a3/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2025-5-tillg.pdf"
+source: "https://www.livsmedelsverket.se/4ae7b3/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2025/livsfs-2025-5-tillg.pdf"
 source_sha256: "389d48b02dcd77ea0f97705446adfb751a9112b8dcd5065885f3b8c31dde6906"
-fetched_at: "2026-10-31T05:04:32Z"
+fetched_at: "2026-12-09T19:16:27Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om mjölkpulver och olika former av kondenserad mjölk
@@ -30,7 +30,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2025:5](<https://www.livsmedelsverket.se/4ae6a3/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2025-5-tillg.pdf>)
+- [LIVSFS 2025:5](<https://www.livsmedelsverket.se/4ae7b3/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2025/livsfs-2025-5-tillg.pdf>)
 
 ## Författningstext
 

@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/4ae690/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2025-3-tillg.pdf"
+source: "https://www.livsmedelsverket.se/4ae7bc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2025/livsfs-2025-3-tillg.pdf"
 source_sha256: "dc7e7ffcaff9b59bed112acfa959bfe9eef999e960280b68340236f98474eb5c"
-fetched_at: "2026-11-03T14:51:11Z"
+fetched_at: "2026-12-09T19:16:25Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om honung och bagerihonung
@@ -30,7 +30,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2025:3](<https://www.livsmedelsverket.se/4ae690/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2025-3-tillg.pdf>)
+- [LIVSFS 2025:3](<https://www.livsmedelsverket.se/4ae7bc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2025/livsfs-2025-3-tillg.pdf>)
 
 ## Författningstext
 

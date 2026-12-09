@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/4af339/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2025-6-tillg.pdf"
+source: "https://www.livsmedelsverket.se/4ae7c2/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2025/livsfs-2025-6-tillg.pdf"
 source_sha256: "7c2c0e72cf911ed9a921bb551d2b0115b43959d3efc31bfd7c3c6f80c7544946"
-fetched_at: "2026-11-03T14:51:14Z"
+fetched_at: "2026-12-09T19:16:28Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om sylt, gelé och marmelad
@@ -34,7 +34,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2025:6](<https://www.livsmedelsverket.se/4af339/globalassets/om-oss/lagstiftning/marknadsordn---handelsnorm---varustand/livsfs-2025-6-tillg.pdf>)
+- [LIVSFS 2025:6](<https://www.livsmedelsverket.se/4ae7c2/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2025/livsfs-2025-6-tillg.pdf>)
 
 ## Författningstext
 

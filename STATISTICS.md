@@ -1,10 +1,10 @@
 # Corpus statistics
 
-Generated 2026-12-08T17:20:30Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-09T21:52:52Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
-The corpus holds 55,145 documents in 8 layers.
+The corpus holds 55,163 documents in 8 layers.
 
 | layer | type | documents | sections (§) | words |
 | --- | --- | ---: | ---: | ---: |
@@ -13,7 +13,7 @@ The corpus holds 55,145 documents in 8 layers.
 | sfs | ordinance | 6,592 | 102,349 | 6,937,954 |
 | sfs | other_statute | 1,838 | 12,488 | 1,348,413 |
 | sfs | treaty | 3,515 | 75 | 2,002,459 |
-| agency | agency_regulation | 5,491 | 61,439 | 14,360,887 |
+| agency | agency_regulation | 5,509 | 61,692 | 14,397,405 |
 | case_law | case_report | 16,420 | 720 | 55,789,365 |
 | case_law | case_notice | 74 | 5 | 113,796 |
 | eu | eu_regulation | 40 | 0 | 2,194,342 |
@@ -62,17 +62,17 @@ Documents per host of their `source`, per layer (the ten largest).
 
 | host | documents |
 | --- | ---: |
-| foreskrifter.riksarkivet.se | 1,364 |
+| foreskrifter.riksarkivet.se | 1,365 |
 | skolfs.skolverket.se | 965 |
 | transportstyrelsen.se | 709 |
 | lagrummet.forsakringskassan.se | 368 |
 | regelverk.swedac.se | 189 |
-| naturvardsverket.se | 166 |
-| domstol.se | 154 |
+| naturvardsverket.se | 169 |
+| domstol.se | 163 |
 | socialstyrelsen.se | 126 |
 | fi.se | 121 |
 | pensionsmyndigheten.se | 83 |
-| 55 other hosts | 1,246 |
+| 55 other hosts | 1,251 |
 
 ### case_law
 
@@ -130,13 +130,13 @@ Documents per host of their `source`, per layer (the ten largest).
 | --- | ---: | ---: | ---: | ---: |
 | fundamental | 4 | 0 | 0 | 0 |
 | sfs | 14,393 | 257 | 35 | 260 |
-| agency | 293 | 4,446 | 740 | 12 |
+| agency | 294 | 4,463 | 740 | 12 |
 | case_law | 16,494 | 0 | 0 | 0 |
 | eu | 676 | 0 | 0 | 0 |
 | region | 423 | 10,846 | 428 | 34 |
 | municipality | 202 | 5,077 | 293 | 166 |
 | service | 66 | 0 | 0 | 0 |
-| **all** | **32,551** (59.0 %) | **20,626** (37.4 %) | **1,496** (2.7 %) | **472** (0.9 %) |
+| **all** | **32,552** (59.0 %) | **20,643** (37.4 %) | **1,496** (2.7 %) | **472** (0.9 %) |
 
 OCR text is marked `text_source: ocr` in the frontmatter and may contain misread characters; the PDF stays the authoritative source.
 
@@ -146,7 +146,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 
 | layer | issuers using PDF | documents | issuers with scans | scanned | read by OCR | still without text |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| agency | 75 | 5,415 | 12 | 743 | 740 | 3 |
+| agency | 75 | 5,433 | 12 | 743 | 740 | 3 |
 | municipality | 281 | 5,631 | 146 | 351 | 293 | 58 |
 | region | 21 | 11,670 | 15 | 462 | 428 | 34 |
 | sfs | 3 | 293 | 1 | 36 | 35 | 1 |
@@ -158,14 +158,14 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | agency: Centrala studiestödsnämnden | 63 | 4 | 4 |
 | agency: Försvarsmakten | 61 | 1 | 1 |
 | agency: Konsumentverket | 23 | 1 | 1 |
-| agency: Lantmäteriet | 20 | 2 | 1 |
-| agency: Naturvårdsverket | 166 | 9 | 9 |
+| agency: Lantmäteriet | 21 | 2 | 1 |
+| agency: Naturvårdsverket | 169 | 9 | 9 |
 | agency: Polismyndigheten | 80 | 3 | 3 |
-| agency: Riksarkivet | 1,364 | 707 | 705 |
+| agency: Riksarkivet | 1,365 | 707 | 705 |
 | agency: Sametinget | 13 | 1 | 1 |
 | agency: Sjöfartsverket | 48 | 7 | 7 |
 | agency: Socialstyrelsen | 114 | 4 | 4 |
-| agency: Statens energimyndighet | 67 | 3 | 3 |
+| agency: Statens energimyndighet | 70 | 3 | 3 |
 | agency: Transportstyrelsen | 623 | 1 | 1 |
 | municipality: Ale kommun | 51 | 10 | 5 |
 | municipality: Alingsås kommun | 37 | 1 | 1 |
@@ -376,10 +376,10 @@ Failed:
 
 ### Corpus audit
 
-- Documents checked: 55,145
+- Documents checked: 55,163
 - Schema errors: 0; duplicate ids: 0; path mismatches: 0
 - Text-quality flags: print_only 259, replacement_character 97, short_body 548
-- Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,189 of 40,250 (mostly older amending acts, which are not collected as documents of their own)
+- Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,196 of 40,257 (mostly older amending acts, which are not collected as documents of their own)
 
 ### SFS text against the official PDF
 

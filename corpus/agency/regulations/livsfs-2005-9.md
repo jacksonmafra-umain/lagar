@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.livsmedelsverket.se/4aabbc/globalassets/om-oss/lagstiftning/livsmedelsinfo-till-konsum---markning/livsfs-2005-9-grund.pdf"
+source: "https://www.livsmedelsverket.se/4aabbc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2005/livsfs-2005-9-grund.pdf"
 source_sha256: "fc21c05830aa47d94609c5cb6d99a1cf571bb402554d7ebca24dc7a52e2dda27"
-fetched_at: "2026-10-30T15:19:11Z"
+fetched_at: "2026-12-09T19:17:25Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om användning av viss symbol
@@ -37,7 +37,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [LIVSFS 2005:9](<https://www.livsmedelsverket.se/4aabbc/globalassets/om-oss/lagstiftning/livsmedelsinfo-till-konsum---markning/livsfs-2005-9-grund.pdf>)
+- [LIVSFS 2005:9](<https://www.livsmedelsverket.se/4aabbc/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2005/livsfs-2005-9-grund.pdf>)
 
 ## Författningstext
 
