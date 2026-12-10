@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:52:52Z",
+ "generated_at": "2026-12-10T20:23:03Z",
  "documents": 55163,
  "layers": {
   "fundamental": {
@@ -1706,8 +1706,8 @@
     "short_body": 548,
     "print_only": 259
    },
-   "unresolved_references": 40196,
-   "references": 40257
+   "unresolved_references": 40197,
+   "references": 40258
   },
   "sfs_pdf_verification": {
    "statuses": {

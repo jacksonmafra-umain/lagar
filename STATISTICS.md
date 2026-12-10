@@ -1,6 +1,6 @@
 # Corpus statistics
 
-Generated 2026-12-09T21:52:52Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-10T20:23:03Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
@@ -379,7 +379,7 @@ Failed:
 - Documents checked: 55,163
 - Schema errors: 0; duplicate ids: 0; path mismatches: 0
 - Text-quality flags: print_only 259, replacement_character 97, short_body 548
-- Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,196 of 40,257 (mostly older amending acts, which are not collected as documents of their own)
+- Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,197 of 40,258 (mostly older amending acts, which are not collected as documents of their own)
 
 ### SFS text against the official PDF
 
