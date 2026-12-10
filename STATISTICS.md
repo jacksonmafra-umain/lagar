@@ -1,16 +1,16 @@
 # Corpus statistics
 
-Generated 2026-12-10T20:23:03Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-10T21:00:23Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
-The corpus holds 55,163 documents in 8 layers.
+The corpus holds 55,166 documents in 8 layers.
 
 | layer | type | documents | sections (§) | words |
 | --- | --- | ---: | ---: | ---: |
 | fundamental | fundamental_law | 4 | 907 | 61,455 |
 | sfs | act | 3,000 | 93,788 | 8,821,264 |
-| sfs | ordinance | 6,592 | 102,349 | 6,937,954 |
+| sfs | ordinance | 6,595 | 102,349 | 6,938,007 |
 | sfs | other_statute | 1,838 | 12,488 | 1,348,413 |
 | sfs | treaty | 3,515 | 75 | 2,002,459 |
 | agency | agency_regulation | 5,509 | 61,692 | 14,397,405 |
@@ -55,7 +55,7 @@ Documents per host of their `source`, per layer (the ten largest).
 
 | host | documents |
 | --- | ---: |
-| data.riksdagen.se | 11,430 |
+| data.riksdagen.se | 11,433 |
 | regeringen.se | 3,515 |
 
 ### agency
@@ -129,14 +129,14 @@ Documents per host of their `source`, per layer (the ten largest).
 | layer | web page or API | PDF text layer | OCR of a scan | no text (metadata and link) |
 | --- | ---: | ---: | ---: | ---: |
 | fundamental | 4 | 0 | 0 | 0 |
-| sfs | 14,393 | 257 | 35 | 260 |
+| sfs | 14,393 | 257 | 35 | 263 |
 | agency | 294 | 4,463 | 740 | 12 |
 | case_law | 16,494 | 0 | 0 | 0 |
 | eu | 676 | 0 | 0 | 0 |
 | region | 423 | 10,846 | 428 | 34 |
 | municipality | 202 | 5,077 | 293 | 166 |
 | service | 66 | 0 | 0 | 0 |
-| **all** | **32,552** (59.0 %) | **20,643** (37.4 %) | **1,496** (2.7 %) | **472** (0.9 %) |
+| **all** | **32,552** (59.0 %) | **20,643** (37.4 %) | **1,496** (2.7 %) | **475** (0.9 %) |
 
 OCR text is marked `text_source: ocr` in the frontmatter and may contain misread characters; the PDF stays the authoritative source.
 
@@ -376,9 +376,9 @@ Failed:
 
 ### Corpus audit
 
-- Documents checked: 55,163
+- Documents checked: 55,166
 - Schema errors: 0; duplicate ids: 0; path mismatches: 0
-- Text-quality flags: print_only 259, replacement_character 97, short_body 548
+- Text-quality flags: print_only 262, replacement_character 97, short_body 551
 - Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,197 of 40,258 (mostly older amending acts, which are not collected as documents of their own)
 
 ### SFS text against the official PDF

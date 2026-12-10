@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T20:23:03Z",
- "documents": 55163,
+ "generated_at": "2026-12-10T21:00:23Z",
+ "documents": 55166,
  "layers": {
   "fundamental": {
    "documents": 4,
@@ -23,7 +23,7 @@
    }
   },
   "sfs": {
-   "documents": 14945,
+   "documents": 14948,
    "types": {
     "act": {
      "documents": 3000,
@@ -31,9 +31,9 @@
      "words": 8821264
     },
     "ordinance": {
-     "documents": 6592,
+     "documents": 6595,
      "sections": 102349,
-     "words": 6937954
+     "words": 6938007
     },
     "other_statute": {
      "documents": 1838,
@@ -51,10 +51,10 @@
     "web": 14393,
     "pdf": 257,
     "ocr": 35,
-    "none": 260
+    "none": 263
    },
    "hosts": {
-    "data.riksdagen.se": 11430,
+    "data.riksdagen.se": 11433,
     "regeringen.se": 3515
    }
   },
@@ -564,7 +564,7 @@
   "web": 32552,
   "pdf": 20643,
   "ocr": 1496,
-  "none": 472
+  "none": 475
  },
  "issuers": {
   "agency": 77,
@@ -1697,14 +1697,14 @@
  },
  "quality": {
   "audit": {
-   "documents": 55163,
+   "documents": 55166,
    "schema_errors": 0,
    "duplicate_ids": 0,
    "path_mismatches": 0,
    "text_quality_flags": {
     "replacement_character": 97,
-    "short_body": 548,
-    "print_only": 259
+    "short_body": 551,
+    "print_only": 262
    },
    "unresolved_references": 40197,
    "references": 40258
