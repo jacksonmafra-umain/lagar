@@ -4134,7 +4134,7 @@
       "code": "ADO",
       "court": "Arbetsdomstolen",
       "status": "collected",
-      "documents": 2049,
+      "documents": 2055,
       "note": null,
       "url": "https://rattspraxis.etjanst.domstol.se/sok/sokning?filter=domstolskodLista%3D%255B%2522ADO%2522%255D%26arVagledande%3Dtrue%26sortering%3D%2522desc%2522",
       "issue": null
@@ -4152,7 +4152,7 @@
       "code": "HSV",
       "court": "Svea hovrätt",
       "status": "collected",
-      "documents": 1388,
+      "documents": 1389,
       "note": null,
       "url": "https://rattspraxis.etjanst.domstol.se/sok/sokning?filter=domstolskodLista%3D%255B%2522HSV%2522%255D%26arVagledande%3Dtrue%26sortering%3D%2522desc%2522",
       "issue": null
@@ -4333,7 +4333,7 @@
     "sfs": 11433,
     "fundamental": 4,
     "eu": 676,
-    "case_law": 16494
+    "case_law": 16501
   },
   "other_sources": [
     {
