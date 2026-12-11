@@ -92377,8 +92377,8 @@
       "bytes": 40517,
       "number": "2020:614",
       "other_entries": [],
-      "retrieved_at": "2026-10-30T05:31:00Z",
-      "sha256": "8da4d3ec8890ac977705602182798e2d2fa1dc117ebad338894d10d829217c3b",
+      "retrieved_at": "2026-12-11T22:04:52Z",
+      "sha256": "80076172429d1ed759fff870a314ac37a217e3eaaa70900620fdbc6c5dc42706",
       "url": "https://rkrattsbaser.gov.se/sfsr?bet=2020:614"
     },
     {
@@ -95523,12 +95523,12 @@
       "url": "https://rkrattsbaser.gov.se/sfsr?bet=2022:1378"
     },
     {
-      "amendments": 7,
-      "bytes": 16717,
+      "amendments": 9,
+      "bytes": 18486,
       "number": "2022:1379",
       "other_entries": [],
-      "retrieved_at": "2026-10-30T05:42:43Z",
-      "sha256": "13fa7db3a776acfc9c94fd152c5475eec2bb12976064a88361135e78ea8d3095",
+      "retrieved_at": "2026-12-11T22:04:50Z",
+      "sha256": "105bbfc0ec568822893a92afea57b4e12a0847f2c28e21233b7f7fadd72d9dbc",
       "url": "https://rkrattsbaser.gov.se/sfsr?bet=2022:1379"
     },
     {
@@ -97944,12 +97944,12 @@
       "url": "https://rkrattsbaser.gov.se/sfsr?bet=2024:1082"
     },
     {
-      "amendments": 4,
-      "bytes": 13631,
+      "amendments": 5,
+      "bytes": 14554,
       "number": "2024:1084",
       "other_entries": [],
-      "retrieved_at": "2026-10-30T05:51:42Z",
-      "sha256": "47a5a4fcc19a42dcfaa11803784a75897d3ac2c23eae927ccee463432086ba9d",
+      "retrieved_at": "2026-12-11T22:04:48Z",
+      "sha256": "06d2abd7ac9418b4bc47d9a74b5385f1cd89821005da249faaf6a2548c873531",
       "url": "https://rkrattsbaser.gov.se/sfsr?bet=2024:1084"
     },
     {
