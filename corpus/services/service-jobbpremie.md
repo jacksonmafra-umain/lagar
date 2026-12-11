@@ -15,8 +15,8 @@ eli: null
 language: "sv"
 authoritative: false
 source: "https://www.forsakringskassan.se/privatperson/jobbpremie"
-source_sha256: "ca7e3e53bb217833fbe27ead628ddf68b8e184de6d9fa001e5a99a0f7bc8d16e"
-fetched_at: "2026-11-13T12:19:10Z"
+source_sha256: "2491b7be721fc4041d9c14b6743d4626e877ca4bffa3360ad361e5cfe79b35a4"
+fetched_at: "2026-12-11T21:23:50Z"
 issuer: "Försäkringskassan"
 based_on: ["sfs-2026-4"]
 audience: ["private"]
@@ -29,6 +29,6 @@ template: false
 ---
 # Jobbpremie
 
-Jobbpremie är till för dig som tidigare har fått försörjningsstöd och nu jobbar. Du ansöker månad för månad och kan få jobbpremie i högst 18 månader. Den första månaden du kan få jobbpremie för är mars 2026.
+Jobbpremie är en ersättning för dig som tidigare har fått försörjningsstöd från socialtjänsten och nu jobbar. Du kan få högst 3750 kronor i månaden.
 
 Källa: [Försäkringskassan](https://www.forsakringskassan.se/privatperson/jobbpremie)

@@ -302,12 +302,12 @@
       "title": "Hittegods – har du hittat något? Regler, hittelön | Polisen"
     },
     {
-      "fetched_at": "2026-11-13T12:31:29Z",
+      "fetched_at": "2026-12-11T21:23:50Z",
       "final_url": "https://www.forsakringskassan.se/privatperson/jobbpremie",
       "last_modified": null,
       "lead_source": "ingress",
       "result": "ok",
-      "sha256": "0c295f417fffd0b430621f327d5ed5f98e57eabf0ed0f957711eb27837f82f33",
+      "sha256": "be6930d7faaeae58d12e148e4efc7f0ccdae662b6821fd123aee8f704cee454f",
       "slug": "jobbpremie",
       "source": "https://www.forsakringskassan.se/privatperson/jobbpremie",
       "status": 200,
@@ -722,16 +722,16 @@
       "title": "Uppehållstillstånd för studier i Sverige – Migrationsverket"
     },
     {
-      "fetched_at": "2026-11-13T12:31:50Z",
+      "fetched_at": "2026-12-11T21:24:11Z",
       "final_url": "https://polisen.se/tjanster-tillstand/belastningsregistret/kontrollera-dina-uppgifter-i-belastningsregistret/",
       "last_modified": null,
       "lead_source": "ingress",
       "result": "ok",
-      "sha256": "03c42536f44d75a1cd2d174279c764ceda0c172ba98d86a512601ac22f402f3c",
+      "sha256": "7cc46bf33e22cfc23b49e73d1d1c2254cc5dbc325f016c5cb336138e3a68ca98",
       "slug": "utdrag-belastningsregistret",
       "source": "https://polisen.se/tjanster-tillstand/belastningsregistret/kontrollera-dina-uppgifter-i-belastningsregistret/",
       "status": 200,
-      "title": "Kontrollera egna uppgifter | Polisen"
+      "title": "Kontroll av egna uppgifter i belastningsregistret | Polisen"
     },
     {
       "fetched_at": "2026-11-13T12:32:06Z",
