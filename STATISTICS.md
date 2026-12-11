@@ -1,6 +1,6 @@
 # Corpus statistics
 
-Generated 2026-12-10T21:29:58Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-11T21:25:42Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
@@ -22,7 +22,7 @@ The corpus holds 55,173 documents in 8 layers.
 | eu | eu_judgment | 606 | 35 | 3,656,195 |
 | region | county_regulation | 11,731 | 14,302 | 11,047,816 |
 | municipality | municipal_regulation | 5,738 | 46,582 | 12,874,805 |
-| service | public_service | 66 | 0 | 2,993 |
+| service | public_service | 66 | 0 | 2,980 |
 
 Sections count paragraphs that open with a section number (`1 §`, `2 a §`); case law and EU documents have none.
 
