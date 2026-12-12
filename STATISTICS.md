@@ -1,17 +1,17 @@
 # Corpus statistics
 
-Generated 2026-12-11T22:31:34Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-12T20:56:35Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
-The corpus holds 55,183 documents in 8 layers.
+The corpus holds 55,217 documents in 8 layers.
 
 | layer | type | documents | sections (§) | words |
 | --- | --- | ---: | ---: | ---: |
 | fundamental | fundamental_law | 4 | 907 | 61,455 |
-| sfs | act | 3,000 | 93,788 | 8,821,264 |
-| sfs | ordinance | 6,595 | 102,350 | 6,935,614 |
-| sfs | other_statute | 1,838 | 12,488 | 1,348,413 |
+| sfs | act | 3,006 | 93,969 | 8,831,973 |
+| sfs | ordinance | 6,622 | 102,485 | 6,944,598 |
+| sfs | other_statute | 1,839 | 12,488 | 1,350,065 |
 | sfs | treaty | 3,515 | 75 | 2,002,459 |
 | agency | agency_regulation | 5,509 | 61,692 | 14,397,405 |
 | case_law | case_report | 16,437 | 720 | 55,906,252 |
@@ -55,7 +55,7 @@ Documents per host of their `source`, per layer (the ten largest).
 
 | host | documents |
 | --- | ---: |
-| data.riksdagen.se | 11,433 |
+| data.riksdagen.se | 11,467 |
 | regeringen.se | 3,515 |
 
 ### agency
@@ -129,14 +129,14 @@ Documents per host of their `source`, per layer (the ten largest).
 | layer | web page or API | PDF text layer | OCR of a scan | no text (metadata and link) |
 | --- | ---: | ---: | ---: | ---: |
 | fundamental | 4 | 0 | 0 | 0 |
-| sfs | 14,393 | 257 | 35 | 263 |
+| sfs | 14,426 | 257 | 35 | 264 |
 | agency | 294 | 4,463 | 740 | 12 |
 | case_law | 16,511 | 0 | 0 | 0 |
 | eu | 676 | 0 | 0 | 0 |
 | region | 423 | 10,846 | 428 | 34 |
 | municipality | 202 | 5,077 | 293 | 166 |
 | service | 66 | 0 | 0 | 0 |
-| **all** | **32,569** (59.0 %) | **20,643** (37.4 %) | **1,496** (2.7 %) | **475** (0.9 %) |
+| **all** | **32,602** (59.0 %) | **20,643** (37.4 %) | **1,496** (2.7 %) | **476** (0.9 %) |
 
 OCR text is marked `text_source: ocr` in the frontmatter and may contain misread characters; the PDF stays the authoritative source.
 
@@ -376,10 +376,10 @@ Failed:
 
 ### Corpus audit
 
-- Documents checked: 55,183
+- Documents checked: 55,217
 - Schema errors: 0; duplicate ids: 0; path mismatches: 0
-- Text-quality flags: print_only 262, replacement_character 97, short_body 551
-- Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,198 of 40,259 (mostly older amending acts, which are not collected as documents of their own)
+- Text-quality flags: print_only 263, replacement_character 97, short_body 555
+- Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,199 of 40,260 (mostly older amending acts, which are not collected as documents of their own)
 
 ### SFS text against the official PDF
 
