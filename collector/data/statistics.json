@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T21:49:54Z",
- "documents": 55231,
+ "generated_at": "2026-12-14T23:33:38Z",
+ "documents": 55234,
  "layers": {
   "fundamental": {
    "documents": 4,
@@ -143,28 +143,28 @@
    }
   },
   "case_law": {
-   "documents": 16511,
+   "documents": 16514,
    "types": {
     "case_report": {
-     "documents": 16437,
+     "documents": 16438,
      "sections": 720,
-     "words": 55906252
+     "words": 55910949
     },
     "case_notice": {
-     "documents": 74,
+     "documents": 76,
      "sections": 5,
-     "words": 113796
+     "words": 118178
     }
    },
    "issuers": 20,
    "text": {
-    "web": 16511,
+    "web": 16514,
     "pdf": 0,
     "ocr": 0,
     "none": 0
    },
    "hosts": {
-    "rattspraxis.etjanst.domstol.se": 16511
+    "rattspraxis.etjanst.domstol.se": 16514
    }
   },
   "eu": {
@@ -561,7 +561,7 @@
   }
  },
  "text": {
-  "web": 32607,
+  "web": 32610,
   "pdf": 20652,
   "ocr": 1496,
   "none": 476
@@ -1697,7 +1697,7 @@
  },
  "quality": {
   "audit": {
-   "documents": 55231,
+   "documents": 55234,
    "schema_errors": 0,
    "duplicate_ids": 0,
    "path_mismatches": 0,

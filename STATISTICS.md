@@ -1,10 +1,10 @@
 # Corpus statistics
 
-Generated 2026-12-14T21:49:54Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-14T23:33:38Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
-The corpus holds 55,231 documents in 8 layers.
+The corpus holds 55,234 documents in 8 layers.
 
 | layer | type | documents | sections (§) | words |
 | --- | --- | ---: | ---: | ---: |
@@ -14,8 +14,8 @@ The corpus holds 55,231 documents in 8 layers.
 | sfs | other_statute | 1,839 | 12,488 | 1,350,065 |
 | sfs | treaty | 3,515 | 75 | 2,002,459 |
 | agency | agency_regulation | 5,509 | 61,692 | 14,397,405 |
-| case_law | case_report | 16,437 | 720 | 55,906,252 |
-| case_law | case_notice | 74 | 5 | 113,796 |
+| case_law | case_report | 16,438 | 720 | 55,910,949 |
+| case_law | case_notice | 76 | 5 | 118,178 |
 | eu | eu_regulation | 40 | 0 | 2,194,342 |
 | eu | eu_directive | 28 | 0 | 651,177 |
 | eu | eu_decision | 2 | 0 | 14,266 |
@@ -78,7 +78,7 @@ Documents per host of their `source`, per layer (the ten largest).
 
 | host | documents |
 | --- | ---: |
-| rattspraxis.etjanst.domstol.se | 16,511 |
+| rattspraxis.etjanst.domstol.se | 16,514 |
 
 ### eu
 
@@ -131,12 +131,12 @@ Documents per host of their `source`, per layer (the ten largest).
 | fundamental | 4 | 0 | 0 | 0 |
 | sfs | 14,426 | 257 | 35 | 264 |
 | agency | 294 | 4,463 | 740 | 12 |
-| case_law | 16,511 | 0 | 0 | 0 |
+| case_law | 16,514 | 0 | 0 | 0 |
 | eu | 676 | 0 | 0 | 0 |
 | region | 428 | 10,855 | 428 | 34 |
 | municipality | 202 | 5,077 | 293 | 166 |
 | service | 66 | 0 | 0 | 0 |
-| **all** | **32,607** (59.0 %) | **20,652** (37.4 %) | **1,496** (2.7 %) | **476** (0.9 %) |
+| **all** | **32,610** (59.0 %) | **20,652** (37.4 %) | **1,496** (2.7 %) | **476** (0.9 %) |
 
 OCR text is marked `text_source: ocr` in the frontmatter and may contain misread characters; the PDF stays the authoritative source.
 
@@ -376,7 +376,7 @@ Failed:
 
 ### Corpus audit
 
-- Documents checked: 55,231
+- Documents checked: 55,234
 - Schema errors: 0; duplicate ids: 0; path mismatches: 0
 - Text-quality flags: print_only 263, replacement_character 97, short_body 555
 - Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,199 of 40,260 (mostly older amending acts, which are not collected as documents of their own)
