@@ -19,7 +19,7 @@ apps for Android, iOS and the web.
 | Agency regulations (80 series) | 5509 | 5513 | 99.3% |
 | Case law | 16511 | 16640 | 99.2% |
 | EU law (2 series) | 676 | 681 | 99.3% |
-| County regulations | 11731 | unknown | - |
+| County regulations | 11745 | unknown | - |
 | Municipal regulations | 5738 | unknown | - |
 | Public services | 66 | 66 | 100.0% |
 

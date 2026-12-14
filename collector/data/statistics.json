@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T20:56:35Z",
- "documents": 55217,
+ "generated_at": "2026-12-14T21:49:54Z",
+ "documents": 55231,
  "layers": {
   "fundamental": {
    "documents": 4,
@@ -203,23 +203,23 @@
    }
   },
   "region": {
-   "documents": 11731,
+   "documents": 11745,
    "types": {
     "county_regulation": {
-     "documents": 11731,
-     "sections": 14302,
-     "words": 11047816
+     "documents": 11745,
+     "sections": 14367,
+     "words": 11056912
     }
    },
    "issuers": 21,
    "text": {
-    "web": 423,
-    "pdf": 10846,
+    "web": 428,
+    "pdf": 10855,
     "ocr": 428,
     "none": 34
    },
    "hosts": {
-    "lansstyrelsen.se": 11731
+    "lansstyrelsen.se": 11745
    }
   },
   "municipality": {
@@ -561,8 +561,8 @@
   }
  },
  "text": {
-  "web": 32602,
-  "pdf": 20643,
+  "web": 32607,
+  "pdf": 20652,
   "ocr": 1496,
   "none": 476
  },
@@ -601,7 +601,7 @@
   },
   "region": {
    "issuers": 21,
-   "documents": 11670,
+   "documents": 11683,
    "issuers_with_scans": 15,
    "scanned": 462,
    "ocr": 428,
@@ -1610,8 +1610,8 @@
    "scanned": 1
   },
   "region: Länsstyrelsen i Jämtlands län": {
-   "documents": 1652,
-   "pdf": 1627,
+   "documents": 1653,
+   "pdf": 1628,
    "ocr": 19,
    "scanned": 25,
    "none": 6
@@ -1631,8 +1631,8 @@
    "pdf": 284
   },
   "region: Länsstyrelsen i Norrbottens län": {
-   "documents": 747,
-   "pdf": 745,
+   "documents": 752,
+   "pdf": 750,
    "ocr": 2,
    "scanned": 2
   },
@@ -1643,14 +1643,14 @@
    "pdf": 321
   },
   "region: Länsstyrelsen i Uppsala län": {
-   "documents": 392,
-   "pdf": 384,
+   "documents": 393,
+   "pdf": 385,
    "ocr": 8,
    "scanned": 8
   },
   "region: Länsstyrelsen i Västerbottens län": {
-   "documents": 185,
-   "pdf": 183,
+   "documents": 186,
+   "pdf": 184,
    "ocr": 2,
    "scanned": 2
   },
@@ -1674,8 +1674,8 @@
    "none": 3
   },
   "region: Länsstyrelsen i Örebro län": {
-   "documents": 1800,
-   "pdf": 1781,
+   "documents": 1801,
+   "pdf": 1782,
    "ocr": 18,
    "scanned": 19,
    "none": 1
@@ -1697,7 +1697,7 @@
  },
  "quality": {
   "audit": {
-   "documents": 55217,
+   "documents": 55231,
    "schema_errors": 0,
    "duplicate_ids": 0,
    "path_mismatches": 0,
