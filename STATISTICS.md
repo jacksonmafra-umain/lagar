@@ -1,10 +1,10 @@
 # Corpus statistics
 
-Generated 2026-12-12T20:56:35Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-14T21:47:28Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
-The corpus holds 55,217 documents in 8 layers.
+The corpus holds 55,231 documents in 8 layers.
 
 | layer | type | documents | sections (§) | words |
 | --- | --- | ---: | ---: | ---: |
@@ -20,7 +20,7 @@ The corpus holds 55,217 documents in 8 layers.
 | eu | eu_directive | 28 | 0 | 651,177 |
 | eu | eu_decision | 2 | 0 | 14,266 |
 | eu | eu_judgment | 606 | 35 | 3,656,195 |
-| region | county_regulation | 11,731 | 14,302 | 11,047,816 |
+| region | county_regulation | 11,745 | 14,367 | 11,056,912 |
 | municipality | municipal_regulation | 5,738 | 46,582 | 12,874,805 |
 | service | public_service | 66 | 0 | 2,980 |
 
@@ -90,7 +90,7 @@ Documents per host of their `source`, per layer (the ten largest).
 
 | host | documents |
 | --- | ---: |
-| lansstyrelsen.se | 11,731 |
+| lansstyrelsen.se | 11,745 |
 
 ### municipality
 
@@ -133,10 +133,10 @@ Documents per host of their `source`, per layer (the ten largest).
 | agency | 294 | 4,463 | 740 | 12 |
 | case_law | 16,511 | 0 | 0 | 0 |
 | eu | 676 | 0 | 0 | 0 |
-| region | 423 | 10,846 | 428 | 34 |
+| region | 428 | 10,855 | 428 | 34 |
 | municipality | 202 | 5,077 | 293 | 166 |
 | service | 66 | 0 | 0 | 0 |
-| **all** | **32,602** (59.0 %) | **20,643** (37.4 %) | **1,496** (2.7 %) | **476** (0.9 %) |
+| **all** | **32,607** (59.0 %) | **20,652** (37.4 %) | **1,496** (2.7 %) | **476** (0.9 %) |
 
 OCR text is marked `text_source: ocr` in the frontmatter and may contain misread characters; the PDF stays the authoritative source.
 
@@ -148,7 +148,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | agency | 75 | 5,433 | 12 | 743 | 740 | 3 |
 | municipality | 281 | 5,631 | 146 | 351 | 293 | 58 |
-| region | 21 | 11,670 | 15 | 462 | 428 | 34 |
+| region | 21 | 11,683 | 15 | 462 | 428 | 34 |
 | sfs | 3 | 293 | 1 | 36 | 35 | 1 |
 
 ### Issuers with scanned PDFs
@@ -316,17 +316,17 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | region: Länsstyrelsen i Blekinge län | 983 | 123 | 112 |
 | region: Länsstyrelsen i Dalarnas län | 574 | 23 | 22 |
 | region: Länsstyrelsen i Gotlands län | 91 | 1 | 1 |
-| region: Länsstyrelsen i Jämtlands län | 1,652 | 25 | 19 |
+| region: Länsstyrelsen i Jämtlands län | 1,653 | 25 | 19 |
 | region: Länsstyrelsen i Kalmar län | 1,422 | 86 | 81 |
 | region: Länsstyrelsen i Kronobergs län | 365 | 81 | 80 |
-| region: Länsstyrelsen i Norrbottens län | 747 | 2 | 2 |
+| region: Länsstyrelsen i Norrbottens län | 752 | 2 | 2 |
 | region: Länsstyrelsen i Södermanlands län | 365 | 44 | 44 |
-| region: Länsstyrelsen i Uppsala län | 392 | 8 | 8 |
-| region: Länsstyrelsen i Västerbottens län | 185 | 2 | 2 |
+| region: Länsstyrelsen i Uppsala län | 393 | 8 | 8 |
+| region: Länsstyrelsen i Västerbottens län | 186 | 2 | 2 |
 | region: Länsstyrelsen i Västernorrlands län | 548 | 14 | 14 |
 | region: Länsstyrelsen i Västmanlands län | 165 | 5 | 5 |
 | region: Länsstyrelsen i Västra Götalands län | 265 | 11 | 8 |
-| region: Länsstyrelsen i Örebro län | 1,800 | 19 | 18 |
+| region: Länsstyrelsen i Örebro län | 1,801 | 19 | 18 |
 | region: Länsstyrelsen i Östergötlands län | 290 | 18 | 12 |
 | sfs: Utrikesdepartementet | 286 | 36 | 35 |
 
@@ -376,7 +376,7 @@ Failed:
 
 ### Corpus audit
 
-- Documents checked: 55,217
+- Documents checked: 55,231
 - Schema errors: 0; duplicate ids: 0; path mismatches: 0
 - Text-quality flags: print_only 263, replacement_character 97, short_body 555
 - Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,199 of 40,260 (mostly older amending acts, which are not collected as documents of their own)
