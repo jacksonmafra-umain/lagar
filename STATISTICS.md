@@ -1,10 +1,10 @@
 # Corpus statistics
 
-Generated 2026-12-16T01:39:51Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-16T01:48:52Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
-The corpus holds 55,236 documents in 8 layers.
+The corpus holds 55,291 documents in 8 layers.
 
 | layer | type | documents | sections (§) | words |
 | --- | --- | ---: | ---: | ---: |
@@ -21,7 +21,7 @@ The corpus holds 55,236 documents in 8 layers.
 | eu | eu_decision | 2 | 0 | 14,266 |
 | eu | eu_judgment | 606 | 35 | 3,656,195 |
 | region | county_regulation | 11,745 | 14,367 | 11,056,912 |
-| municipality | municipal_regulation | 5,738 | 46,582 | 12,874,805 |
+| municipality | municipal_regulation | 5,793 | 47,342 | 13,130,619 |
 | service | public_service | 66 | 0 | 2,980 |
 
 Sections count paragraphs that open with a section number (`1 §`, `2 a §`); case law and EU documents have none.
@@ -99,14 +99,14 @@ Documents per host of their `source`, per layer (the ten largest).
 | docs.netpublicator.com | 105 |
 | pitea.se | 65 |
 | gallivare.se | 60 |
+| lillaedet.se | 59 |
 | karlshamn.se | 58 |
 | boras.se | 58 |
 | uddevalla.se | 54 |
+| ale.se | 53 |
 | lerum.se | 53 |
 | laholm.se | 51 |
-| ale.se | 51 |
-| lillaedet.se | 49 |
-| 276 other hosts | 5,134 |
+| 276 other hosts | 5,177 |
 
 ### service
 
@@ -134,9 +134,9 @@ Documents per host of their `source`, per layer (the ten largest).
 | case_law | 16,515 | 0 | 0 | 0 |
 | eu | 676 | 0 | 0 | 0 |
 | region | 428 | 10,855 | 428 | 34 |
-| municipality | 202 | 5,077 | 293 | 166 |
+| municipality | 202 | 5,138 | 295 | 158 |
 | service | 66 | 0 | 0 | 0 |
-| **all** | **32,611** (59.0 %) | **20,652** (37.4 %) | **1,496** (2.7 %) | **477** (0.9 %) |
+| **all** | **32,611** (59.0 %) | **20,713** (37.5 %) | **1,498** (2.7 %) | **469** (0.8 %) |
 
 OCR text is marked `text_source: ocr` in the frontmatter and may contain misread characters; the PDF stays the authoritative source.
 
@@ -147,7 +147,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | layer | issuers using PDF | documents | issuers with scans | scanned | read by OCR | still without text |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | agency | 75 | 5,433 | 12 | 743 | 740 | 3 |
-| municipality | 281 | 5,631 | 146 | 351 | 293 | 58 |
+| municipality | 282 | 5,694 | 148 | 353 | 295 | 58 |
 | region | 21 | 11,683 | 15 | 462 | 428 | 34 |
 | sfs | 3 | 293 | 1 | 36 | 35 | 1 |
 
@@ -167,9 +167,9 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | agency: Socialstyrelsen | 114 | 4 | 4 |
 | agency: Statens energimyndighet | 70 | 3 | 3 |
 | agency: Transportstyrelsen | 623 | 1 | 1 |
-| municipality: Ale kommun | 51 | 10 | 5 |
+| municipality: Ale kommun | 53 | 10 | 5 |
 | municipality: Alingsås kommun | 37 | 1 | 1 |
-| municipality: Arjeplogs kommun | 48 | 8 | 7 |
+| municipality: Arjeplogs kommun | 49 | 8 | 7 |
 | municipality: Askersunds kommun | 18 | 6 | 6 |
 | municipality: Avesta kommun | 4 | 1 | 1 |
 | municipality: Bergs kommun | 26 | 2 | 1 |
@@ -211,14 +211,14 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | municipality: Håbo kommun | 27 | 4 | 4 |
 | municipality: Hörby kommun | 6 | 1 | 1 |
 | municipality: Jokkmokks kommun | 31 | 6 | 6 |
-| municipality: Järfälla kommun | 16 | 8 | 7 |
+| municipality: Järfälla kommun | 18 | 8 | 7 |
 | municipality: Kalix kommun | 25 | 1 | 1 |
 | municipality: Kalmar kommun | 39 | 2 | 2 |
 | municipality: Katrineholms kommun | 37 | 1 | 1 |
 | municipality: Kinda kommun | 14 | 3 | 3 |
 | municipality: Klippans kommun | 16 | 1 | 0 |
-| municipality: Kramfors kommun | 27 | 5 | 5 |
-| municipality: Kristianstads kommun | 30 | 2 | 2 |
+| municipality: Kramfors kommun | 28 | 5 | 5 |
+| municipality: Kristianstads kommun | 31 | 2 | 2 |
 | municipality: Kristinehamns kommun | 19 | 4 | 2 |
 | municipality: Kungälvs kommun | 37 | 3 | 3 |
 | municipality: Kävlinge kommun | 25 | 3 | 3 |
@@ -233,7 +233,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | municipality: Lindesbergs kommun | 8 | 1 | 1 |
 | municipality: Ljungby kommun | 14 | 1 | 1 |
 | municipality: Ljusdals kommun | 21 | 1 | 1 |
-| municipality: Ljusnarsbergs kommun | 9 | 1 | 1 |
+| municipality: Ljusnarsbergs kommun | 10 | 1 | 1 |
 | municipality: Lomma kommun | 50 | 2 | 2 |
 | municipality: Ludvika kommun | 19 | 4 | 4 |
 | municipality: Luleå kommun | 12 | 3 | 2 |
@@ -245,7 +245,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | municipality: Mjölby kommun | 5 | 1 | 0 |
 | municipality: Mora kommun | 29 | 2 | 2 |
 | municipality: Motala kommun | 32 | 1 | 1 |
-| municipality: Munkfors kommun | 5 | 2 | 2 |
+| municipality: Munkfors kommun | 6 | 2 | 2 |
 | municipality: Mölndals stad | 24 | 3 | 3 |
 | municipality: Nacka kommun | 19 | 1 | 1 |
 | municipality: Norbergs kommun | 16 | 3 | 3 |
@@ -263,17 +263,18 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | municipality: Sjöbo kommun | 6 | 1 | 1 |
 | municipality: Skövde kommun | 17 | 4 | 4 |
 | municipality: Smedjebacken kommun | 35 | 2 | 2 |
-| municipality: Sorsele kommun | 30 | 4 | 4 |
+| municipality: Sorsele kommun | 32 | 4 | 4 |
 | municipality: Sotenäs kommun | 19 | 2 | 2 |
 | municipality: Storfors kommun | 7 | 6 | 6 |
 | municipality: Strängnäs kommun | 31 | 2 | 2 |
-| municipality: Strömstads kommun | 34 | 4 | 4 |
+| municipality: Strömstads kommun | 43 | 4 | 4 |
 | municipality: Strömsunds kommun | 9 | 1 | 0 |
 | municipality: Sundsvalls kommun | 18 | 4 | 4 |
 | municipality: Surahammars kommun | 34 | 2 | 2 |
 | municipality: Svalöv kommun | 27 | 13 | 13 |
 | municipality: Svenljunga kommun | 28 | 2 | 2 |
 | municipality: Säffle kommun | 20 | 2 | 2 |
+| municipality: Sävsjö kommun | 3 | 1 | 1 |
 | municipality: Söderhamns kommun | 33 | 4 | 4 |
 | municipality: Söderköpings kommun | 10 | 1 | 1 |
 | municipality: Södertälje kommun | 10 | 1 | 0 |
@@ -283,14 +284,15 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | municipality: Tjörns kommun | 15 | 1 | 1 |
 | municipality: Tomelilla kommun | 26 | 1 | 1 |
 | municipality: Torsås kommun | 4 | 1 | 1 |
+| municipality: Trelleborgs kommun | 8 | 1 | 1 |
 | municipality: Trollhättans stad | 28 | 10 | 7 |
 | municipality: Tyresö kommun | 9 | 1 | 0 |
 | municipality: Töreboda kommun | 15 | 1 | 1 |
 | municipality: Ulricehamns kommun | 11 | 1 | 0 |
-| municipality: Upplands Väsby kommun | 29 | 1 | 1 |
+| municipality: Upplands Väsby kommun | 30 | 1 | 1 |
 | municipality: Vaggeryds kommun | 12 | 1 | 1 |
 | municipality: Valdemarsviks kommun | 22 | 5 | 3 |
-| municipality: Varbergs kommun | 30 | 2 | 1 |
+| municipality: Varbergs kommun | 31 | 2 | 1 |
 | municipality: Vaxholms stad | 4 | 1 | 1 |
 | municipality: Vilhelmina kommun | 22 | 1 | 1 |
 | municipality: Vindelns kommun | 17 | 1 | 1 |
@@ -376,9 +378,9 @@ Failed:
 
 ### Corpus audit
 
-- Documents checked: 55,236
+- Documents checked: 55,291
 - Schema errors: 0; duplicate ids: 0; path mismatches: 0
-- Text-quality flags: print_only 264, replacement_character 97, short_body 555
+- Text-quality flags: print_only 264, replacement_character 98, short_body 555
 - Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,199 of 40,260 (mostly older amending acts, which are not collected as documents of their own)
 
 ### SFS text against the official PDF

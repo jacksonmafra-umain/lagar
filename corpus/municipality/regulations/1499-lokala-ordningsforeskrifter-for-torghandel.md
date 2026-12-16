@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.5f7d535517115b399404ae2/1587130551926/Lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20torghandeln%20i%20Falk%C3%B6pings%20kommun.pdf"
 source_sha256: "dd35517a350a87b1b82bf6e7e563eb5957c93d475d2b254f2e0cdef16389a8a3"
-fetched_at: "2026-11-24T16:18:12Z"
+fetched_at: "2026-12-16T01:38:22Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -38,7 +38,7 @@ Ordningslagen och i kommunens lokala ordningsföreskrifter gäller dessa föresk
 Lokala ordningsföreskrifter för torghandel (pdf) pdf, 252.1 kB.
 
 **Antagen:** 19 december 2005**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Ordningsföreskrifter\
-**Dokumentet gäller för:** Kommunledningsförvaltningen\
+**Dokumentet gäller för:** Kommunstyrelsen\
 **Dokumentet handlar om:** Samhällsbyggnad, Föreningsliv, Näringsliv
 
 Hjälp oss förbättra sidan

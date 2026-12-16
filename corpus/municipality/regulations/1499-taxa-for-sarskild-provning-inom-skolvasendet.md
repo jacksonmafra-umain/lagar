@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.5f7d535517115b399404ace/1634801141016/Taxa%20f%C3%B6r%20s%C3%A4rskild%20pr%C3%B6vning%20inom%20skolv%C3%A4sendet.pdf"
 source_sha256: "d4fe83f2b006bcc83d302e453a6b9cd93d096e3a0b994d24b4bd474bef6c62b8"
-fetched_at: "2026-11-24T16:18:40Z"
+fetched_at: "2026-12-16T01:38:50Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -36,7 +36,7 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 Taxa för särskild prövning inom skolväsendet (pdf) pdf, 313.3 kB.
 
 **Antagen:** 27 september 2021**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Kompetens- och arbetslivsförvaltningen\
+**Dokumentet gäller för:** Kompetens- och arbetslivsnämnden\
 **Dokumentet handlar om:** Skola och utbildning, Administration
 
 Hjälp oss förbättra sidan

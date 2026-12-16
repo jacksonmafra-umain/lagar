@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.1adde54a17861a73b1e131a/1772456269298/Taxa%20och%20regler%20f%C3%B6r%20brandskyddskontroll%20f%C3%B6r%20Falk%C3%B6pings%20kommun.pdf"
 source_sha256: "a289fabf7323ead320e7ff7831a35bbf51f1c44d59da17916b652cdebb017676"
-fetched_at: "2026-11-24T16:18:46Z"
+fetched_at: "2026-12-16T01:38:56Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -36,7 +36,7 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 Taxa och regler för brandskyddskontroll (pdf) pdf, 254.7 kB.
 
 **Antagen:** 2 december 2024. Uppräknad 2026-01-01**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Samhällsskydd Mellersta Skaraborg\
+**Dokumentet gäller för:** Nämnden för Samhällsskydd Mellersta Skaraborg\
 **Dokumentet handlar om:** Administration, Säkerhet
 
 Hjälp oss förbättra sidan

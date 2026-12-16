@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.7b2a2321741104b9d66c55/1602139535488/Avgifter%20tillh%C3%B6rande%20Anvisningar%20f%C3%B6r%20gr%C3%A4vning%20i%20allm%C3%A4n%20platsmark%20och%20kommunal%20mark.pdf"
 source_sha256: "9a1532bb97a412c2cd08fbaf72c6086470b0dc6f440bb797b215ddff891c7211"
-fetched_at: "2026-11-24T16:17:59Z"
+fetched_at: "2026-12-16T01:38:09Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -36,7 +36,7 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 Avgifter tillhörande anvisningar för grävning i allmän platsmark och kommunal mark (pdf) pdf, 203.8 kB.
 
 **Antagen:** 28 september 2020**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Kommunledningsförvaltningen\
+**Dokumentet gäller för:** Kommunstyrelsen\
 **Dokumentet handlar om:** Samhällsbyggnad, Administration
 
 Hjälp oss förbättra sidan

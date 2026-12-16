@@ -15,8 +15,8 @@ eli: null
 language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/kommun--politik/avgifter-taxor-reglementen-foreskrifter-styrdokument-och-lokala-bestammelser/styrdokument/bestammelser-och-taxa-for-provning-och-tillsyn-av-alkohollagen-lag-om-tobak-och-liknande-produkter-lag-om-tobaksfria-nikotinprodukter-och-lag-om-handel-med-vissa-receptfria-lakemedel"
-source_sha256: "2f4566cdb2c9515550acf96066bd183606dcf217c734daf9ce6120e06866c531"
-fetched_at: "2026-11-24T16:18:06Z"
+source_sha256: "5fce88d49f6af87b416433e72cc2980a2342724857c6aa57ebcf5d0428051c82"
+fetched_at: "2026-12-16T01:38:15Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -42,7 +42,7 @@ Uppdragstaxan har beslutats av direktionen för Miljösamverkan östra Skaraborg
 Taxa för prövning och tillsyn inom miljöbalkens område samt taxa för offentlig kontroll och annan offentlig verksamhet enligt livsmedelslagen 2022 hittar du på Miljösamverkan östra Skaraborgs hemsida Länk till annan webbplats, öppnas i nytt fönster..
 
 **Antagen:** 27 oktober 2025**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Alla förvaltningar\
+**Dokumentet gäller för:** Alla nämnder\
 **Dokumentet handlar om:** Omsorg och hjälp, Näringsliv, Administration
 
 Hjälp oss förbättra sidan

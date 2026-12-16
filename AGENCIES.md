@@ -150,18 +150,18 @@ Their regulations are collected when the series they publish in is; the issue is
 
 | code | kommun | collection | status | documents | issue | note |
 | --- | --- | --- | --- | ---: | --- | --- |
-| 0114 | [Upplands Väsby](https://www.upplandsvasby.se/) | Upplands Väsby kommuns författningssamling | partly collected | 29 | [#244](https://github.com/jacksonmafra-umain/lagar/issues/244) | - |
+| 0114 | [Upplands Väsby](https://www.upplandsvasby.se/) | Upplands Väsby kommuns författningssamling | partly collected | 30 | [#244](https://github.com/jacksonmafra-umain/lagar/issues/244) | - |
 | 0115 | [Vallentuna](https://www.vallentuna.se/) | Den kommunala författningssamlingen | partly collected | 29 | [#245](https://github.com/jacksonmafra-umain/lagar/issues/245) | - |
 | 0117 | [Österåker](https://www.osteraker.se/) | Österåkers författningssamling (ÖFS) | partly collected | 22 | [#246](https://github.com/jacksonmafra-umain/lagar/issues/246) | - |
 | 0120 | [Värmdö](https://www.varmdo.se/) | Författningssamling | partly collected | 25 | [#247](https://github.com/jacksonmafra-umain/lagar/issues/247) | - |
-| 0123 | [Järfälla](https://www.jarfalla.se/) | Styrdokument och föreskrifter | partly collected | 16 | [#248](https://github.com/jacksonmafra-umain/lagar/issues/248) | - |
+| 0123 | [Järfälla](https://www.jarfalla.se/) | Styrdokument och föreskrifter | partly collected | 18 | [#248](https://github.com/jacksonmafra-umain/lagar/issues/248) | - |
 | 0125 | [Ekerö](https://www.ekero.se/) | Kommunal författningssamling (KFS) | partly collected | 35 | [#249](https://github.com/jacksonmafra-umain/lagar/issues/249) | - |
 | 0126 | [Huddinge](https://www.huddinge.se/) | Huddinge kommuns författningssamling (HKF) | partly collected | 36 | [#250](https://github.com/jacksonmafra-umain/lagar/issues/250) | - |
 | 0127 | [Botkyrka](https://www.botkyrka.se/) | Kommunal författningssamling | partly collected | 13 | [#251](https://github.com/jacksonmafra-umain/lagar/issues/251) | - |
 | 0128 | [Salem](https://www.salem.se/) | Styrande dokument - taxor, avgifter, policyer mm | partly collected | 11 | [#252](https://github.com/jacksonmafra-umain/lagar/issues/252) | - |
 | 0136 | [Haninge](https://www.haninge.se/) | Kommunal författningssamling | partly collected | 16 | [#253](https://github.com/jacksonmafra-umain/lagar/issues/253) | - |
 | 0138 | [Tyresö](https://www.tyreso.se/) | Lokala föreskrifter | partly collected | 9 | [#254](https://github.com/jacksonmafra-umain/lagar/issues/254) | - |
-| 0139 | [Upplands-Bro](https://www.upplands-bro.se/) | Författningssamling | partly collected | 28 | [#255](https://github.com/jacksonmafra-umain/lagar/issues/255) | - |
+| 0139 | [Upplands-Bro](https://www.upplands-bro.se/) | Författningssamling | partly collected | 29 | [#255](https://github.com/jacksonmafra-umain/lagar/issues/255) | - |
 | 0140 | [Nykvarn](https://www.nykvarn.se/) | Författningssamling | partly collected | 18 | [#256](https://github.com/jacksonmafra-umain/lagar/issues/256) | - |
 | 0160 | [Täby](https://www.taby.se/) | Styrande dokument - Föreskrifter och taxor | partly collected | 24 | [#257](https://github.com/jacksonmafra-umain/lagar/issues/257) | - |
 | 0162 | [Danderyd](https://www.danderyd.se/) | Författningssamling | partly collected | 22 | [#258](https://github.com/jacksonmafra-umain/lagar/issues/258) | - |
@@ -173,21 +173,21 @@ Their regulations are collected when the series they publish in is; the issue is
 | 0184 | [Solna](https://www.solna.se/) | Kommunala föreskrifter och styrdokument | partly collected | 7 | [#264](https://github.com/jacksonmafra-umain/lagar/issues/264) | - |
 | 0186 | [Lidingö](https://www.lidingo.se/) | Lidingö stads författningssamling | partly collected | 19 | [#265](https://github.com/jacksonmafra-umain/lagar/issues/265) | - |
 | 0187 | [Vaxholm](https://www.vaxholm.se/) | Författningssamling och styrande dokument | partly collected | 4 | [#266](https://github.com/jacksonmafra-umain/lagar/issues/266) | - |
-| 0188 | [Norrtälje](https://www.norrtalje.se/) | Författningssamling | partly collected | 2 | [#267](https://github.com/jacksonmafra-umain/lagar/issues/267) | - |
+| 0188 | [Norrtälje](https://www.norrtalje.se/) | Författningssamling | partly collected | 3 | [#267](https://github.com/jacksonmafra-umain/lagar/issues/267) | - |
 | 0191 | [Sigtuna](https://www.sigtuna.se/) | Sigtuna kommuns författningssamling | partly collected | 35 | [#268](https://github.com/jacksonmafra-umain/lagar/issues/268) | - |
 | 0192 | [Nynäshamn](https://www.nynashamn.se/) | Författningssamling | partly collected | 39 | [#269](https://github.com/jacksonmafra-umain/lagar/issues/269) | - |
 | 0305 | [Håbo](https://www.habo.se/) | Kommunala policys, planer, program och strategier | partly collected | 27 | [#270](https://github.com/jacksonmafra-umain/lagar/issues/270) | - |
-| 0319 | [Älvkarleby](https://www.alvkarleby.se/) | Kommunala författningar | partly collected | 22 | [#271](https://github.com/jacksonmafra-umain/lagar/issues/271) | - |
+| 0319 | [Älvkarleby](https://www.alvkarleby.se/) | Kommunala författningar | partly collected | 24 | [#271](https://github.com/jacksonmafra-umain/lagar/issues/271) | - |
 | 0330 | [Knivsta](https://www.knivsta.se/) | Författningssamling | partly collected | 20 | [#272](https://github.com/jacksonmafra-umain/lagar/issues/272) | - |
 | 0331 | [Heby](https://www.heby.se/) | Styrande dokument | partly collected | 23 | [#273](https://github.com/jacksonmafra-umain/lagar/issues/273) | - |
 | 0360 | [Tierp](https://www.tierp.se/) | Styrdokument, planer och taxor | partly collected | 35 | [#274](https://github.com/jacksonmafra-umain/lagar/issues/274) | - |
-| 0380 | [Uppsala](https://www.uppsala.se/) | Styrdokument | partly collected | 23 | [#276](https://github.com/jacksonmafra-umain/lagar/issues/276) | - |
-| 0381 | [Enköping](https://enkoping.se/) | Författningssamling | partly collected | 33 | [#277](https://github.com/jacksonmafra-umain/lagar/issues/277) | - |
+| 0380 | [Uppsala](https://www.uppsala.se/) | Styrdokument | partly collected | 24 | [#276](https://github.com/jacksonmafra-umain/lagar/issues/276) | - |
+| 0381 | [Enköping](https://enkoping.se/) | Författningssamling | partly collected | 35 | [#277](https://github.com/jacksonmafra-umain/lagar/issues/277) | - |
 | 0382 | [Östhammar](https://www.osthammar.se/) | Kommunal författningssamling | partly collected | 22 | [#278](https://github.com/jacksonmafra-umain/lagar/issues/278) | - |
 | 0428 | [Vingåker](https://www.vingaker.se/) | Planer och styrdokument | partly collected | 33 | [#279](https://github.com/jacksonmafra-umain/lagar/issues/279) | - |
 | 0461 | [Gnesta](https://www.gnesta.se/) | Styrdokument | partly collected | 20 | [#280](https://github.com/jacksonmafra-umain/lagar/issues/280) | - |
 | 0480 | [Nyköping](https://nykoping.se/) | Författningssamling | partly collected | 33 | [#281](https://github.com/jacksonmafra-umain/lagar/issues/281) | - |
-| 0481 | [Oxelösund](https://www.oxelosund.se/) | Planer och styrdokument | partly collected | 37 | [#282](https://github.com/jacksonmafra-umain/lagar/issues/282) | - |
+| 0481 | [Oxelösund](https://www.oxelosund.se/) | Planer och styrdokument | partly collected | 38 | [#282](https://github.com/jacksonmafra-umain/lagar/issues/282) | - |
 | 0482 | [Flen](https://flen.se/) | Flen kommuns författningssamling | partly collected | 30 | [#283](https://github.com/jacksonmafra-umain/lagar/issues/283) | - |
 | 0483 | [Katrineholm](https://www.katrineholm.se/) | Katrineholms kommuns författningssamling (KFS) | partly collected | 37 | [#284](https://github.com/jacksonmafra-umain/lagar/issues/284) | - |
 | 0484 | [Eskilstuna](https://www.eskilstuna.se/) | Eskilstuna kommuns författningssamling | partly collected | 20 | [#285](https://github.com/jacksonmafra-umain/lagar/issues/285) | - |
@@ -204,25 +204,25 @@ Their regulations are collected when the series they publish in is; the issue is
 | 0581 | [Norrköping](https://www.norrkoping.se/) | Allmänna föreskrifter och taxor | partly collected | 18 | [#296](https://github.com/jacksonmafra-umain/lagar/issues/296) | - |
 | 0582 | [Söderköping](https://www.soderkoping.se/) | Styrande dokument | partly collected | 10 | [#297](https://github.com/jacksonmafra-umain/lagar/issues/297) | - |
 | 0583 | [Motala](https://www.motala.se/) | Kommunal författningssamling | partly collected | 32 | [#298](https://github.com/jacksonmafra-umain/lagar/issues/298) | - |
-| 0584 | [Vadstena](https://www.vadstena.se/) | Styrande dokument | partly collected | 20 | [#299](https://github.com/jacksonmafra-umain/lagar/issues/299) | - |
+| 0584 | [Vadstena](https://www.vadstena.se/) | Styrande dokument | partly collected | 22 | [#299](https://github.com/jacksonmafra-umain/lagar/issues/299) | - |
 | 0586 | [Mjölby](https://www.mjolby.se/) | Regler och styrande dokument | partly collected | 5 | [#300](https://github.com/jacksonmafra-umain/lagar/issues/300) | - |
 | 0604 | [Aneby](https://www.aneby.se/) | Lokala föreskrifter och taxor | partly collected | 6 | [#301](https://github.com/jacksonmafra-umain/lagar/issues/301) | - |
 | 0617 | [Gnosjö](https://www.gnosjo.se/) | Föreskrifter | partly collected | 4 | [#302](https://github.com/jacksonmafra-umain/lagar/issues/302) | - |
 | 0642 | [Mullsjö](https://www.mullsjo.se/) | Styrande dokument | partly collected | 5 | [#303](https://github.com/jacksonmafra-umain/lagar/issues/303) | - |
 | 0643 | [Habo](https://www.habokommun.se/) | Kommunala föreskrifter | partly collected | 6 | [#304](https://github.com/jacksonmafra-umain/lagar/issues/304) | - |
-| 0662 | [Gislaved](https://www.gislaved.se/) | Regler och styrande dokument | partly collected | 27 | [#305](https://github.com/jacksonmafra-umain/lagar/issues/305) | - |
+| 0662 | [Gislaved](https://www.gislaved.se/) | Regler och styrande dokument | partly collected | 30 | [#305](https://github.com/jacksonmafra-umain/lagar/issues/305) | - |
 | 0665 | [Vaggeryd](https://www.vaggeryd.se/) | Planer, styrdokument och föreskrifter | partly collected | 12 | [#306](https://github.com/jacksonmafra-umain/lagar/issues/306) | - |
 | 0680 | [Jönköping](https://www.jonkoping.se/) | Lokala föreskrifter och taxor | partly collected | 6 | [#307](https://github.com/jacksonmafra-umain/lagar/issues/307) | - |
 | 0682 | [Nässjö](https://www.nassjo.se/) | Författningssamling | partly collected | 19 | [#308](https://github.com/jacksonmafra-umain/lagar/issues/308) | - |
 | 0683 | [Värnamo](https://kommun.varnamo.se/) | - | not collected: no adapter yet | 0 | [#309](https://github.com/jacksonmafra-umain/lagar/issues/309) | Värnamo's documents are served by evodokweb2.varnamo.se (/api/download/<uuid>/<uuid>), which answered 504 and whose robots.txt was unreachable on 2026-10-30; retried on 2026-10-31, still no answer (robots.txt times out). |
-| 0684 | [Sävsjö](https://www.savsjo.se/) | Styrande dokument | partly collected | 2 | [#310](https://github.com/jacksonmafra-umain/lagar/issues/310) | - |
+| 0684 | [Sävsjö](https://www.savsjo.se/) | Styrande dokument | partly collected | 3 | [#310](https://github.com/jacksonmafra-umain/lagar/issues/310) | - |
 | 0685 | [Vetlanda](https://kommun.vetlanda.se/) | Styrdokument (alphabetical index) | partly collected | 12 | [#311](https://github.com/jacksonmafra-umain/lagar/issues/311) | - |
 | 0686 | [Eksjö](https://www.eksjo.se/) | Lokala föreskrifter | partly collected | 4 | [#312](https://github.com/jacksonmafra-umain/lagar/issues/312) | - |
 | 0687 | [Tranås](https://www.tranas.se/) | Regler och styrande dokument | partly collected | 11 | [#313](https://github.com/jacksonmafra-umain/lagar/issues/313) | - |
 | 0760 | [Uppvidinge](https://www.uppvidinge.se/) | Kommunala föreskrifter | partly collected | 2 | [#314](https://github.com/jacksonmafra-umain/lagar/issues/314) | - |
 | 0761 | [Lessebo](https://www.lessebo.se/) | Regler och styrande dokument | partly collected | 9 | [#315](https://github.com/jacksonmafra-umain/lagar/issues/315) | - |
 | 0763 | [Tingsryd](https://tingsryd.se/) | Regelverk | partly collected | 10 | [#316](https://github.com/jacksonmafra-umain/lagar/issues/316) | - |
-| 0764 | [Alvesta](https://www.alvesta.se/) | Alvesta kommuns författningssamling | partly collected | 21 | [#317](https://github.com/jacksonmafra-umain/lagar/issues/317) | - |
+| 0764 | [Alvesta](https://www.alvesta.se/) | Alvesta kommuns författningssamling | partly collected | 23 | [#317](https://github.com/jacksonmafra-umain/lagar/issues/317) | - |
 | 0765 | [Älmhult](https://www.almhult.se/) | Styrdokument | partly collected | 6 | [#318](https://github.com/jacksonmafra-umain/lagar/issues/318) | - |
 | 0767 | [Markaryd](https://www.markaryd.se/) | Kommunal författningssamling | partly collected | 12 | [#319](https://github.com/jacksonmafra-umain/lagar/issues/319) | - |
 | 0780 | [Växjö](https://www.vaxjo.se/) | Lokala föreskrifter | partly collected | 6 | [#320](https://github.com/jacksonmafra-umain/lagar/issues/320) | - |
@@ -234,7 +234,7 @@ Their regulations are collected when the series they publish in is; the issue is
 | 0861 | [Mönsterås](https://www.monsteras.se/) | Regler och styrande dokument | partly collected | 13 | [#326](https://github.com/jacksonmafra-umain/lagar/issues/326) | - |
 | 0862 | [Emmaboda](https://www.emmaboda.se/) | Regler och styrande dokument | partly collected | 11 | [#327](https://github.com/jacksonmafra-umain/lagar/issues/327) | - |
 | 0880 | [Kalmar](https://kalmar.se/) | Författningssamlingen | partly collected | 39 | [#328](https://github.com/jacksonmafra-umain/lagar/issues/328) | - |
-| 0881 | [Nybro](https://www.nybro.se/) | Taxor och avgifter, lokala föreskrifter | partly collected | 23 | [#329](https://github.com/jacksonmafra-umain/lagar/issues/329) | - |
+| 0881 | [Nybro](https://www.nybro.se/) | Taxor och avgifter, lokala föreskrifter | partly collected | 24 | [#329](https://github.com/jacksonmafra-umain/lagar/issues/329) | - |
 | 0882 | [Oskarshamn](https://www.oskarshamn.se/) | Författningssamling och styrande dokument | partly collected | 35 | [#330](https://github.com/jacksonmafra-umain/lagar/issues/330) | - |
 | 0883 | [Västervik](https://www.vastervik.se/) | Regler och styrande dokument | partly collected | 35 | [#331](https://github.com/jacksonmafra-umain/lagar/issues/331) | - |
 | 0884 | [Vimmerby](https://www.vimmerby.se/) | Lokala föreskrifter och taxor | partly collected | 4 | [#332](https://github.com/jacksonmafra-umain/lagar/issues/332) | - |
@@ -247,7 +247,7 @@ Their regulations are collected when the series they publish in is; the issue is
 | 1083 | [Sölvesborg](https://www.solvesborg.se/) | Författningssamling | partly collected | 34 | [#339](https://github.com/jacksonmafra-umain/lagar/issues/339) | - |
 | 1214 | [Svalöv](https://www.svalov.se/) | Författningssamling | partly collected | 27 | [#340](https://github.com/jacksonmafra-umain/lagar/issues/340) | - |
 | 1230 | [Staffanstorp](https://www.staffanstorp.se/) | Staffanstorps kommuns författningssamling | partly collected | 28 | [#341](https://github.com/jacksonmafra-umain/lagar/issues/341) | 28 documents not fetched: robots.txt disallows the document URL |
-| 1231 | [Burlöv](https://burlov.se/) | Burlövs kommuns författningssamling (BKFS) | partly collected | 35 | [#342](https://github.com/jacksonmafra-umain/lagar/issues/342) | - |
+| 1231 | [Burlöv](https://burlov.se/) | Burlövs kommuns författningssamling (BKFS) | partly collected | 37 | [#342](https://github.com/jacksonmafra-umain/lagar/issues/342) | - |
 | 1233 | [Vellinge](https://www.vellinge.se/) | Vellinge kommuns styrande dokument | partly collected | 3 | [#343](https://github.com/jacksonmafra-umain/lagar/issues/343) | - |
 | 1256 | [Östra Göinge](https://www.ostragoinge.se/) | Östra Göinge kommuns författningssamling (KFS) | partly collected | 25 | [#344](https://github.com/jacksonmafra-umain/lagar/issues/344) | - |
 | 1257 | [Örkelljunga](https://www.orkelljunga.se/) | Kommunal författningssamling | partly collected | 10 | [#345](https://github.com/jacksonmafra-umain/lagar/issues/345) | - |
@@ -273,8 +273,8 @@ Their regulations are collected when the series they publish in is; the issue is
 | 1284 | [Höganäs](https://www.hoganas.se/) | Höganäs kommuns författningssamling | partly collected | 40 | [#365](https://github.com/jacksonmafra-umain/lagar/issues/365) | - |
 | 1285 | [Eslöv](https://www.eslov.se/) | Eslövs kommuns författningssamling | partly collected | 32 | [#366](https://github.com/jacksonmafra-umain/lagar/issues/366) | - |
 | 1286 | [Ystad](https://www.ystad.se/) | Ystads kommuns författningssamling | partly collected | 14 | [#367](https://github.com/jacksonmafra-umain/lagar/issues/367) | - |
-| 1287 | [Trelleborg](https://www.trelleborg.se/) | Trelleborgs kommuns författningssamling | partly collected | 8 | [#368](https://github.com/jacksonmafra-umain/lagar/issues/368) | 8 documents not fetched: robots.txt disallows the document URL |
-| 1290 | [Kristianstad](https://www.kristianstad.se/) | Kristianstads kommuns författningssamling | partly collected | 30 | [#369](https://github.com/jacksonmafra-umain/lagar/issues/369) | - |
+| 1287 | [Trelleborg](https://www.trelleborg.se/) | Trelleborgs kommuns författningssamling | partly collected | 8 | [#368](https://github.com/jacksonmafra-umain/lagar/issues/368) | - |
+| 1290 | [Kristianstad](https://www.kristianstad.se/) | Kristianstads kommuns författningssamling | partly collected | 31 | [#369](https://github.com/jacksonmafra-umain/lagar/issues/369) | - |
 | 1291 | [Simrishamn](https://www.simrishamn.se/) | Simrishamns kommuns författningssamling | partly collected | 1 | [#370](https://github.com/jacksonmafra-umain/lagar/issues/370) | - |
 | 1292 | [Ängelholm](https://www.engelholm.se/) | Ängelholms kommuns författningssamling | partly collected | 4 | [#371](https://github.com/jacksonmafra-umain/lagar/issues/371) | - |
 | 1293 | [Hässleholm](https://www.hassleholm.se/) | Hässleholms kommuns författningssamling | partly collected | 39 | [#372](https://github.com/jacksonmafra-umain/lagar/issues/372) | - |
@@ -282,8 +282,8 @@ Their regulations are collected when the series they publish in is; the issue is
 | 1380 | [Halmstad](https://www.halmstad.se/) | Halmstads kommuns författningssamling | partly collected | 8 | [#374](https://github.com/jacksonmafra-umain/lagar/issues/374) | - |
 | 1381 | [Laholm](https://www.laholm.se/) | Laholms kommuns författningssamling | partly collected | 51 | [#375](https://github.com/jacksonmafra-umain/lagar/issues/375) | - |
 | 1382 | [Falkenberg](https://kommun.falkenberg.se/) | Falkenbergs kommuns författningssamling | partly collected | 38 | [#376](https://github.com/jacksonmafra-umain/lagar/issues/376) | - |
-| 1383 | [Varberg](https://www.varberg.se/) | Varbergs kommuns författningssamling | partly collected | 30 | [#377](https://github.com/jacksonmafra-umain/lagar/issues/377) | - |
-| 1384 | [Kungsbacka](https://www.kungsbacka.se/) | Kungsbacka kommuns författningssamling | partly collected | 36 | [#378](https://github.com/jacksonmafra-umain/lagar/issues/378) | - |
+| 1383 | [Varberg](https://www.varberg.se/) | Varbergs kommuns författningssamling | partly collected | 31 | [#377](https://github.com/jacksonmafra-umain/lagar/issues/377) | - |
+| 1384 | [Kungsbacka](https://www.kungsbacka.se/) | Kungsbacka kommuns författningssamling | partly collected | 37 | [#378](https://github.com/jacksonmafra-umain/lagar/issues/378) | - |
 | 1401 | [Härryda](https://www.harryda.se/) | Härryda kommuns avgifter och taxor, och Härryda Vatten och Avfall AB:s taxor och avfallsföreskrifter | partly collected | 13 | [#379](https://github.com/jacksonmafra-umain/lagar/issues/379) | Härryda publishes no författningssamling: the rules are read from its avgifter och taxor page (topic pages as text, or the taxa PDF a page links) and from Härryda Vatten och Avfall AB's VA and avfall taxor and avfallsföreskrifter on hvaa.se. |
 | 1402 | [Partille](https://www.partille.se/) | Partille kommuns författningssamling | partly collected | 22 | [#380](https://github.com/jacksonmafra-umain/lagar/issues/380) | - |
 | 1407 | [Öckerö](https://www.ockero.se/) | Öckerö kommuns författningssamling | partly collected | 44 | [#381](https://github.com/jacksonmafra-umain/lagar/issues/381) | - |
@@ -295,7 +295,7 @@ Their regulations are collected when the series they publish in is; the issue is
 | 1435 | [Tanum](https://www.tanum.se/) | Tanums författningssamling | partly collected | 7 | [#387](https://github.com/jacksonmafra-umain/lagar/issues/387) | Tanum's rules are web pages in its A–Z list and are collected as page text; the avfallsföreskrifter page refers to Rambo AB's site (rambo.se) for the full text. |
 | 1438 | [Dals-Ed](https://www.dalsed.se/) | Dals-Eds kommuns författningssamling | partly collected | 5 | [#388](https://github.com/jacksonmafra-umain/lagar/issues/388) | - |
 | 1439 | [Färgelanda](https://www.fargelanda.se/) | Färgelanda kommuns författningssamling | partly collected | 26 | [#389](https://github.com/jacksonmafra-umain/lagar/issues/389) | - |
-| 1440 | [Ale](https://www.ale.se/) | Ale kommuns författningssamling | partly collected | 51 | [#390](https://github.com/jacksonmafra-umain/lagar/issues/390) | - |
+| 1440 | [Ale](https://www.ale.se/) | Ale kommuns författningssamling | partly collected | 53 | [#390](https://github.com/jacksonmafra-umain/lagar/issues/390) | - |
 | 1441 | [Lerum](https://www.lerum.se/) | Lerums kommuns kommunala författningssamling | partly collected | 53 | [#391](https://github.com/jacksonmafra-umain/lagar/issues/391) | - |
 | 1442 | [Vårgårda](https://www.vargarda.se/) | Vårgårda kommuns styrande dokument och taxor | partly collected | 21 | [#392](https://github.com/jacksonmafra-umain/lagar/issues/392) | - |
 | 1443 | [Bollebygd](https://www.bollebygd.se/) | Bollebygds kommuns författningssamling | partly collected | 14 | [#393](https://github.com/jacksonmafra-umain/lagar/issues/393) | - |
@@ -306,7 +306,7 @@ Their regulations are collected when the series they publish in is; the issue is
 | 1452 | [Tranemo](https://www.tranemo.se/) | Tranemo kommuns styrande dokument/författningssamling | partly collected | 7 | [#398](https://github.com/jacksonmafra-umain/lagar/issues/398) | - |
 | 1460 | [Bengtsfors](https://www.bengtsfors.se/) | Bengtsfors kommuns styrande dokument och planer | partly collected | 3 | [#399](https://github.com/jacksonmafra-umain/lagar/issues/399) | - |
 | 1461 | [Mellerud](https://www.mellerud.se/) | Melleruds kommuns taxor | partly collected | 31 | [#400](https://github.com/jacksonmafra-umain/lagar/issues/400) | - |
-| 1462 | [Lilla Edet](https://www.lillaedet.se/) | Lilla Edets kommuns lokala föreskrifter och taxor | partly collected | 49 | [#401](https://github.com/jacksonmafra-umain/lagar/issues/401) | - |
+| 1462 | [Lilla Edet](https://www.lillaedet.se/) | Lilla Edets kommuns lokala föreskrifter och taxor | partly collected | 59 | [#401](https://github.com/jacksonmafra-umain/lagar/issues/401) | - |
 | 1463 | [Mark](https://www.mark.se/) | Marks kommuns regler, styrande dokument och taxor | partly collected | 25 | [#402](https://github.com/jacksonmafra-umain/lagar/issues/402) | - |
 | 1465 | [Svenljunga](https://www.svenljunga.se/) | Svenljunga kommuns författningssamling | partly collected | 28 | [#403](https://github.com/jacksonmafra-umain/lagar/issues/403) | - |
 | 1466 | [Herrljunga](https://www.herrljunga.se/) | Herrljunga kommuns styrdokument | partly collected | 13 | [#404](https://github.com/jacksonmafra-umain/lagar/issues/404) | - |
@@ -319,7 +319,7 @@ Their regulations are collected when the series they publish in is; the issue is
 | 1482 | [Kungälv](https://www.kungalv.se/) | Kungälvs kommuns författningssamling | partly collected | 37 | [#411](https://github.com/jacksonmafra-umain/lagar/issues/411) | - |
 | 1484 | [Lysekil](https://www.lysekil.se/) | Lysekils kommun, styrande dokument | partly collected | 15 | [#412](https://github.com/jacksonmafra-umain/lagar/issues/412) | - |
 | 1485 | [Uddevalla](https://www.uddevalla.se/) | Uddevalla kommuns författningssamling | partly collected | 54 | [#413](https://github.com/jacksonmafra-umain/lagar/issues/413) | - |
-| 1486 | [Strömstad](https://www.stromstad.se/) | Strömstads kommuns författningssamling | partly collected | 34 | [#414](https://github.com/jacksonmafra-umain/lagar/issues/414) | - |
+| 1486 | [Strömstad](https://www.stromstad.se/) | Strömstads kommuns författningssamling | partly collected | 43 | [#414](https://github.com/jacksonmafra-umain/lagar/issues/414) | - |
 | 1487 | [Vänersborg](https://www.vanersborg.se/) | Vänersborgs kommun, regler och styrande dokument | partly collected | 38 | [#415](https://github.com/jacksonmafra-umain/lagar/issues/415) | - |
 | 1488 | [Trollhättan](https://www.trollhattan.se/) | Trollhättans stad, föreskrifter samt avgifter och taxor | partly collected | 28 | [#416](https://github.com/jacksonmafra-umain/lagar/issues/416) | - |
 | 1489 | [Alingsås](https://www.alingsas.se/) | Alingsås kommuns författningssamling | partly collected | 37 | [#417](https://github.com/jacksonmafra-umain/lagar/issues/417) | - |
@@ -330,7 +330,7 @@ Their regulations are collected when the series they publish in is; the issue is
 | 1494 | [Lidköping](https://lidkoping.se/) | Lidköpings kommuns författningssamling | partly collected | 16 | [#422](https://github.com/jacksonmafra-umain/lagar/issues/422) | - |
 | 1495 | [Skara](https://www.skara.se/) | Föreskrifter, taxor och avgifter | partly collected | 26 | [#423](https://github.com/jacksonmafra-umain/lagar/issues/423) | - |
 | 1496 | [Skövde](https://www.skovde.se/) | Skövde kommuns författningssamling: lokala föreskrifter, taxor och avgifter | partly collected | 17 | [#424](https://github.com/jacksonmafra-umain/lagar/issues/424) | - |
-| 1497 | [Hjo](https://www.hjo.se/) | Hjo kommun, styrdokument | partly collected | 21 | [#425](https://github.com/jacksonmafra-umain/lagar/issues/425) | - |
+| 1497 | [Hjo](https://www.hjo.se/) | Hjo kommun, styrdokument | partly collected | 22 | [#425](https://github.com/jacksonmafra-umain/lagar/issues/425) | - |
 | 1498 | [Tidaholm](https://www.tidaholm.se/) | Tidaholms kommuns författningssamling | partly collected | 10 | [#426](https://github.com/jacksonmafra-umain/lagar/issues/426) | - |
 | 1499 | [Falköping](https://www.falkoping.se/) | Avgifter, taxor, reglementen, föreskrifter, styrdokument och lokala bestämmelser | partly collected | 30 | [#427](https://github.com/jacksonmafra-umain/lagar/issues/427) | - |
 | 1715 | [Kil](https://www.kil.se/) | Kils kommuns författningssamling | partly collected | 7 | [#428](https://github.com/jacksonmafra-umain/lagar/issues/428) | - |
@@ -338,7 +338,7 @@ Their regulations are collected when the series they publish in is; the issue is
 | 1737 | [Torsby](https://www.torsby.se/) | Torsby kommuns ordningsregler, taxor och avgifter | partly collected | 6 | [#430](https://github.com/jacksonmafra-umain/lagar/issues/430) | - |
 | 1760 | [Storfors](https://www.storfors.se/) | Storfors kommuns lagar och regler | partly collected | 7 | [#431](https://github.com/jacksonmafra-umain/lagar/issues/431) | - |
 | 1761 | [Hammarö](https://www.hammaro.se/) | Hammarö kommuns regler och styrande dokument | partly collected | 29 | [#432](https://github.com/jacksonmafra-umain/lagar/issues/432) | - |
-| 1762 | [Munkfors](https://www.munkfors.se/) | Munkfors kommun, styrdokument och taxor | partly collected | 5 | [#433](https://github.com/jacksonmafra-umain/lagar/issues/433) | - |
+| 1762 | [Munkfors](https://www.munkfors.se/) | Munkfors kommun, styrdokument och taxor | partly collected | 6 | [#433](https://github.com/jacksonmafra-umain/lagar/issues/433) | - |
 | 1763 | [Forshaga](https://www.forshaga.se/) | Forshaga kommuns författningssamling | partly collected | 12 | [#434](https://github.com/jacksonmafra-umain/lagar/issues/434) | - |
 | 1764 | [Grums](https://www.grums.se/) | Grums kommuns författningssamling | partly collected | 15 | [#435](https://github.com/jacksonmafra-umain/lagar/issues/435) | - |
 | 1765 | [Årjäng](https://www.arjang.se/) | Årjängs kommuns föreskrifter, regler och avgifter | partly collected | 21 | [#436](https://github.com/jacksonmafra-umain/lagar/issues/436) | - |
@@ -354,7 +354,7 @@ Their regulations are collected when the series they publish in is; the issue is
 | 1861 | [Hallsberg](https://www.hallsberg.se/) | Hallsbergs kommunala författningssamling och styrdokument | partly collected | 31 | [#446](https://github.com/jacksonmafra-umain/lagar/issues/446) | - |
 | 1862 | [Degerfors](https://www.degerfors.se/) | Degerfors kommuns allmänna lokala föreskrifter och taxor | partly collected | 13 | [#447](https://github.com/jacksonmafra-umain/lagar/issues/447) | - |
 | 1863 | [Hällefors](https://www.hellefors.se/) | Hällefors kommuns kommunala föreskrifter | partly collected | 9 | [#448](https://github.com/jacksonmafra-umain/lagar/issues/448) | - |
-| 1864 | [Ljusnarsberg](https://www.ljusnarsberg.se/) | Ljusnarsbergs kommuns styrande dokument: föreskrifter och taxor | partly collected | 9 | [#449](https://github.com/jacksonmafra-umain/lagar/issues/449) | - |
+| 1864 | [Ljusnarsberg](https://www.ljusnarsberg.se/) | Ljusnarsbergs kommuns styrande dokument: föreskrifter och taxor | partly collected | 10 | [#449](https://github.com/jacksonmafra-umain/lagar/issues/449) | - |
 | 1880 | [Örebro](https://www.orebro.se/) | Örebro kommuns författningssamling | partly collected | 33 | [#450](https://github.com/jacksonmafra-umain/lagar/issues/450) | - |
 | 1881 | [Kumla](https://www.kumla.se/) | Kumla kommuns författningssamling | partly collected | 17 | [#451](https://github.com/jacksonmafra-umain/lagar/issues/451) | - |
 | 1882 | [Askersund](https://www.askersund.se/) | Askersunds kommuns kommunala författningssamling | partly collected | 18 | [#452](https://github.com/jacksonmafra-umain/lagar/issues/452) | - |
@@ -363,7 +363,7 @@ Their regulations are collected when the series they publish in is; the issue is
 | 1885 | [Lindesberg](https://www.lindesberg.se/) | Lindesbergs kommuns författningssamling | partly collected | 8 | [#455](https://github.com/jacksonmafra-umain/lagar/issues/455) | - |
 | 1904 | [Skinnskatteberg](https://www.skinnskatteberg.se/) | Skinnskattebergs kommuns författningssamling | partly collected | 4 | [#456](https://github.com/jacksonmafra-umain/lagar/issues/456) | - |
 | 1907 | [Surahammar](https://www.surahammar.se/) | Surahammars kommuns författningssamling | partly collected | 34 | [#457](https://github.com/jacksonmafra-umain/lagar/issues/457) | - |
-| 1960 | [Kungsör](https://www.kungsor.se/) | Kungsörs kommuns författningssamling | partly collected | 41 | [#458](https://github.com/jacksonmafra-umain/lagar/issues/458) | - |
+| 1960 | [Kungsör](https://www.kungsor.se/) | Kungsörs kommuns författningssamling | partly collected | 42 | [#458](https://github.com/jacksonmafra-umain/lagar/issues/458) | - |
 | 1961 | [Hallstahammar](https://www.hallstahammar.se/) | Hallstahammars kommuns författningssamling: taxor och föreskrifter | partly collected | 32 | [#459](https://github.com/jacksonmafra-umain/lagar/issues/459) | - |
 | 1962 | [Norberg](https://www.norberg.se/) | Norbergs kommuns författningssamling | partly collected | 16 | [#460](https://github.com/jacksonmafra-umain/lagar/issues/460) | - |
 | 1980 | [Västerås](https://www.vasteras.se/) | Västerås stads författningssamling | partly collected | 21 | [#461](https://github.com/jacksonmafra-umain/lagar/issues/461) | - |
@@ -392,7 +392,7 @@ Their regulations are collected when the series they publish in is; the issue is
 | 2132 | [Nordanstig](https://www.nordanstig.se/) | Nordanstigs kommuns styrdokument | partly collected | 8 | [#484](https://github.com/jacksonmafra-umain/lagar/issues/484) | - |
 | 2161 | [Ljusdal](https://www.ljusdal.se/) | Ljusdals kommuns kommunala författningssamling | partly collected | 21 | [#485](https://github.com/jacksonmafra-umain/lagar/issues/485) | - |
 | 2180 | [Gävle](https://www.gavle.se/) | Gävle kommuns styrande dokument: föreskrifter samt taxor och avgifter | partly collected | 24 | [#486](https://github.com/jacksonmafra-umain/lagar/issues/486) | - |
-| 2181 | [Sandviken](https://sandviken.se/) | Sandvikens kommuns författningssamling | partly collected | 8 | [#487](https://github.com/jacksonmafra-umain/lagar/issues/487) | - |
+| 2181 | [Sandviken](https://sandviken.se/) | Sandvikens kommuns författningssamling | partly collected | 9 | [#487](https://github.com/jacksonmafra-umain/lagar/issues/487) | - |
 | 2182 | [Söderhamn](https://www.soderhamn.se/) | Söderhamns kommuns författningssamling (SKFS) | partly collected | 33 | [#488](https://github.com/jacksonmafra-umain/lagar/issues/488) | - |
 | 2183 | [Bollnäs](https://www.bollnas.se/) | Bollnäs kommuns författningssamling | partly collected | 9 | [#489](https://github.com/jacksonmafra-umain/lagar/issues/489) | - |
 | 2184 | [Hudiksvall](https://www.hudiksvall.se/) | Författningssamling - Styrdokument | partly collected | 31 | [#490](https://github.com/jacksonmafra-umain/lagar/issues/490) | - |
@@ -400,7 +400,7 @@ Their regulations are collected when the series they publish in is; the issue is
 | 2262 | [Timrå](https://www.timra.se/) | Timrå kommuns kommunala föreskrifter | partly collected | 48 | [#492](https://github.com/jacksonmafra-umain/lagar/issues/492) | - |
 | 2280 | [Härnösand](https://www.harnosand.se/) | Härnösands kommuns styrande dokument (föreskrifter) | partly collected | 14 | [#493](https://github.com/jacksonmafra-umain/lagar/issues/493) | - |
 | 2281 | [Sundsvall](https://www.sundsvall.se/) | Sundsvalls kommuns kommunala författningssamling | partly collected | 18 | [#494](https://github.com/jacksonmafra-umain/lagar/issues/494) | - |
-| 2282 | [Kramfors](https://www.kramfors.se/) | Kramfors kommuns författningssamling | partly collected | 27 | [#495](https://github.com/jacksonmafra-umain/lagar/issues/495) | - |
+| 2282 | [Kramfors](https://www.kramfors.se/) | Kramfors kommuns författningssamling | partly collected | 28 | [#495](https://github.com/jacksonmafra-umain/lagar/issues/495) | - |
 | 2283 | [Sollefteå](https://www.solleftea.se/) | Sollefteå kommuns regler och styrande dokument (föreskrifter, taxor och avgifter) | partly collected | 13 | [#496](https://github.com/jacksonmafra-umain/lagar/issues/496) | - |
 | 2284 | [Örnsköldsvik](https://www.ornskoldsvik.se/) | Örnsköldsviks kommuns författningssamling | partly collected | 9 | [#497](https://github.com/jacksonmafra-umain/lagar/issues/497) | - |
 | 2303 | [Ragunda](https://www.ragunda.se/) | Ragunda kommuns föreskrifter | partly collected | 17 | [#498](https://github.com/jacksonmafra-umain/lagar/issues/498) | - |
@@ -418,7 +418,7 @@ Their regulations are collected when the series they publish in is; the issue is
 | 2417 | [Norsjö](https://www.norsjo.se/) | Norsjö kommun, styrdokument och taxor | partly collected | 14 | [#510](https://github.com/jacksonmafra-umain/lagar/issues/510) | - |
 | 2418 | [Malå](https://www.mala.se/) | Malå kommun, policys och riktlinjer (lokala föreskrifter) | partly collected | 3 | [#511](https://github.com/jacksonmafra-umain/lagar/issues/511) | - |
 | 2421 | [Storuman](https://www.storuman.se/) | Storumans kommun, kommunal författningssamling och taxor | partly collected | 7 | [#512](https://github.com/jacksonmafra-umain/lagar/issues/512) | - |
-| 2422 | [Sorsele](https://www.sorsele.se/) | Sorsele kommun, taxor och avgifter samt policys och riktlinjer | partly collected | 30 | [#513](https://github.com/jacksonmafra-umain/lagar/issues/513) | - |
+| 2422 | [Sorsele](https://www.sorsele.se/) | Sorsele kommun, taxor och avgifter samt policys och riktlinjer | partly collected | 32 | [#513](https://github.com/jacksonmafra-umain/lagar/issues/513) | - |
 | 2425 | [Dorotea](https://www.dorotea.se/) | Dorotea kommun, författningssamling och taxor | partly collected | 14 | [#514](https://github.com/jacksonmafra-umain/lagar/issues/514) | - |
 | 2460 | [Vännäs](https://www.vannas.se/) | Vännäs kommun, planer, styrdokument och lagar | partly collected | 6 | [#515](https://github.com/jacksonmafra-umain/lagar/issues/515) | - |
 | 2462 | [Vilhelmina](https://www.vilhelmina.se/) | Vilhelmina kommun, kommunala föreskrifter och taxor | partly collected | 22 | [#516](https://github.com/jacksonmafra-umain/lagar/issues/516) | - |
@@ -427,7 +427,7 @@ Their regulations are collected when the series they publish in is; the issue is
 | 2481 | [Lycksele](https://www.lycksele.se/) | Lycksele kommun, avgifter och taxor samt LAVAB:s styrdokument | partly collected | 19 | [#519](https://github.com/jacksonmafra-umain/lagar/issues/519) | - |
 | 2482 | [Skellefteå](https://www.skelleftea.se/) | Skellefteå kommuns författningssamling, styrande dokument | partly collected | 3 | [#520](https://github.com/jacksonmafra-umain/lagar/issues/520) | - |
 | 2505 | [Arvidsjaur](https://www.arvidsjaur.se/) | Arvidsjaurs kommuns författningssamling | partly collected | 13 | [#521](https://github.com/jacksonmafra-umain/lagar/issues/521) | - |
-| 2506 | [Arjeplog](https://www.arjeplog.se/) | Arjeplogs kommun, regler och styrande dokument samt taxor | partly collected | 48 | [#522](https://github.com/jacksonmafra-umain/lagar/issues/522) | - |
+| 2506 | [Arjeplog](https://www.arjeplog.se/) | Arjeplogs kommun, regler och styrande dokument samt taxor | partly collected | 49 | [#522](https://github.com/jacksonmafra-umain/lagar/issues/522) | - |
 | 2510 | [Jokkmokk](https://www.jokkmokk.se/) | Jokkmokks kommuns kommunala författningssamling | partly collected | 31 | [#523](https://github.com/jacksonmafra-umain/lagar/issues/523) | - |
 | 2513 | [Överkalix](https://www.overkalix.se/) | Överkalix kommuns författningsregister | partly collected | 16 | [#524](https://github.com/jacksonmafra-umain/lagar/issues/524) | - |
 | 2514 | [Kalix](https://www.kalix.se/) | Kalix kommuns författningssamling | partly collected | 25 | [#525](https://github.com/jacksonmafra-umain/lagar/issues/525) | - |

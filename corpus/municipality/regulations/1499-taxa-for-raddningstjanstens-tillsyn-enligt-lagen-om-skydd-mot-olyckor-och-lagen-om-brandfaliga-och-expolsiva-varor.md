@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.126386df18adc128daf82b6/1767011211531/Taxa%20f%C3%B6r%20r%C3%A4ddningstj%C3%A4nstens%20tillsyn%20enligt%20lagen%20om%20skydd%20mot%20olyckor%20och%20lagen%20om%20brandfaliga%20och%20expolsiva%20varor.pdf"
 source_sha256: "4a6857af9c9a84b1435d843dd540b11eb28a3dd66e9cdaa4787325f3b3e3ad24"
-fetched_at: "2026-11-24T16:18:38Z"
+fetched_at: "2026-12-16T01:38:48Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -36,7 +36,7 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 Taxa för räddningstjänstens tillsyn enligt lagen om skydd mot olyckor och lagen om brandfaliga och expolsiva varor (pdf) pdf, 174 kB.
 
 **Antagen:** 24 februari 2020, indexuppräknad 4 december 2025**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Samhällsskydd Mellersta Skaraborg\
+**Dokumentet gäller för:** Nämnden för Samhällsskydd Mellersta Skaraborg\
 **Dokumentet handlar om:** Administration, Säkerhet
 
 Hjälp oss förbättra sidan

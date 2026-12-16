@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.538abe0919e0227e509470/1778584082855/Taxa%20f%C3%B6r%20mottagning%20av%20massor%20till%20slutt%C3%A4ckning%20av%20deponier.pdf"
 source_sha256: "17b64333c12346bc59eac33c2e042ce4f103fccc6f0b0659f4698d47c6f7f425"
-fetched_at: "2026-11-24T16:18:34Z"
+fetched_at: "2026-12-16T01:38:44Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -36,7 +36,7 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 Taxa för mottagning av massor till sluttäckning av deponier (pdf) pdf, 259.6 kB.
 
 **Antagen:** 27 april 2026**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Alla förvaltningar\
+**Dokumentet gäller för:** Alla nämnder\
 **Dokumentet handlar om:** Miljö och klimat
 
 Hjälp oss förbättra sidan

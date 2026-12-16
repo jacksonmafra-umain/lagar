@@ -1224,7 +1224,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/244",
         "collection": "Upplands Väsby kommuns författningssamling",
         "status": "partial",
-        "documents": 29,
+        "documents": 30,
         "note": null
       },
       {
@@ -1264,7 +1264,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/248",
         "collection": "Styrdokument och föreskrifter",
         "status": "partial",
-        "documents": 16,
+        "documents": 18,
         "note": null
       },
       {
@@ -1334,7 +1334,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/255",
         "collection": "Författningssamling",
         "status": "partial",
-        "documents": 28,
+        "documents": 29,
         "note": null
       },
       {
@@ -1454,7 +1454,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/267",
         "collection": "Författningssamling",
         "status": "partial",
-        "documents": 2,
+        "documents": 3,
         "note": null
       },
       {
@@ -1494,7 +1494,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/271",
         "collection": "Kommunala författningar",
         "status": "partial",
-        "documents": 22,
+        "documents": 24,
         "note": null
       },
       {
@@ -1534,7 +1534,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/276",
         "collection": "Styrdokument",
         "status": "partial",
-        "documents": 23,
+        "documents": 24,
         "note": null
       },
       {
@@ -1544,7 +1544,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/277",
         "collection": "Författningssamling",
         "status": "partial",
-        "documents": 33,
+        "documents": 35,
         "note": null
       },
       {
@@ -1594,7 +1594,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/282",
         "collection": "Planer och styrdokument",
         "status": "partial",
-        "documents": 37,
+        "documents": 38,
         "note": null
       },
       {
@@ -1764,7 +1764,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/299",
         "collection": "Styrande dokument",
         "status": "partial",
-        "documents": 20,
+        "documents": 22,
         "note": null
       },
       {
@@ -1824,7 +1824,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/305",
         "collection": "Regler och styrande dokument",
         "status": "partial",
-        "documents": 27,
+        "documents": 30,
         "note": null
       },
       {
@@ -1874,7 +1874,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/310",
         "collection": "Styrande dokument",
         "status": "partial",
-        "documents": 2,
+        "documents": 3,
         "note": null
       },
       {
@@ -1944,7 +1944,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/317",
         "collection": "Alvesta kommuns författningssamling",
         "status": "partial",
-        "documents": 21,
+        "documents": 23,
         "note": null
       },
       {
@@ -2064,7 +2064,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/329",
         "collection": "Taxor och avgifter, lokala föreskrifter",
         "status": "partial",
-        "documents": 23,
+        "documents": 24,
         "note": null
       },
       {
@@ -2194,7 +2194,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/342",
         "collection": "Burlövs kommuns författningssamling (BKFS)",
         "status": "partial",
-        "documents": 35,
+        "documents": 37,
         "note": null
       },
       {
@@ -2455,7 +2455,7 @@
         "collection": "Trelleborgs kommuns författningssamling",
         "status": "partial",
         "documents": 8,
-        "note": "8 documents not fetched: robots.txt disallows the document URL"
+        "note": null
       },
       {
         "code": "1290",
@@ -2464,7 +2464,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/369",
         "collection": "Kristianstads kommuns författningssamling",
         "status": "partial",
-        "documents": 30,
+        "documents": 31,
         "note": null
       },
       {
@@ -2544,7 +2544,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/377",
         "collection": "Varbergs kommuns författningssamling",
         "status": "partial",
-        "documents": 30,
+        "documents": 31,
         "note": null
       },
       {
@@ -2554,7 +2554,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/378",
         "collection": "Kungsbacka kommuns författningssamling",
         "status": "partial",
-        "documents": 36,
+        "documents": 37,
         "note": null
       },
       {
@@ -2674,7 +2674,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/390",
         "collection": "Ale kommuns författningssamling",
         "status": "partial",
-        "documents": 51,
+        "documents": 53,
         "note": null
       },
       {
@@ -2784,7 +2784,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/401",
         "collection": "Lilla Edets kommuns lokala föreskrifter och taxor",
         "status": "partial",
-        "documents": 49,
+        "documents": 59,
         "note": null
       },
       {
@@ -2914,7 +2914,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/414",
         "collection": "Strömstads kommuns författningssamling",
         "status": "partial",
-        "documents": 34,
+        "documents": 43,
         "note": null
       },
       {
@@ -3024,7 +3024,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/425",
         "collection": "Hjo kommun, styrdokument",
         "status": "partial",
-        "documents": 21,
+        "documents": 22,
         "note": null
       },
       {
@@ -3104,7 +3104,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/433",
         "collection": "Munkfors kommun, styrdokument och taxor",
         "status": "partial",
-        "documents": 5,
+        "documents": 6,
         "note": null
       },
       {
@@ -3264,7 +3264,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/449",
         "collection": "Ljusnarsbergs kommuns styrande dokument: föreskrifter och taxor",
         "status": "partial",
-        "documents": 9,
+        "documents": 10,
         "note": null
       },
       {
@@ -3354,7 +3354,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/458",
         "collection": "Kungsörs kommuns författningssamling",
         "status": "partial",
-        "documents": 41,
+        "documents": 42,
         "note": null
       },
       {
@@ -3644,7 +3644,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/487",
         "collection": "Sandvikens kommuns författningssamling",
         "status": "partial",
-        "documents": 8,
+        "documents": 9,
         "note": null
       },
       {
@@ -3724,7 +3724,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/495",
         "collection": "Kramfors kommuns författningssamling",
         "status": "partial",
-        "documents": 27,
+        "documents": 28,
         "note": null
       },
       {
@@ -3904,7 +3904,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/513",
         "collection": "Sorsele kommun, taxor och avgifter samt policys och riktlinjer",
         "status": "partial",
-        "documents": 30,
+        "documents": 32,
         "note": null
       },
       {
@@ -3994,7 +3994,7 @@
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/522",
         "collection": "Arjeplogs kommun, regler och styrande dokument samt taxor",
         "status": "partial",
-        "documents": 48,
+        "documents": 49,
         "note": null
       },
       {

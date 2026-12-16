@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.5f7d535517115b399404ae0/1587130551911/F%C3%B6reskrifter%20f%C3%B6r%20naturreservatet%20Bestorp%20i%20Falk%C3%B6pings%20kommun.pdf"
 source_sha256: "b7a9e12f7815693be565b32ebc7bebee54264033e99951fe96170bd324d7bc1d"
-fetched_at: "2026-11-24T16:18:08Z"
+fetched_at: "2026-12-16T01:38:18Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -37,7 +37,7 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 Föreskrifter för naturreservatet Bestorp (pdf) pdf, 198.4 kB.
 
 **Antagen:** 25 oktober 2010**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Ordningsföreskrifter\
-**Dokumentet gäller för:** Kommunledningsförvaltningen\
+**Dokumentet gäller för:** Kommunstyrelsen\
 **Dokumentet handlar om:** Samhällsbyggnad, Miljö och klimat
 
 Hjälp oss förbättra sidan

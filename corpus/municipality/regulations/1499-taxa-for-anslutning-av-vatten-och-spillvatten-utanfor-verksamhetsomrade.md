@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.5f7d535517115b399404ac5/1734678302105/Taxa%20f%C3%B6r%20anslutning%20av%20vatten%20och%20spillvatten%20utanf%C3%B6r%20verksamhetsomr%C3%A5de.pdf"
 source_sha256: "6dbbd8ffec621ca0284f415568883db4d8100a2d9c1bf1b2b9d51d525663d390"
-fetched_at: "2026-11-24T16:18:24Z"
+fetched_at: "2026-12-16T01:38:34Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -36,7 +36,7 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 Taxa för anslutning av vatten och spillvatten utanför verksamhetsområde (pdf) pdf, 118.8 kB.
 
 **Antagen:** 2 december 2024**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Kommunledningsförvaltningen\
+**Dokumentet gäller för:** Kommunstyrelsen\
 **Dokumentet handlar om:** Samhällsbyggnad
 
 Hjälp oss förbättra sidan

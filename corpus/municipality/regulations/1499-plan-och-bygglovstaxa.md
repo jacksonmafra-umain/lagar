@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.776f65f5193732fee2e2ded/1766476623824/Plan-%20och%20bygglovstaxa.pdf"
 source_sha256: "8a0c30dfe5ab0b14a7a8286f67a50fcf058306ef353f7093f54a0dd7e87342d7"
-fetched_at: "2026-11-24T16:18:15Z"
+fetched_at: "2026-12-16T01:38:24Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -41,7 +41,7 @@ Taxan är unik för byggnadsnämnden i Falköpings kommun. Tabeller och beräkni
 Plan- och bygglovstaxa (pdf) pdf, 641.7 kB.
 
 **Antagen:** 29 maj 2023, indexuppräknad 17 december 2025**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Kommunledningsförvaltningen\
+**Dokumentet gäller för:** Byggnadsnämnden\
 **Dokumentet handlar om:** Samhällsbyggnad
 
 Hjälp oss förbättra sidan
@@ -50,7 +50,7 @@ Den här sidan kan förbättras Den här sidan är bra
 
 Spamskydd genom Google reCaptcha.
 
-Uppdaterades: 17 mars 2026
+Uppdaterades: 15 december 2026
 
 #### Sidans innehåll
 

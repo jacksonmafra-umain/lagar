@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.5f7d535517115b399404ad6/1587130532934/Allm%C3%A4nna%20best%C3%A4mmelser%20f%C3%B6r%20anv%C3%A4ndande%20av%20kommunens%20allm%C3%A4nna%20vatten%20och%20avloppsanl%C3%A4ggning.pdf"
 source_sha256: "f01cd153198ddd74e52c836981f6e61cc9585906eacdf3892bc896e0e3e890ae"
-fetched_at: "2026-11-24T16:17:53Z"
+fetched_at: "2026-12-16T01:38:01Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -37,7 +37,7 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 Allmänna bestämmelser för användande av kommunens allmänna vatten och avloppsanläggning (pdf) pdf, 6.1 MB.
 
 **Antagen:** 27 oktober 2008**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Bestämmelser\
-**Dokumentet gäller för:** Alla förvaltningar\
+**Dokumentet gäller för:** Alla nämnder\
 **Dokumentet handlar om:** Samhällsbyggnad, Hus och fastighet
 
 Hjälp oss förbättra sidan
