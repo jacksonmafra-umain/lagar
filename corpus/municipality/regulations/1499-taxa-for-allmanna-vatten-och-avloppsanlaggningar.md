@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.582b050219c0f3580a68b40/1771498432788/Taxa%20f%C3%B6r%20allm%C3%A4nna%20vatten-%20och%20avloppsanl%C3%A4ggningar%20g%C3%A4ller%20fr%C3%A5n%20och%20med%201%20juli%202026.pdf"
 source_sha256: "4967a1564bd51dc25f82f6aa6cf464eeacc85863ddb82dd2ff6479ef5c2de6cd"
-fetched_at: "2026-11-24T16:18:22Z"
+fetched_at: "2026-12-16T01:38:32Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -31,12 +31,12 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 
 ## Uppgifter från kommunen
 
-### Taxa för allmänna vatten- och avloppsledningar gäller från och med 1 juli 2026
+### Taxa för allmänna vatten- och avloppsanläggningar gäller från och med 1 juli 2026
 
-Taxa för allmänna vatten- och avloppsledningar pdf, 431.1 kB.
+Taxa för allmänna vatten- och avloppsanläggningar pdf, 431.1 kB.
 
 **Antagen:** 26 januari 2026**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Kommunledningsförvaltningen\
+**Dokumentet gäller för:** Kommunstyrelsen\
 **Dokumentet handlar om:** Samhällsbyggnad
 
 Hjälp oss förbättra sidan
@@ -45,7 +45,7 @@ Den här sidan kan förbättras Den här sidan är bra
 
 Spamskydd genom Google reCaptcha.
 
-Uppdaterades: 1 juli 2026
+Uppdaterades: 10 december 2026
 
 #### Sidans innehåll
 
@@ -84,7 +84,7 @@ Uppdaterades: 1 juli 2026
 
 Kommunen publicerar texten som PDF. Texten nedan är hämtad ur den.
 
-- [Taxa för allmänna vatten- och avloppsledningar pdf, 431.1 kB.](<https://www.falkoping.se/download/18.582b050219c0f3580a68b40/1771498432788/Taxa%20f%C3%B6r%20allm%C3%A4nna%20vatten-%20och%20avloppsanl%C3%A4ggningar%20g%C3%A4ller%20fr%C3%A5n%20och%20med%201%20juli%202026.pdf>)
+- [Taxa för allmänna vatten- och avloppsanläggningar pdf, 431.1 kB.](<https://www.falkoping.se/download/18.582b050219c0f3580a68b40/1771498432788/Taxa%20f%C3%B6r%20allm%C3%A4nna%20vatten-%20och%20avloppsanl%C3%A4ggningar%20g%C3%A4ller%20fr%C3%A5n%20och%20med%201%20juli%202026.pdf>)
 
 ## Text
 

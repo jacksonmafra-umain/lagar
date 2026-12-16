@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.7bdef21a19ac5f61f0122ef/1787572835109/Avgift%20f%C3%B6r%20f%C3%B6rskola%20och%20fritidshem%20-%20maxtaxa%20f%C3%B6r%20%C3%A5r%202026.pdf"
 source_sha256: "b575673b2e9c1d1f1cc27aa4391ad256c7c2251c492614f81b89eb674ebf9dd6"
-fetched_at: "2026-11-24T16:18:01Z"
+fetched_at: "2026-12-16T01:38:11Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -38,7 +38,7 @@ Gäller från och med den 1 juli till och med den 31 december 2026.
 Avgift för förskola och fritidshem - maxtaxa för år 2026 (pdf) pdf, 179 kB.
 
 **Antagen:** 19 maj 2026**Antagen av:** Barn- och utbildningsnämnden **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Barn- och utbildningsförvaltningen\
+**Dokumentet gäller för:** Barn- och utbildningsnämnden\
 **Dokumentet handlar om:** Skola och utbildning, Administration
 
 Hjälp oss förbättra sidan

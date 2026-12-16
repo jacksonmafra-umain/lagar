@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.5f7d535517115b399404ad1/1587130415697/Taxa%20f%C3%B6r%20uppl%C3%A5telse%20av%20allm%C3%A4n%20plats%20i%20Falk%C3%B6pings%20kommun.pdf"
 source_sha256: "cbf0583e32f4e13f0b426994b5ea127615cb22e03985f5a3d3394ee4d07bd39d"
-fetched_at: "2026-11-24T16:18:42Z"
+fetched_at: "2026-12-16T01:38:52Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -36,7 +36,7 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 Taxa för upplåtelse av allmän plats (pdf) pdf, 24.8 kB.
 
 **Antagen:** 23 april 2012**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Kommunledningsförvaltningen\
+**Dokumentet gäller för:** Kommunstyrelsen\
 **Dokumentet handlar om:** Samhällsbyggnad, Föreningsliv, Näringsliv
 
 Hjälp oss förbättra sidan

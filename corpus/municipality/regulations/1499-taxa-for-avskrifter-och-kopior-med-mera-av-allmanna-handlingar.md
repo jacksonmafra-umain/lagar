@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.5f7d535517115b399404ac6/1587130296734/Taxa%20f%C3%B6r%20avskrifter%20och%20kopior%20med%20mera%20av%20allm%C3%A4nna%20handlingar.pdf"
 source_sha256: "8b1cb58b32b1a6ade6ab84e6bc0b2edd811c5ac24c3e12270906a89b2603ec5a"
-fetched_at: "2026-11-24T16:18:26Z"
+fetched_at: "2026-12-16T01:38:36Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -36,7 +36,7 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 Taxa för avskrifter och kopior med mera av allmänna handlingar (pdf) pdf, 193.9 kB.
 
 **Antagen:** 26 november 2007**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Alla förvaltningar\
+**Dokumentet gäller för:** Alla nämnder\
 **Dokumentet handlar om:** Administration
 
 Hjälp oss förbättra sidan

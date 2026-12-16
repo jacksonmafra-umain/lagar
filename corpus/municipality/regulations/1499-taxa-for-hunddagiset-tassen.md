@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.5f7d535517115b399404aca/1703771785537/Taxa%20f%C3%B6r%20hunddagiset%20Tassen.pdf"
 source_sha256: "9105a3e980877f821bce148a82cb0667e6158a3a39ceb483a948729f9d4ea543"
-fetched_at: "2026-11-24T16:18:32Z"
+fetched_at: "2026-12-16T01:38:41Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -36,7 +36,7 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 Taxa för hunddagiset Tassen (pdf) pdf, 31.3 kB.
 
 **Antagen:** 27 november 2023**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Kompetens- och arbetslivsförvaltningen\
+**Dokumentet gäller för:** Kompetens- och arbetslivsnämnden\
 **Dokumentet handlar om:** Administration
 
 Hjälp oss förbättra sidan

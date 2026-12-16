@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.5f7d535517115b399404ad7/1698133042419/Allm%C3%A4nna%20lokala%20ordningsf%C3%B6reskrifter%20f%C3%B6r%20Falk%C3%B6pings%20kommun.pdf"
 source_sha256: "8d7095eba4e120214b3061ecc9e2661b091dc9299819c8441689f9d906381f9b"
-fetched_at: "2026-11-24T16:17:56Z"
+fetched_at: "2026-12-16T01:38:05Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -38,7 +38,7 @@ Dessa lokala ordningsföreskrifter innehåller ytterligare bestämmelser om hur 
 Allmänna lokala ordningsföreskrifter för Falköpings kommun(pdf) pdf, 22.9 MB.
 
 **Antagen:** 25 september 2023**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Ordningsföreskrifter\
-**Dokumentet gäller för:** Alla förvaltningar\
+**Dokumentet gäller för:** Alla nämnder\
 **Dokumentet handlar om:** Näringsliv, Hus och fastighet, Säkerhet
 
 Hjälp oss förbättra sidan

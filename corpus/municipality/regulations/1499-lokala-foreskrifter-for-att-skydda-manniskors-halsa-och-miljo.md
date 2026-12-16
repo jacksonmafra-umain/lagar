@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.5f7d535517115b399404ae1/1587130551923/Lokala%20f%C3%B6reskrifter%20f%C3%B6r%20att%20skydda%20m%C3%A4nniskors%20h%C3%A4lsa%20och%20milj%C3%B6.pdf"
 source_sha256: "9c7ac621ee954e957e3f069ed5aad55a2a7682d90174d5e66eb0f134de1c97a2"
-fetched_at: "2026-11-24T16:18:10Z"
+fetched_at: "2026-12-16T01:38:19Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -38,7 +38,7 @@ Dokumentet innehåller lokala föreskrifter från Falköpings kommun för att sk
 Lokala föreskrifter för att skydda människors hälsa och miljö (pdf) pdf, 24.1 kB.
 
 **Antagen:** 13 december 2010**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Ordningsföreskrifter\
-**Dokumentet gäller för:** Alla förvaltningar\
+**Dokumentet gäller för:** Alla nämnder\
 **Dokumentet handlar om:** Omsorg och hjälp, Miljö och klimat
 
 Hjälp oss förbättra sidan

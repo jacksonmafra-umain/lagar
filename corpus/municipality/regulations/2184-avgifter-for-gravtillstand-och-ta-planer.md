@@ -15,8 +15,8 @@ eli: null
 language: "sv"
 authoritative: false
 source: "https://hudiksvall.se/Sidor/Kommun-och-politik/Forfattningssamling---Styrdokument/Taxor-och-avgifter/Avgifter-for-gravtillstand-och-TA-planer.html"
-source_sha256: "c7bbcfc0e7256233c6323685951b32b1770d43b8ce100257e39b40a363b2e079"
-fetched_at: "2026-10-30T20:32:24Z"
+source_sha256: "53cd5744e36461b305d2847ba7f27ace3b72d87a34b4036555bcade525fa44e8"
+fetched_at: "2026-12-16T01:43:29Z"
 issuer: "Hudiksvalls kommun"
 region_code: "21"
 municipality_code: "2184"
@@ -36,6 +36,12 @@ Texten är hämtad från kommunens webbsida.
 ### Avgifter för grävtillstånd och TA-planer
 
 Här hittar du taxan för grävtillstånd och TA-planer
+
+#### Nya taxor från årsskiftet
+
+Taxorna på denna sida gäller för år 2026. Taxorna för år 2027 hittar du på en egen sida:
+
+Avgifter för grävtillstånd och TA-planer 2027
 
 Avgifter för grävtillstånd och TA-planer
 

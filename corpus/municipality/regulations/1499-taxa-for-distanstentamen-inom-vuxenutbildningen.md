@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.5b7f4af4172139070c676af/1709190733937/Taxa%20f%C3%B6r%20distanstentamen%20inom%20vuxenutbildningen.pdf"
 source_sha256: "48bd9f5c4e34728a44aaf2805eb65b45e6e41eeec4117d9668db1f21af94223e"
-fetched_at: "2026-11-24T16:18:28Z"
+fetched_at: "2026-12-16T01:38:37Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -36,7 +36,7 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 Taxa för distanstentamen inom vuxenutbildningen (pdf) pdf, 30.6 kB.
 
 **Antagen:** 29 januari 2024**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Kompetens- och arbetslivsförvaltningen\
+**Dokumentet gäller för:** Kompetens- och arbetslivsnämnden\
 **Dokumentet handlar om:** Skola och utbildning, Kompetens- och arbetsliv
 
 Hjälp oss förbättra sidan

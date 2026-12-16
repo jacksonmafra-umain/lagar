@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.5f7d535517115b399404ad3/1587130454000/Taxa%20f%C3%B6r%20uthyrning%20av%20lokaler%20p%C3%A5%20L%C3%A4rCenter.pdf"
 source_sha256: "f769c4aef4223ded3d4243972f97464a275ef265accee30781aa8a9dff8268da"
-fetched_at: "2026-11-24T16:18:44Z"
+fetched_at: "2026-12-16T01:38:53Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -36,7 +36,7 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 Taxa för uthyrning av lokaler på LärCenter (pdf) pdf, 20.8 kB.
 
 **Antagen:** 25 februari 2013**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Kompetens- och arbetslivsförvaltningen\
+**Dokumentet gäller för:** Kompetens- och arbetslivsnämnden\
 **Dokumentet handlar om:** Administration
 
 Hjälp oss förbättra sidan

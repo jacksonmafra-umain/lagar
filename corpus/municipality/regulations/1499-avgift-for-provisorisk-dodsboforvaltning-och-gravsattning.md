@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.745da7ca1880f3ed78f53bc/1688539197654/Avgift%20f%C3%B6r%20provisorisk%20d%C3%B6dsbof%C3%B6rvaltning.pdf"
 source_sha256: "78059d658893c3b68c190302e69f283e6e1d7217eae7c8a69f2ad5d72f5dcc9c"
-fetched_at: "2026-11-24T16:18:05Z"
+fetched_at: "2026-12-16T01:38:14Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -36,7 +36,7 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 Avgift för provisorisk dödsboförvaltning och gravsättning (pdf) pdf, 29 kB.
 
 **Antagen:** 26 juni 2023**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Kompetens- och arbetslivsförvaltningen\
+**Dokumentet gäller för:** Kompetens- och arbetslivsnämnden\
 **Dokumentet handlar om:** Kompetens- och arbetsliv
 
 Hjälp oss förbättra sidan

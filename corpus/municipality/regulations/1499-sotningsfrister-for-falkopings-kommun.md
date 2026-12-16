@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.5f7d535517115b399404ab9/1611065813318/Sotningsfrister%20f%C3%B6r%20Falk%C3%B6pings%20kommun.pdf"
 source_sha256: "53737bd3ff0ea7233385bbe669b8677d41546ec01a4ce31c308e508fe7e761a6"
-fetched_at: "2026-11-24T16:18:18Z"
+fetched_at: "2026-12-16T01:38:28Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -36,7 +36,7 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 Sotningsfrister för Falköpings kommun (pdf) pdf, 501 kB.
 
 **Antagen:** 22 juni 2015**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Frister\
-**Dokumentet gäller för:** Alla förvaltningar\
+**Dokumentet gäller för:** Alla nämnder\
 **Dokumentet handlar om:** Miljö och klimat, Hus och fastighet
 
 Hjälp oss förbättra sidan

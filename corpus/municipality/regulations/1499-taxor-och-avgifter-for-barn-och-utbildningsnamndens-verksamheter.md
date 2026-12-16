@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.7bdef21a19ac5f61f0122b8/1766136502504/Taxor%20och%20avgifter%20f%C3%B6r%20Barn-och%20utbildningsn%C3%A4mndens%20verksamheter.pdf"
 source_sha256: "e6027c0a177e82bd421d5019eb9142d861c7a728c7f20c81c9495a68ffe5c97d"
-fetched_at: "2026-11-24T16:18:48Z"
+fetched_at: "2026-12-16T01:38:58Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -38,7 +38,7 @@ Detta dokument redovisar avgifter som gäller för ansökan om godkännande av f
 Taxor och avgifter för Barn-och utbildningsnämndens verksamheter (pdf) pdf, 191.4 kB.
 
 **Antagen:** 1 december 2025**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Barn- och utbildningsförvaltningen\
+**Dokumentet gäller för:** Barn- och utbildningsnämnden\
 **Dokumentet handlar om:** Skola och utbildning, Administration
 
 Hjälp oss förbättra sidan

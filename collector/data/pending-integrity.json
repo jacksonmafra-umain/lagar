@@ -49,10 +49,10 @@
       "unknown": 426
     }
   },
-  "documents": 55234,
+  "documents": 55289,
   "duplicate_ids": [],
   "fsck": null,
-  "generated_at": "2026-12-14T23:35:08Z",
+  "generated_at": "2026-12-16T01:47:22Z",
   "path_mismatches": [],
   "schema_errors": [],
   "text_quality": [
@@ -70,6 +70,11 @@
       "flag": "replacement_character",
       "id": "0117-18-40523b741958b6adf741353c",
       "path": "municipality/regulations/0117-18-40523b741958b6adf741353c.md"
+    },
+    {
+      "flag": "replacement_character",
+      "id": "0123-18-51930ef81a230f42f81c6523",
+      "path": "municipality/regulations/0123-18-51930ef81a230f42f81c6523.md"
     },
     {
       "flag": "replacement_character",

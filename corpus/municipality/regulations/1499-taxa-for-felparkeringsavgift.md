@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.5f7d535517115b399404ac8/1734679142800/Taxa%20f%C3%B6r%20felparkeringsavgift%20inom%20Falk%C3%B6pings%20kommun.pdf"
 source_sha256: "b34448876f45b39cb40f502ec40a99b340168a68b15aa0cce747c7bc724e3b72"
-fetched_at: "2026-11-24T16:18:30Z"
+fetched_at: "2026-12-16T01:38:40Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -36,7 +36,7 @@ Kommunens sida: <https://www.falkoping.se/kommun--politik/avgifter-taxor-regleme
 Taxa för felparkeringsavgift (pdf) pdf, 170.7 kB.
 
 **Antagen:** 28 oktober 2024**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Kommunledningsförvaltningen\
+**Dokumentet gäller för:** Kommunstyrelsen\
 **Dokumentet handlar om:** Samhällsbyggnad, Administration
 
 Hjälp oss förbättra sidan

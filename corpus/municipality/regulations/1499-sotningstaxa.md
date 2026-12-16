@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.falkoping.se/download/18.776f65f5193732fee2e4222/1772456062561/Sotningstaxa.pdf"
 source_sha256: "deaec136acfcacb21ad70ea278160b9ce7ad15f4b928a7fec6b031bbcb90dfed"
-fetched_at: "2026-11-24T16:18:20Z"
+fetched_at: "2026-12-16T01:38:30Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -39,7 +39,7 @@ förhållanden. En generell inställelsetid har tagits fram för att ta hänsyn 
 Sotningstaxa (pdf) pdf, 216.1 kB.
 
 **Antagen:** 2 december 2024. Uppräknad 2026-01-01**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
-**Dokumentet gäller för:** Samhällsskydd Mellersta Skaraborg\
+**Dokumentet gäller för:** Nämnden för Samhällsskydd Mellersta Skaraborg\
 **Dokumentet handlar om:** Hus och fastighet, Säkerhet
 
 Hjälp oss förbättra sidan
