@@ -13,8 +13,8 @@
         "1920:859",
         "1921:21"
       ],
-      "total": 34041,
-      "unknown": 34017
+      "total": 34046,
+      "unknown": 34022
     },
     "amended_through": {
       "sample": [
@@ -49,10 +49,10 @@
       "unknown": 426
     }
   },
-  "documents": 55291,
+  "documents": 55304,
   "duplicate_ids": [],
   "fsck": null,
-  "generated_at": "2026-12-16T16:07:02Z",
+  "generated_at": "2026-12-16T18:33:40Z",
   "path_mismatches": [],
   "schema_errors": [],
   "text_quality": [
@@ -210,6 +210,16 @@
       "flag": "replacement_character",
       "id": "livsfs-2023-5",
       "path": "agency/regulations/livsfs-2023-5.md"
+    },
+    {
+      "flag": "replacement_character",
+      "id": "mcffs-2026-15",
+      "path": "agency/regulations/mcffs-2026-15.md"
+    },
+    {
+      "flag": "replacement_character",
+      "id": "mcffs-2026-16",
+      "path": "agency/regulations/mcffs-2026-16.md"
     },
     {
       "flag": "replacement_character",

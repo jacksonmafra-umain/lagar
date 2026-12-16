@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=08319cb820f2479d8db0f6253c512e63&res=3b8ab5190400455fb07fdca32fe3f04f&lr=False&fn=STEMFS%202026_4webb.pdf&elp=portal&elt=t&eloid=08319cb820f2479d8db0f6253c512e63"
-source_sha256: "a8e9886c8c54809d3e142ec4efcb0eaf319133da7c851003acd414185316366e"
-fetched_at: "2026-12-09T19:58:11Z"
+source: "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=08319cb820f2479d8db0f6253c512e63&res=ea7b0601c4c847f5a310f3e455578435&lr=False&fn=STEMFS%202026_4webb.pdf&elp=portal&elt=t&eloid=08319cb820f2479d8db0f6253c512e63"
+source_sha256: "d6d35a05c8a18e05a74e415249be6c227953897e2b8e5400b4fc07eb64528fee"
+fetched_at: "2026-12-16T16:47:49Z"
 issuer: "Statens energimyndighet"
 ---
 # Föreskrift och allmänna råd om elcertifikat
@@ -30,7 +30,7 @@ Version: Grundförfattning
 
 ## Dokument
 
-- [STEMFS 2026:4](<https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=08319cb820f2479d8db0f6253c512e63&res=3b8ab5190400455fb07fdca32fe3f04f&lr=False&fn=STEMFS%202026_4webb.pdf&elp=portal&elt=t&eloid=08319cb820f2479d8db0f6253c512e63>)
+- [STEMFS 2026:4](<https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=08319cb820f2479d8db0f6253c512e63&res=ea7b0601c4c847f5a310f3e455578435&lr=False&fn=STEMFS%202026_4webb.pdf&elp=portal&elt=t&eloid=08319cb820f2479d8db0f6253c512e63>)
 
 ## Författningstext
 
@@ -224,23 +224,23 @@ STEMFS
 
 2026:4
 
-**3 §** Innehavaren av en anläggning ska utan begäran meddela Statens ­energimyndighet om andra förändringar i förhållande till vad som angetts i S ­tatens energimyndighets beslut om godkännande, såsom ändring av i­nnehavares adress, telefonnummer eller byte av kontaktpersoner. Ett sådant meddelande ska lämnas senast 14 dagar efter det att förändringen ­genomfördes.
+**3 §** Innehavaren av en anläggning ska utan begäran meddela Statens energimyndighet om andra förändringar i förhållande till vad som angetts i Statens energimyndighets beslut om godkännande, såsom ändring av innehavares adress, telefonnummer eller byte av kontaktpersoner. Ett sådant meddelande ska lämnas senast 14 dagar efter det att förändringen genomfördes.
 
 Kapitel 7 | Meddelande om upphörande eller förändring av kvotplikt
 
-**1 §** Den som är kvotpliktig ska utan begäran meddela Statens ­energimyndighet om beslut avseende en för kvotplikten väsentlig förändring. Ett sådant ­meddelande ska lämnas senast 14 dagar efter det att förändringen ­genomfördes. Med väsentlig förändring avses ändring av omständighet som legat till grund för registrering av kvotplikt, såsom verksamhetsförändring som medför att registrerad kvotplikt ändras eller går över på annan än den som registrerats hos Statens energimyndighet.
+**1 §** Den som är kvotpliktig ska utan begäran meddela Statens energimyndighet om beslut avseende en för kvotplikten väsentlig förändring. Ett sådant meddelande ska lämnas senast 14 dagar efter det att förändringen genomfördes. Med väsentlig förändring avses ändring av omständighet som legat till grund för registrering av kvotplikt, såsom verksamhetsförändring som medför att registrerad kvotplikt ändras eller går över på annan än den som registrerats hos Statens energimyndighet.
 
-I meddelandet om upphörande ska, i tillämplig omfattning, anges tidpunkt för upphörandet samt namn eller firma, person- eller organisationsnummer samt postadress för den som beslutet avser.
+I meddelandet om upphörande ska, i tillämplig omfattning, anges tidpunkt för upphörandet samt namn eller firma, person­ eller organisationsnummer samt postadress för den som beslutet avser.
 
-**2 §** Den som är kvotpliktig är skyldig att utan begäran meddela Statens ­energimyndighet om andra förändringar i förhållande till vad som anmälts för registrering av kvotplikt, såsom ändring av innehavares adress, telefon­ nummer eller byte av kontaktpersoner. Ett sådant meddelande ska lämnas senast 14 dagar efter det att förändringen genomfördes.
+**2 §** Den som är kvotpliktig är skyldig att utan begäran meddela Statens energimyndighet om andra förändringar i förhållande till vad som anmälts för registrering av kvotplikt, såsom ändring av innehavares adress, telefonnummer eller byte av kontaktpersoner. Ett sådant meddelande ska lämnas senast 14 dagar efter det att förändringen genomfördes.
 
-Allmänna råd till föreskrifter om elcertifikat (STEMFS 2026:xx) Generellt:
+Allmänna råd till föreskrifter om elcertifikat (STEMFS 2026:4) Generellt:
 
-Ansökan, anmälan eller deklaration kan ske genom Statens ­energimyndighets IT-stöd för elcertifikat (Eugen). Det förutsätter att behörig företrädare har elektronisk identitet så att handlingar kan signeras elektroniskt. I de fall en ansökan, deklaration eller anmälan till Statens energimyndighet sker genom ombud, bör ombudets behörighetshandlingar, såsom fullmakt i original, lämnas in samtidigt med ansökan eller anmälan. ­Fullmaktshandling kan hämtas på Statens energimyndighets webbplats eller beställas från ­myndigheten.
+Ansökan, anmälan eller deklaration kan ske genom Statens energimyndighets IT­stöd för elcertifikat (Eugen). Det förutsätter att behörig företrädare har elektronisk identitet så att handlingar kan signeras elektroniskt. I de fall en ansökan, deklaration eller anmälan till Statens energimyndighet sker genom ombud, bör ombudets behörighetshandlingar, såsom fullmakt i original, lämnas in samtidigt med ansökan eller anmälan. Fullmaktshandling kan hämtas på Statens energimyndighets webbplats eller beställas från myndigheten.
 
 Till 2 kap. 2 § Ansökan om förhandsbesked
 
-Ett beslut om förhandsbesked innehåller de villkor som måste vara uppfyllda för att ett beslut om godkännande för tilldelning av elcertifikat ska kunna ­fattas. När anläggningen tagits i drift efter det att de omfattande ombyggnader eller andra investeringar i anläggningen som föranledde ansökan om förhandsbesked är slutförda kan innehavaren ansöka om godkännande av anläggningen för tilldelning av elcertifikat.
+Ett beslut om förhandsbesked innehåller de villkor som måste vara uppfyllda för att ett beslut om godkännande för tilldelning av elcertifikat ska kunna fattas. När anläggningen tagits i drift efter det att de omfattande ombyggnader eller andra investeringar i anläggningen som föranledde ansökan om förhandsbesked är slutförda kan innehavaren ansöka om godkännande av anläggningen för tilldelning av elcertifikat.
 
 Till 2 kap. 3 § Anmälan om kvotplikt
 

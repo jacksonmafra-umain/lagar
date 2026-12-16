@@ -57,7 +57,7 @@
       {
         "name": "CSNFS",
         "status": "collected",
-        "documents": 63,
+        "documents": 64,
         "url": "https://www.csn.se/om-csn/lag-och-ratt/forfattningssamling",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/162",
         "description": null,
@@ -147,7 +147,7 @@
       {
         "name": "IAFFS",
         "status": "collected",
-        "documents": 3,
+        "documents": 4,
         "url": "https://www.iaf.se/Lag-ratt/Foreskrifter/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/171",
         "description": null,
@@ -167,7 +167,7 @@
       {
         "name": "KAMFS",
         "status": "collected",
-        "documents": 74,
+        "documents": 76,
         "url": "https://www.kammarkollegiet.se/om-oss/kammarkollegiets-forfattningssamling-kamfs",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/173",
         "description": null,
@@ -267,7 +267,7 @@
       {
         "name": "MCFFS",
         "status": "collected",
-        "documents": 11,
+        "documents": 13,
         "url": "https://www.mcf.se/sv/regler/om-regler/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/184",
         "description": "I Myndigheten för civilt försvars författningssamling (MCFFS) ingår även regler utgivna av de tidigare myndigheterna MSB (MSBFS) Statens räddningsverk (SRVFS), Krisberedskapsmyndigheten (KBMFS) och Sprängämnesinspektionen (SÄIFS).",
@@ -407,7 +407,7 @@
       {
         "name": "SCB-FS",
         "status": "collected",
-        "documents": 52,
+        "documents": 56,
         "url": "https://www.scb.se/om-scb/scbs-verksamhet/regelverk-och-policyer/foreskrifter/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/199",
         "description": "Föreskrifter om uppgiftsskyldighet till statistik, kvalitet och tillgängliggörande av statistik.",
@@ -487,7 +487,7 @@
       {
         "name": "STEMFS",
         "status": "collected",
-        "documents": 70,
+        "documents": 72,
         "url": "https://energimyndigheten.a-w2m.se/System/TemplateNavigate.aspx?p=Arkitektkopia&l=t&view=672&cat=%2FF%C3%B6reskrifter",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/209",
         "description": "Föreskrifter om bland annat försörjningsberedskap och säkerhetsskydd för olika energislag, klimat och hållbarhet på energiområdet, elcertifikat med mera.",

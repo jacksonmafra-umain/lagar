@@ -7,7 +7,7 @@ number: "STEMFS 2011:4"
 issued: "2011-12-12"
 in_force: "2012-01-01"
 repealed: null
-amended_by: []
+amended_by: ["STEMFS 2016:2"]
 amended_through: null
 reprinted_by: []
 ministry: null
@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=f51b14e6438f499facd9b3b9d2e4b649&res=112a553113dd4e2cad9ae9026f7ba8ac&lr=False&fn=STEMFS%202011_4webb.pdf&elp=portal&elt=t&eloid=f51b14e6438f499facd9b3b9d2e4b649"
 source_sha256: "11430ae715f0ed36f9d64e5bb227fb5bc1d7c4581bb2483e98e7cae12f74b244"
-fetched_at: "2026-10-30T15:28:38Z"
+fetched_at: "2026-12-16T16:58:39Z"
 issuer: "Statens energimyndighet"
 ---
 # Statens energimyndighets föreskrifter och allmänna råd om elcertifikat STEMFS 2011:4
@@ -27,6 +27,10 @@ Beslutad: 2011-12-12
 Utkom från tryck: 2011-12-29  
 Ikraftträdande: 2012-01-01  
 Version: Grundförfattning
+
+## Ändringsförfattningar
+
+- STEMFS 2016:2
 
 ## Dokument
 
