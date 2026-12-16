@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T16:07:30Z",
- "documents": 55291,
+ "generated_at": "2026-12-16T18:34:02Z",
+ "documents": 55304,
  "layers": {
   "fundamental": {
    "documents": 4,
@@ -59,23 +59,23 @@
    }
   },
   "agency": {
-   "documents": 5509,
+   "documents": 5522,
    "types": {
     "agency_regulation": {
-     "documents": 5509,
-     "sections": 61692,
-     "words": 14397405
+     "documents": 5522,
+     "sections": 61756,
+     "words": 15417604
     }
    },
    "issuers": 77,
    "text": {
-    "web": 294,
-    "pdf": 4463,
+    "web": 298,
+    "pdf": 4472,
     "ocr": 740,
     "none": 12
    },
    "hosts": {
-    "foreskrifter.riksarkivet.se": 1365,
+    "foreskrifter.riksarkivet.se": 1366,
     "skolfs.skolverket.se": 965,
     "transportstyrelsen.se": 709,
     "lagrummet.forsakringskassan.se": 368,
@@ -85,13 +85,13 @@
     "socialstyrelsen.se": 126,
     "fi.se": 121,
     "pensionsmyndigheten.se": 83,
+    "mcf.se": 80,
     "polisen.se": 80,
-    "mcf.se": 78,
-    "kammarkollegiet.se": 74,
-    "energimyndigheten.a-w2m.se": 70,
-    "csn.se": 63,
+    "kammarkollegiet.se": 76,
+    "energimyndigheten.a-w2m.se": 72,
+    "csn.se": 64,
     "forsvarsmakten.se": 61,
-    "scb.se": 52,
+    "scb.se": 56,
     "folkhalsomyndigheten.se": 49,
     "sjofartsverket.se": 48,
     "livsmedelsverket.se": 45,
@@ -129,11 +129,11 @@
     "ivo.se": 5,
     "sgu.se": 5,
     "upphandlingsmyndigheten.se": 5,
+    "iaf.se": 4,
     "kustbevakningen.se": 4,
     "kommerskollegium.se": 4,
     "mediemyndigheten.se": 4,
     "elsakerhetsverket.se": 3,
-    "iaf.se": 3,
     "kemi.se": 3,
     "tillvaxtanalys.se": 3,
     "pliktverket.se": 3,
@@ -561,8 +561,8 @@
   }
  },
  "text": {
-  "web": 32611,
-  "pdf": 20713,
+  "web": 32615,
+  "pdf": 20722,
   "ocr": 1498,
   "none": 469
  },
@@ -585,7 +585,7 @@
  "pdf": {
   "agency": {
    "issuers": 75,
-   "documents": 5433,
+   "documents": 5446,
    "issuers_with_scans": 12,
    "scanned": 743,
    "ocr": 740,
@@ -618,8 +618,8 @@
  },
  "pdf_issuers": {
   "agency: Centrala studiestödsnämnden": {
-   "documents": 63,
-   "pdf": 59,
+   "documents": 64,
+   "pdf": 60,
    "ocr": 4,
    "scanned": 4
   },
@@ -655,10 +655,10 @@
    "scanned": 3
   },
   "agency: Riksarkivet": {
-   "documents": 1365,
+   "documents": 1366,
    "ocr": 705,
    "scanned": 707,
-   "pdf": 658,
+   "pdf": 659,
    "none": 2
   },
   "agency: Sametinget": {
@@ -681,8 +681,8 @@
    "none": 1
   },
   "agency: Statens energimyndighet": {
-   "documents": 70,
-   "pdf": 67,
+   "documents": 72,
+   "pdf": 69,
    "ocr": 3,
    "scanned": 3
   },
@@ -1709,17 +1709,17 @@
  },
  "quality": {
   "audit": {
-   "documents": 55291,
+   "documents": 55304,
    "schema_errors": 0,
    "duplicate_ids": 0,
    "path_mismatches": 0,
    "text_quality_flags": {
-    "replacement_character": 98,
+    "replacement_character": 100,
     "short_body": 555,
     "print_only": 264
    },
-   "unresolved_references": 40199,
-   "references": 40260
+   "unresolved_references": 40204,
+   "references": 40265
   },
   "sfs_pdf_verification": {
    "statuses": {
