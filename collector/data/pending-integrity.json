@@ -49,10 +49,10 @@
       "unknown": 426
     }
   },
-  "documents": 55234,
+  "documents": 55235,
   "duplicate_ids": [],
   "fsck": null,
-  "generated_at": "2026-12-14T23:35:08Z",
+  "generated_at": "2026-12-16T01:22:23Z",
   "path_mismatches": [],
   "schema_errors": [],
   "text_quality": [
@@ -3790,6 +3790,11 @@
       "flag": "short_body",
       "id": "sfs-n2026-11",
       "path": "sfs/ordinances/n2026-11.md"
+    },
+    {
+      "flag": "print_only",
+      "id": "sfs-n2026-12",
+      "path": "sfs/ordinances/n2026-12.md"
     },
     {
       "flag": "print_only",
