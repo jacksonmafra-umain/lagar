@@ -1538,6 +1538,28 @@
       ]
     },
     {
+      "number": "CSNFS 2026:3",
+      "detail_url": "https://www.csn.se/download/18.260155571a250b4f88573/1797320165922/2026:3%20Centrala%20studiest%C3%B6dsn%C3%A4mndens%20meddelande%20om%20regleringstal%202026.pdf",
+      "files": [
+        {
+          "label": "CSNFS 2026:3",
+          "url": "https://www.csn.se/download/18.260155571a250b4f88573/1797320165922/2026:3%20Centrala%20studiest%C3%B6dsn%C3%A4mndens%20meddelande%20om%20regleringstal%202026.pdf",
+          "bytes": 88241,
+          "sha256": "044ac43832d6fdcc2699dc57649f1ba74783f428ddc61b5d8047f19ed8bce72d",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-16T16:05:25Z"
+        },
+        {
+          "label": "CSNFS 2026:3",
+          "url": "https://www.csn.se/download/18.260155571a250b4f88574/1797320346900/2026:3%20Centrala%20studiest%C3%B6dsn%C3%A4mndens%20meddelande%20om%20regleringstal%202026.pdf",
+          "bytes": 88241,
+          "sha256": "044ac43832d6fdcc2699dc57649f1ba74783f428ddc61b5d8047f19ed8bce72d",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-16T16:05:26Z"
+        }
+      ]
+    },
+    {
       "number": "DVFS 1987:3",
       "detail_url": "https://www.domstol.se/om-sveriges-domstolar/for-dig-som-aktor-i-domstol/stod-for-aktorer-i-domstol/dvfs/1987/dvfs-19873/",
       "files": [
@@ -8277,7 +8299,7 @@
           "bytes": 47853,
           "sha256": "4fb840de5d507add78dbbc2630e5cc4ffb7787d1cf83017ce211066bb7677b8b",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-12-09T19:29:57Z"
+          "retrieved_at": "2026-12-16T16:19:19Z"
         }
       ]
     },
@@ -17666,6 +17688,20 @@
       ]
     },
     {
+      "number": "IAFFS 2026:1",
+      "detail_url": "https://www.iaf.se/globalassets/dokument/foreskrifter/iaffs-2026-1.pdf",
+      "files": [
+        {
+          "label": "IAFFS 2026:1",
+          "url": "https://www.iaf.se/globalassets/dokument/foreskrifter/iaffs-2026-1.pdf",
+          "bytes": 270101,
+          "sha256": "758fa3b80d7a17fa669a58601c406940f4c8aaf394a298d79913858d1ad662a0",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-16T16:03:48Z"
+        }
+      ]
+    },
+    {
       "number": "IMYFS 2024:1",
       "detail_url": "https://www.imy.se/link/54bce19c04bc4f85bd60844fec293e67.aspx",
       "files": [
@@ -18992,6 +19028,34 @@
           "sha256": "48c84c0cddc0a32e29ad713f39cbcc2bdcbe99136b88be6ee4229ab929d4b82c",
           "content_type": "application/pdf",
           "retrieved_at": "2026-10-30T08:35:58Z"
+        }
+      ]
+    },
+    {
+      "number": "KAMFS 2026:6",
+      "detail_url": "https://www.kammarkollegiet.se/download/18.2c42b44d1a235a7dabd15ac3/1797343771418/Fo%CC%88reskrifter%20om%20avgiftssats%20fo%CC%88r%20begravningsavgift%20a%CC%8Ar%202027_KAMFS_2026_6_k2.pdf",
+      "files": [
+        {
+          "label": "KAMFS 2026:6",
+          "url": "https://www.kammarkollegiet.se/download/18.2c42b44d1a235a7dabd15ac3/1797343771418/Fo%CC%88reskrifter%20om%20avgiftssats%20fo%CC%88r%20begravningsavgift%20a%CC%8Ar%202027_KAMFS_2026_6_k2.pdf",
+          "bytes": 104240,
+          "sha256": "7a8c3d8bb79bbad9e180f52bec634fe05724e9e3eecda763931848219621a0c3",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-16T18:10:51Z"
+        }
+      ]
+    },
+    {
+      "number": "KAMFS 2026:7",
+      "detail_url": "https://www.kammarkollegiet.se/download/18.2c42b44d1a235a7dabd15ac7/1797343943292/Kammarkollegiets%20fo%CC%88reskrifter%20om%20ersa%CC%88ttningsbelopp%20fo%CC%88r%20gravsa%CC%88ttning%202027-2031_KAMFS_2026_7_k4.pdf",
+      "files": [
+        {
+          "label": "KAMFS 2026:7",
+          "url": "https://www.kammarkollegiet.se/download/18.2c42b44d1a235a7dabd15ac7/1797343943292/Kammarkollegiets%20fo%CC%88reskrifter%20om%20ersa%CC%88ttningsbelopp%20fo%CC%88r%20gravsa%CC%88ttning%202027-2031_KAMFS_2026_7_k4.pdf",
+          "bytes": 114086,
+          "sha256": "13894e9d85a3520cac1faf623c762daebdfd03320a6d3850e7084aabd2c98441",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-16T18:10:45Z"
         }
       ]
     },
@@ -21457,29 +21521,29 @@
     },
     {
       "number": "LIVSFS 2010:10",
-      "detail_url": "https://www.livsmedelsverket.se/4aab9e/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2010/livsfs-2010-10-ej-kons.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4af0a6/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2010/livsfs-2010-10-ej-kons.pdf",
       "files": [
         {
           "label": "LIVSFS 2010:10",
-          "url": "https://www.livsmedelsverket.se/4aab9e/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2010/livsfs-2010-10-ej-kons.pdf",
+          "url": "https://www.livsmedelsverket.se/4af0a6/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2010/livsfs-2010-10-ej-kons.pdf",
           "bytes": 10126,
           "sha256": "30aaef509f992c24f5b483462f690815192a8370424bf88aa0aa7a13ebf93490",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-12-09T19:17:10Z"
+          "retrieved_at": "2026-12-16T16:08:15Z"
         }
       ]
     },
     {
       "number": "LIVSFS 2011:12",
-      "detail_url": "https://www.livsmedelsverket.se/4aab9b/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2011/livsfs-2011-12-ej-kons.pdf",
+      "detail_url": "https://www.livsmedelsverket.se/4af0e1/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2011/livsfs-2011-12-ej-kons.pdf",
       "files": [
         {
           "label": "LIVSFS 2011:12",
-          "url": "https://www.livsmedelsverket.se/4aab9b/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2011/livsfs-2011-12-ej-kons.pdf",
+          "url": "https://www.livsmedelsverket.se/4af0e1/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2011/livsfs-2011-12-ej-kons.pdf",
           "bytes": 44621,
           "sha256": "fcebb4b50a5abf3950fa424e7c82a8a38a2be0b086a3e5ace3abc8bea0a4b806",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-12-09T19:17:08Z"
+          "retrieved_at": "2026-12-16T16:08:13Z"
         }
       ]
     },
@@ -22272,6 +22336,34 @@
           "sha256": "6b0e0617cb3453539b78fdf77814c594d5659f85b3a0e400b883ed69ebb8eeda",
           "content_type": "application/pdf",
           "retrieved_at": "2026-10-30T08:41:38Z"
+        }
+      ]
+    },
+    {
+      "number": "MCFFS 2026:15",
+      "detail_url": "https://www.mcf.se/sv/regler/gallande-regler/mcffs-202615/",
+      "files": [
+        {
+          "label": "MCFFS 2026:15 föreskrifter om transport av farligt gods på väg och i terräng",
+          "url": "https://www.mcf.se/contentassets/8118a59786fa4e9293bed1b408a48902/adr-s-2027-mcffs-2026-15.pdf",
+          "bytes": 12935806,
+          "sha256": "02c572fb10647577901130ddb390b1cac37aefac074723f48547d41eeb7ddd18",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-16T18:13:26Z"
+        }
+      ]
+    },
+    {
+      "number": "MCFFS 2026:16",
+      "detail_url": "https://www.mcf.se/sv/regler/gallande-regler/mcffs-202616/",
+      "files": [
+        {
+          "label": "MCFFS 2026:16 föreskrifter om transport av farligt gods på järnväg",
+          "url": "https://www.mcf.se/contentassets/d598197abd56495eba4e5dbd89eac263/rid-s-2027-mcffs-2026-16.pdf",
+          "bytes": 14847902,
+          "sha256": "784268e0c7aa6731137891b4d4906f8c70461d1cb14bc187820265754e5bf408",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-16T18:13:20Z"
         }
       ]
     },
@@ -47496,6 +47588,20 @@
       ]
     },
     {
+      "number": "RA-MS 2022:12",
+      "detail_url": "https://foreskrifter.riksarkivet.se/api/rams/pdf/rams%2FRA-MS%202022-12.pdf",
+      "files": [
+        {
+          "label": "RA-MS 2022:12",
+          "url": "https://foreskrifter.riksarkivet.se/api/rams/pdf/rams%2FRA-MS%202022-12.pdf",
+          "bytes": 36421,
+          "sha256": "0eb8028e663bef71cc40b2cc14cff44ffbe8e63397f4c2308f696581898ad48b",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-16T17:03:42Z"
+        }
+      ]
+    },
+    {
       "number": "RA-MS 2022:19",
       "detail_url": "https://foreskrifter.riksarkivet.se/api/rams/pdf/rams%2FRA-MS%202022-19.PDF",
       "files": [
@@ -52792,6 +52898,14 @@
           "retrieved_at": "2026-10-31T00:07:45Z"
         },
         {
+          "label": "FKFS 2026:14",
+          "url": "https://lagrummet.forsakringskassan.se/download/18.5fa508eb1a22eeff6a41fc4/1796999318793/AFKFS2614.pdf",
+          "bytes": 69957,
+          "sha256": "a46d3aebd84728a972847483bf3ee327837c6e95f7d30be7f6539076b42baef7",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-16T16:32:10Z"
+        },
+        {
           "label": "FKFS 2023:15",
           "url": "https://lagrummet.forsakringskassan.se/download/18.3333ce9d18b422bee802e/1698303989736/AFKFS2315.pdf",
           "bytes": 30903,
@@ -56314,6 +56428,62 @@
           "sha256": "d00c7d49de494d93cf91d0139ec45aa2a0647cb81843a8c8275f12725d667508",
           "content_type": "application/pdf",
           "retrieved_at": "2026-12-09T19:57:21Z"
+        }
+      ]
+    },
+    {
+      "number": "SCB-FS 2026:22",
+      "detail_url": "https://www.scb.se/link/8c2167b5467e4733978f538c2b907cc5.aspx",
+      "files": [
+        {
+          "label": "SCB-FS 2026:22",
+          "url": "https://www.scb.se/contentassets/4a9b6bebe4664e50a3d1fc1d6a4d0386/93031_foreskrift_scb-fs_2026-22_trycks_11_dec_2-sid_pdfkorr.pdf",
+          "bytes": 129749,
+          "sha256": "176ad940dd3db2705fb2631efacf77fcc6053aa81becf1280b6f1f9fafaec6b2",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-16T16:46:33Z"
+        }
+      ]
+    },
+    {
+      "number": "SCB-FS 2026:23",
+      "detail_url": "https://www.scb.se/link/8241074abdaf47adb140041853082c9a.aspx",
+      "files": [
+        {
+          "label": "SCB-FS 2026:23",
+          "url": "https://www.scb.se/contentassets/ed529e910d1c4d5693311ea87baa4c8a/93062_foreskrift_scb-fs_2026-23_trycks_11_dec_8-sid_pdfkorr.pdf",
+          "bytes": 361887,
+          "sha256": "b7583583d2ef69cf6865c2b8212979c5dcef782677a56f32af0639438dafe85c",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-16T16:46:35Z"
+        }
+      ]
+    },
+    {
+      "number": "SCB-FS 2026:24",
+      "detail_url": "https://www.scb.se/link/4f7c01ae69914d9092f7ff5260151b5b.aspx",
+      "files": [
+        {
+          "label": "SCB-FS 2026:24",
+          "url": "https://www.scb.se/contentassets/55876baf6daa4523a54f2907e907dd7e/93067_foreskrift_scb-fs_2026-24_trycks_11-dec_60-sid_pdfkorr.pdf",
+          "bytes": 1014510,
+          "sha256": "9e977dea3d48d157cd33bd5e94267c7e8eca32fca51ac71ad859dd62eabd4bf9",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-16T16:46:39Z"
+        }
+      ]
+    },
+    {
+      "number": "SCB-FS 2026:25",
+      "detail_url": "https://www.scb.se/link/b6b07a97eb424dda8e19abd8e56d8ae7.aspx",
+      "files": [
+        {
+          "label": "SCB-FS 2026:25",
+          "url": "https://www.scb.se/contentassets/f3796f398dfd40ac9449acc131a4462c/93068_foreskrift_scb-fs_2026-25_trycks_11_dec_28-sid_pdfkorr.pdf",
+          "bytes": 627674,
+          "sha256": "676a628723c6b2c35a90c9fbef8c112f69884b312061c83d3dc9f0f1e2f3917f",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-16T16:46:41Z"
         }
       ]
     },
@@ -77950,15 +78120,15 @@
     },
     {
       "number": "STEMFS 2026:4",
-      "detail_url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=08319cb820f2479d8db0f6253c512e63&res=3b8ab5190400455fb07fdca32fe3f04f&lr=False&fn=STEMFS%202026_4webb.pdf&elp=portal&elt=t&eloid=08319cb820f2479d8db0f6253c512e63",
+      "detail_url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=08319cb820f2479d8db0f6253c512e63&res=ea7b0601c4c847f5a310f3e455578435&lr=False&fn=STEMFS%202026_4webb.pdf&elp=portal&elt=t&eloid=08319cb820f2479d8db0f6253c512e63",
       "files": [
         {
           "label": "STEMFS 2026:4",
-          "url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=08319cb820f2479d8db0f6253c512e63&res=3b8ab5190400455fb07fdca32fe3f04f&lr=False&fn=STEMFS%202026_4webb.pdf&elp=portal&elt=t&eloid=08319cb820f2479d8db0f6253c512e63",
-          "bytes": 850899,
-          "sha256": "a8e9886c8c54809d3e142ec4efcb0eaf319133da7c851003acd414185316366e",
+          "url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=08319cb820f2479d8db0f6253c512e63&res=ea7b0601c4c847f5a310f3e455578435&lr=False&fn=STEMFS%202026_4webb.pdf&elp=portal&elt=t&eloid=08319cb820f2479d8db0f6253c512e63",
+          "bytes": 875141,
+          "sha256": "d6d35a05c8a18e05a74e415249be6c227953897e2b8e5400b4fc07eb64528fee",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-12-09T19:58:11Z"
+          "retrieved_at": "2026-12-16T16:47:48Z"
         }
       ]
     },
@@ -78001,6 +78171,34 @@
           "sha256": "fc7f58de54370a6b6e3bbbee0a59494022e2dc8bc78638316224e8b713086ad6",
           "content_type": "application/pdf",
           "retrieved_at": "2026-12-09T19:58:00Z"
+        }
+      ]
+    },
+    {
+      "number": "STEMFS 2026:8",
+      "detail_url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=dc871649f94d4829a2a23d862d40fbca&res=eca39b063b3f4c52becfa9854d90176a&lr=False&fn=STEMFS%202026_8webb.pdf&elp=portal&elt=t&eloid=dc871649f94d4829a2a23d862d40fbca",
+      "files": [
+        {
+          "label": "STEMFS 2026:8",
+          "url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=dc871649f94d4829a2a23d862d40fbca&res=eca39b063b3f4c52becfa9854d90176a&lr=False&fn=STEMFS%202026_8webb.pdf&elp=portal&elt=t&eloid=dc871649f94d4829a2a23d862d40fbca",
+          "bytes": 490961,
+          "sha256": "6d4cfd979108866c0ea3a4a6d9a4ad9624779ffc4f635698296b769568931048",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-16T16:47:58Z"
+        }
+      ]
+    },
+    {
+      "number": "STEMFS 2026:9",
+      "detail_url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=3df0f9fdba56422188cfd494b834753b&res=5e2a19eb6e7d4bd1a86086ab259e5e4e&lr=False&fn=STEMFS%202026_9webb.pdf&elp=portal&elt=t&eloid=3df0f9fdba56422188cfd494b834753b",
+      "files": [
+        {
+          "label": "STEMFS 2026:9",
+          "url": "https://energimyndigheten.a-w2m.se/Arkitektkopia/GetTemplateResource/121?id=3df0f9fdba56422188cfd494b834753b&res=5e2a19eb6e7d4bd1a86086ab259e5e4e&lr=False&fn=STEMFS%202026_9webb.pdf&elp=portal&elt=t&eloid=3df0f9fdba56422188cfd494b834753b",
+          "bytes": 186141,
+          "sha256": "19bed8b06b7c2388bd0f3cd0b17e2f7598d2fe77d1ef830850ff02e6609a1e06",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-16T16:47:18Z"
         }
       ]
     },
@@ -90842,6 +91040,14 @@
       "number": "TSFS 2026:60",
       "detail_url": "https://www.transportstyrelsen.se/sv/om-oss/dina-rattigheter-lagar-och-regler/forfattningssamling/ts-foreskrifter-i-nummerordning/2026/details?RuleNumber=2026:60&ruleprefix=TSFS",
       "files": [
+        {
+          "label": "TSFS 2026:60 (konsoliderad version)",
+          "url": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60k.pdf",
+          "bytes": 6932216,
+          "sha256": "a9b6581bb0ba931b04153be6638ed0306dddaff66ce560b31a2feaf06dbb2183",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-16T16:39:02Z"
+        },
         {
           "label": "TSFS 2026:60",
           "url": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_60.pdf",
