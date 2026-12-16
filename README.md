@@ -15,7 +15,7 @@ apps for Android, iOS and the web.
 | layer | collected | target | % |
 | --- | ---: | ---: | ---: |
 | Fundamental laws | 4 | 4 | 100.0% |
-| SFS (statutes and ordinances) (2 series) | 14982 | 15082 | 99.3% |
+| SFS (statutes and ordinances) (2 series) | 14983 | 15082 | 99.3% |
 | Agency regulations (80 series) | 5509 | 5513 | 99.3% |
 | Case law | 16514 | 16640 | 99.2% |
 | EU law (2 series) | 676 | 681 | 99.3% |
