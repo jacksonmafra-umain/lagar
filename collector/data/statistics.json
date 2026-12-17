@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:34:02Z",
+ "generated_at": "2026-12-17T11:46:35Z",
  "documents": 55304,
  "layers": {
   "fundamental": {
@@ -7,8 +7,8 @@
    "types": {
     "fundamental_law": {
      "documents": 4,
-     "sections": 907,
-     "words": 61455
+     "sections": 1012,
+     "words": 69689
     }
    },
    "issuers": 1,
@@ -1718,8 +1718,8 @@
     "short_body": 555,
     "print_only": 264
    },
-   "unresolved_references": 40204,
-   "references": 40265
+   "unresolved_references": 40205,
+   "references": 40266
   },
   "sfs_pdf_verification": {
    "statuses": {
