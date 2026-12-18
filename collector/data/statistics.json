@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:48:25Z",
+ "generated_at": "2026-12-18T10:50:09Z",
  "documents": 55304,
  "layers": {
   "fundamental": {
@@ -2270,16 +2270,79 @@
   },
   "links": {
    "checked": 66,
-   "ok": 65,
+   "ok": 56,
    "moved": [],
    "dead": [],
    "failed": [
+    {
+     "slug": "asyl",
+     "source": "https://www.migrationsverket.se/du-vill-ansoka/internationellt-skydd-asyl.html",
+     "result": "error",
+     "status": null,
+     "error": "https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>"
+    },
+    {
+     "slug": "forskola",
+     "source": "https://www.skolverket.se/styrning-och-ansvar/regler-och-ansvar/ansvar-i-skolfragor/ratt-till-forskola",
+     "result": "error",
+     "status": null,
+     "error": "https://www.skolverket.se/robots.txt: <urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+     "slug": "framlingspass-resedokument",
+     "source": "https://www.migrationsverket.se/du-vill-ansoka/framlingspass-och-resedokument.html",
+     "result": "error",
+     "status": null,
+     "error": "https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>"
+    },
     {
      "slug": "hemtjanst",
      "source": "https://aldreguiden.se/mer-om-aldreomsorg/rattigheter/",
      "result": "error",
      "status": null,
      "error": "https://aldreguiden.se/robots.txt redirects to another host: https://www.aldreguiden.se/robots.txt"
+    },
+    {
+     "slug": "permanent-uppehallstillstand",
+     "source": "https://www.migrationsverket.se/du-vill-ansoka/permanent-uppehallstillstand.html",
+     "result": "error",
+     "status": null,
+     "error": "https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>"
+    },
+    {
+     "slug": "svenskt-medborgarskap",
+     "source": "https://www.migrationsverket.se/du-vill-ansoka/svenskt-medborgarskap.html",
+     "result": "error",
+     "status": null,
+     "error": "https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>"
+    },
+    {
+     "slug": "uppehallstillstand-arbete",
+     "source": "https://www.migrationsverket.se/du-vill-ansoka/arbeta.html",
+     "result": "error",
+     "status": null,
+     "error": "https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>"
+    },
+    {
+     "slug": "uppehallstillstand-familj",
+     "source": "https://www.migrationsverket.se/du-vill-ansoka/bo-med-nagon.html",
+     "result": "error",
+     "status": null,
+     "error": "https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>"
+    },
+    {
+     "slug": "uppehallstillstand-studier",
+     "source": "https://www.migrationsverket.se/du-vill-ansoka/studera.html",
+     "result": "error",
+     "status": null,
+     "error": "https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>"
+    },
+    {
+     "slug": "visering-besok",
+     "source": "https://www.migrationsverket.se/du-vill-ansoka/besoka-sverige.html",
+     "result": "error",
+     "status": null,
+     "error": "https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>"
     }
    ]
   }
