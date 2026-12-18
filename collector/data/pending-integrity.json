@@ -13,8 +13,8 @@
         "1920:859",
         "1921:21"
       ],
-      "total": 34047,
-      "unknown": 34023
+      "total": 34055,
+      "unknown": 34031
     },
     "amended_through": {
       "sample": [
@@ -49,10 +49,10 @@
       "unknown": 426
     }
   },
-  "documents": 55304,
+  "documents": 55305,
   "duplicate_ids": [],
   "fsck": null,
-  "generated_at": "2026-12-18T10:51:26Z",
+  "generated_at": "2026-12-18T11:27:50Z",
   "path_mismatches": [],
   "schema_errors": [],
   "text_quality": [
