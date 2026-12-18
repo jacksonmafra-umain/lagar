@@ -191,7 +191,7 @@ Targets:
 
 ## Integrity
 
-Audit of 55304 documents (2026-12-17T11:48:04Z):
+Audit of 55304 documents (2026-12-18T10:51:26Z):
 
 - schema errors: 0
 - duplicate ids: 0
@@ -201,6 +201,6 @@ Audit of 55304 documents (2026-12-17T11:48:04Z):
 
 ## Public service links
 
-66 source pages checked: 65 ok, 0 moved, 0 dead, 1 failed (`sources/services-manifest.json`); details in [STATISTICS.md](STATISTICS.md).
+66 source pages checked: 56 ok, 0 moved, 0 dead, 10 failed (`sources/services-manifest.json`); details in [STATISTICS.md](STATISTICS.md).
 
-Failed: hemtjanst.
+Failed: asyl, forskola, framlingspass-resedokument, hemtjanst, permanent-uppehallstillstand, svenskt-medborgarskap, uppehallstillstand-arbete, uppehallstillstand-familj, uppehallstillstand-studier, visering-besok.

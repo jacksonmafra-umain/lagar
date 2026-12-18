@@ -1,6 +1,6 @@
 # Corpus statistics
 
-Generated 2026-12-17T11:48:25Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-18T10:51:43Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
@@ -368,11 +368,20 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 
 ### Source pages
 
-66 source pages checked: 65 ok, 0 moved, 0 dead, 1 failed (`sources/services-manifest.json`, written by the weekly services sync). A moved page redirects elsewhere and its curated `source` should be updated; a dead page answers 404 or 410; a failed page could not be read. The corpus keeps the last text read from a page that is moved, dead or failed.
+66 source pages checked: 56 ok, 0 moved, 0 dead, 10 failed (`sources/services-manifest.json`, written by the weekly services sync). A moved page redirects elsewhere and its curated `source` should be updated; a dead page answers 404 or 410; a failed page could not be read. The corpus keeps the last text read from a page that is moved, dead or failed.
 
 Failed:
 
+- asyl: https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)> (https://www.migrationsverket.se/du-vill-ansoka/internationellt-skydd-asyl.html)
+- forskola: https://www.skolverket.se/robots.txt: <urlopen error [Errno 101] Network is unreachable> (https://www.skolverket.se/styrning-och-ansvar/regler-och-ansvar/ansvar-i-skolfragor/ratt-till-forskola)
+- framlingspass-resedokument: https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)> (https://www.migrationsverket.se/du-vill-ansoka/framlingspass-och-resedokument.html)
 - hemtjanst: https://aldreguiden.se/robots.txt redirects to another host: https://www.aldreguiden.se/robots.txt (https://aldreguiden.se/mer-om-aldreomsorg/rattigheter/)
+- permanent-uppehallstillstand: https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)> (https://www.migrationsverket.se/du-vill-ansoka/permanent-uppehallstillstand.html)
+- svenskt-medborgarskap: https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)> (https://www.migrationsverket.se/du-vill-ansoka/svenskt-medborgarskap.html)
+- uppehallstillstand-arbete: https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)> (https://www.migrationsverket.se/du-vill-ansoka/arbeta.html)
+- uppehallstillstand-familj: https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)> (https://www.migrationsverket.se/du-vill-ansoka/bo-med-nagon.html)
+- uppehallstillstand-studier: https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)> (https://www.migrationsverket.se/du-vill-ansoka/studera.html)
+- visering-besok: https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)> (https://www.migrationsverket.se/du-vill-ansoka/besoka-sverige.html)
 
 ## Quality and accuracy
 
