@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:30:19Z",
+ "generated_at": "2026-12-18T11:40:30Z",
  "documents": 55305,
  "layers": {
   "fundamental": {
@@ -148,7 +148,7 @@
     "case_report": {
      "documents": 16439,
      "sections": 720,
-     "words": 55912723
+     "words": 55912739
     },
     "case_notice": {
      "documents": 76,
