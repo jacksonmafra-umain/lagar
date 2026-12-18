@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T10:51:43Z",
- "documents": 55304,
+ "generated_at": "2026-12-18T11:30:19Z",
+ "documents": 55305,
  "layers": {
   "fundamental": {
    "documents": 4,
@@ -23,22 +23,22 @@
    }
   },
   "sfs": {
-   "documents": 14983,
+   "documents": 14984,
    "types": {
     "act": {
-     "documents": 3006,
-     "sections": 93969,
-     "words": 8831973
+     "documents": 3007,
+     "sections": 94043,
+     "words": 8837489
     },
     "ordinance": {
      "documents": 6623,
-     "sections": 102485,
-     "words": 6944578
+     "sections": 102486,
+     "words": 6944621
     },
     "other_statute": {
      "documents": 1839,
-     "sections": 12488,
-     "words": 1350065
+     "sections": 12491,
+     "words": 1350430
     },
     "treaty": {
      "documents": 3515,
@@ -48,13 +48,13 @@
    },
    "issuers": 208,
    "text": {
-    "web": 14426,
+    "web": 14427,
     "pdf": 257,
     "ocr": 35,
     "none": 265
    },
    "hosts": {
-    "data.riksdagen.se": 11468,
+    "data.riksdagen.se": 11469,
     "regeringen.se": 3515
    }
   },
@@ -561,7 +561,7 @@
   }
  },
  "text": {
-  "web": 32615,
+  "web": 32616,
   "pdf": 20722,
   "ocr": 1498,
   "none": 469
@@ -1709,7 +1709,7 @@
  },
  "quality": {
   "audit": {
-   "documents": 55304,
+   "documents": 55305,
    "schema_errors": 0,
    "duplicate_ids": 0,
    "path_mismatches": 0,
@@ -1718,8 +1718,8 @@
     "short_body": 555,
     "print_only": 264
    },
-   "unresolved_references": 40205,
-   "references": 40266
+   "unresolved_references": 40213,
+   "references": 40274
   },
   "sfs_pdf_verification": {
    "statuses": {
