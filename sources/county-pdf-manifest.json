@@ -28302,10 +28302,10 @@
         {
           "bytes": 142774,
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T02:07:17Z",
+          "retrieved_at": "2026-12-21T12:24:49Z",
           "sha256": "6e7f0fb52e087d2d49407c3227c20aed66506d7b178fa9a8a25a0de825148958",
           "text": "extracted",
-          "url": "https://www.lansstyrelsen.se/download/18.531e1a571a0865dff1912874/1789120575869/06FS%202026-9%20f%C3%B6reskrifter%20om%20Kolbr%C3%A5nas%20naturreservat%20i%20Vetlanda%20kommun;.pdf"
+          "url": "https://www.lansstyrelsen.se/download/18.531e1a571a0865dff1912874/1789120575869/06FS%202026-9%20F%C3%B6reskrifter%20om%20Kolbr%C3%A5nas%20naturreservat%20i%20Vetlanda%20kommun;.pdf"
         }
       ],
       "number": "06FS 2026:9",
@@ -28317,10 +28317,10 @@
         {
           "bytes": 131467,
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T02:07:18Z",
+          "retrieved_at": "2026-12-21T12:24:50Z",
           "sha256": "acf6ff93e2f155f95a6b46f3f994f98662a882447e8f37f8e327e906a79fda10",
           "text": "extracted",
-          "url": "https://www.lansstyrelsen.se/download/18.531e1a571a0865dff19129a5/1789120728225/06FS%202026-10%20f%C3%B6reskrifter%20om%20Risaveds%20naturreservat%20i%20Habo%20kommun.pdf"
+          "url": "https://www.lansstyrelsen.se/download/18.531e1a571a0865dff19129a5/1789120728225/06FS%202026-10%20F%C3%B6reskrifter%20om%20Risaveds%20naturreservat%20i%20Habo%20kommun.pdf"
         }
       ],
       "number": "06FS 2026:10",
@@ -28370,6 +28370,111 @@
       ],
       "number": "06FS 2026:13",
       "published": "2026-11-13"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/jonkoping/om-oss/om-lansstyrelsen-i-jonkopings-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 121220,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-21T12:24:51Z",
+          "sha256": "1c21b30b93b70f6db34dd0a78d596802d81bc47eb619e57fd4fa5a81176033e3",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.7d0ff34f1a1c913c5211bf9d/1794562776866/06FS%202026-14%20F%C3%B6reskrifter%20om%20Lillahemsg%C3%B6lens%20naturreservat%20i%20Eksj%C3%B6%20kommun.pdf"
+        }
+      ],
+      "number": "06FS 2026:14",
+      "published": "2026-11-13"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/jonkoping/om-oss/om-lansstyrelsen-i-jonkopings-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 131208,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-21T12:24:52Z",
+          "sha256": "64130ec7dc4a148a602befaf7fe46be90c5ae5728002acd84ab3989bc0667fbc",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.4df4c9ea1a235a922e5dfd15/1797584855871/06FS%202026-15%20F%C3%B6reskrifter%20om%20Hustruskogens%20naturreservat%20i%20Vetlanda%20kommun.pdf"
+        }
+      ],
+      "number": "06FS 2026:15",
+      "published": "2026-12-18"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/jonkoping/om-oss/om-lansstyrelsen-i-jonkopings-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 132211,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-21T12:24:53Z",
+          "sha256": "12fccd3d7a1aedd24a8592b27643a66581aced4b0045ae778b0b63291b05b0da",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.4df4c9ea1a235a922e5dfd16/1797584855917/06FS%202026-16%20F%C3%B6reskrifter%20om%20B%C3%A4ckebob%C3%A4ckens%20naturreservat%20i%20Habo%20kommun.pdf"
+        }
+      ],
+      "number": "06FS 2026:16",
+      "published": "2026-12-18"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/jonkoping/om-oss/om-lansstyrelsen-i-jonkopings-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 132421,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-21T12:24:54Z",
+          "sha256": "e5fd8e19992cdef7d00b12b675aff434e6b0572a76ce6ad97ba49345e35b7a43",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.4df4c9ea1a235a922e5dfd17/1797584855939/06FS%202026-17%20F%C3%B6reskrifter%20om%20Stolpabergs%20naturreservat%20i%20Vetlanda%20kommun.pdf"
+        }
+      ],
+      "number": "06FS 2026:17",
+      "published": "2026-12-18"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/jonkoping/om-oss/om-lansstyrelsen-i-jonkopings-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 131128,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-21T12:24:55Z",
+          "sha256": "91ebb8462170f9853717bb60622d86b093e530258183e88b791875ad218e2fa9",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.4df4c9ea1a235a922e5dfd18/1797584855961/06FS%202026-18%20F%C3%B6reskrifter%20om%20Munkaskogs%20naturreservat%20i%20Habo%20kommun.pdf"
+        }
+      ],
+      "number": "06FS 2026:18",
+      "published": "2026-12-18"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/jonkoping/om-oss/om-lansstyrelsen-i-jonkopings-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 133492,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-21T12:24:57Z",
+          "sha256": "36a83b5cbfd756b3a5b06919e48715564c48e9cafa01ff8955a9d051214fc0e7",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.4df4c9ea1a235a922e5dfd19/1797584855996/06FS%202026-19%20F%C3%B6reskrifter%20om%20Huskvarnabergens%20naturreservat%20i%20J%C3%B6nk%C3%B6pings%20kommun.pdf"
+        }
+      ],
+      "number": "06FS 2026:19",
+      "published": "2026-12-18"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/jonkoping/om-oss/om-lansstyrelsen-i-jonkopings-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 133137,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-21T12:24:57Z",
+          "sha256": "54566501462992e00e874f06ff6444a143c533b66552c09763b78c4dea656242",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.4df4c9ea1a235a922e5dfd1a/1797584856026/06FS%202026-20%20F%C3%B6reskrifter%20om%20Isabergs%20naturreservat%20i%20Gislaveds%20kommun.pdf"
+        }
+      ],
+      "number": "06FS 2026:20",
+      "published": "2026-12-18"
     },
     {
       "detail_url": "https://www.lansstyrelsen.se/kronoberg/om-oss/om-lansstyrelsen-i-kronobergs-lan/lanets-forfattningssamling.html",
@@ -57142,6 +57247,21 @@
       "published": "2026-03-26"
     },
     {
+      "detail_url": "https://www.lansstyrelsen.se/gotland/om-oss/om-lansstyrelsen-i-gotlands-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 770495,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-21T12:25:15Z",
+          "sha256": "5b5f760de736b80b57db0837cd6381b36b98f91d64b1d52ad2587c91037e28c7",
+          "text": "ocr",
+          "url": "https://www.lansstyrelsen.se/download/18.661e9d8b1a2358b29eed688b/1797511976936/F%C3%B6rfattningssamling%20Asunden%20och%20Enholmens%20biotopskyddsomr%C3%A5den.pdf"
+        }
+      ],
+      "number": "09FS 2026:3",
+      "published": null
+    },
+    {
       "detail_url": "https://www.lansstyrelsen.se/blekinge/om-oss/om-lansstyrelsen-blekinge/lanets-forfattningssamling.html",
       "files": [
         {
@@ -81755,6 +81875,36 @@
       "published": "2026-12-02"
     },
     {
+      "detail_url": "https://www.lansstyrelsen.se/skane/om-oss/om-lansstyrelsen-skane/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 197606,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-21T12:25:41Z",
+          "sha256": "060837c6f76b4d0e54b1e53af9f4729bfdbe6952e26f9b5fb3cba3615919b274",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.7313d9e91a235a4c18df0ac6/1797407833523/FS%202026-23%20Naturreservat%20-%20Billingem%C3%B6lla%20-%20Esl%C3%B6vs%20och%20H%C3%B6%C3%B6rs%20kommuner.pdf"
+        }
+      ],
+      "number": "12FS 2026:23",
+      "published": "2026-12-16"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/skane/om-oss/om-lansstyrelsen-skane/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 172211,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-21T12:25:42Z",
+          "sha256": "cdbc46c104df1dcdc1eb16d6ca5e2c428db7633ecacf1be97a1313da1ec19679",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.7313d9e91a235a4c18df0ac7/1797407843368/FS%202026-24%20Naturreservat%20-%20Linder%C3%B6ds%C3%A5sens%20nordsluttning%20-%20Kristianstads%20och%20H%C3%A4ssleholms%20kommuner.pdf"
+        }
+      ],
+      "number": "12FS 2026:24",
+      "published": "2026-12-16"
+    },
+    {
       "detail_url": "https://www.lansstyrelsen.se/halland/om-oss/om-lansstyrelsen-i-hallands-lan/lanets-forfattningssamling/forfattningar-2021/forfattningar/2021-01-22-13-fs-20211.html",
       "files": [],
       "number": "13FS 2021:1",
@@ -85632,12 +85782,12 @@
       "detail_url": "https://www.lansstyrelsen.se/vastra-gotaland/om-oss/om-lansstyrelsen-vastra-gotaland/forfattningar.html",
       "files": [
         {
-          "bytes": 238134,
+          "bytes": 238595,
           "content_type": "application/pdf",
-          "retrieved_at": "2026-10-30T13:53:49Z",
-          "sha256": "7ef0095e80e83dd59efef0ddbb7f5f7706bd9be6cb2af1a6f256b89ae167dc7b",
+          "retrieved_at": "2026-12-21T12:26:23Z",
+          "sha256": "8f4e36a78ee1189bb708cc364b50f790b79b43752ad052dd445bda7fb73b3545",
           "text": "extracted",
-          "url": "https://www.lansstyrelsen.se/download/18.2f8110451975d2f3bc18f1f6/1750757504171/2025-26%20Tillst%C3%A5ndsplikt%20allm%C3%A4nna%20v%C3%A4gar%20V%C3%A4stra%20G%C3%B6talands%20l%C3%A4n.pdf"
+          "url": "https://www.lansstyrelsen.se/download/18.661e9d8b1a2358b29eec6df4/1797419169488/2025-26%20UPPH%C3%84VD%20Tillst%C3%A5ndsplikt%20allm%C3%A4nna%20v%C3%A4gar%20V%C3%A4stra%20G%C3%B6talands%20l%C3%A4n.pdf"
         }
       ],
       "number": "14FS 2025:26",
@@ -128749,6 +128899,21 @@
       "published": null
     },
     {
+      "detail_url": "https://www.lansstyrelsen.se/dalarna/om-oss/om-lansstyrelsen-i-dalarnas-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 353692,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-21T12:26:56Z",
+          "sha256": "14338df8459f8097ba6e4601f9b906853c9b9b03e80d7c3fc2f732781c07f343",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.2004e2211a27ed9983c10590/1797502658373/2026-22.pdf"
+        }
+      ],
+      "number": "20FS 2026:22",
+      "published": "2026-12-15"
+    },
+    {
       "detail_url": "https://www.lansstyrelsen.se/gavleborg/om-oss/om-lansstyrelsen-i-gavleborgs-lan/lanets-forfattningssamling/forfattningar-2019/forfattningssamling-2019/2023-06-20-21fs-20191.html",
       "files": [
         {
@@ -163455,6 +163620,66 @@
       ],
       "number": "23FS 2026:15",
       "published": "2026-12-14"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/jamtland/om-oss/om-lansstyrelsen-i-jamtlands-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 123149,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-21T12:27:52Z",
+          "sha256": "1e9e66b8b237b450a0e238d2fd93348a71a3e67d2893dd4c76a9f23a9ee39a76",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.7313d9e91a235a4c18de14dd/1797330999617/23FS%202026%2016%20Naturreservat%20Oldfl%C3%A5n-Ans%C3%A4tten.pdf"
+        }
+      ],
+      "number": "23FS 2026:16",
+      "published": "2026-12-15"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/jamtland/om-oss/om-lansstyrelsen-i-jamtlands-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 143164,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-21T12:27:53Z",
+          "sha256": "fcf8045916f7ca0298aaa72ddd5ff6d0ee2d857c6a63c30b55857c5e44df0ece",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.7313d9e91a235a4c18de14de/1797330999640/23FS%202026%2017%20Naturreservat%20Jougdadalens%20naturreservat.pdf"
+        }
+      ],
+      "number": "23FS 2026:17",
+      "published": "2026-12-15"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/jamtland/om-oss/om-lansstyrelsen-i-jamtlands-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 119680,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-21T12:27:54Z",
+          "sha256": "85cbb07960426e9fa2ff8228c8359202f12ef03cf4ec6a6cb9a33af410e154c2",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.7313d9e91a235a4c18de14df/1797330999663/23FS%202026%2018%20%C3%84ndringsf%C3%B6reskrift%20f%C3%B6r%20Bispg%C3%A5rden%20och%20Stuguns%20vattent%C3%A4kter%20i%20Ragunda%20kommun.pdf"
+        }
+      ],
+      "number": "23FS 2026:18",
+      "published": "2026-12-15"
+    },
+    {
+      "detail_url": "https://www.lansstyrelsen.se/jamtland/om-oss/om-lansstyrelsen-i-jamtlands-lan/lanets-forfattningssamling.html",
+      "files": [
+        {
+          "bytes": 131826,
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-21T12:27:55Z",
+          "sha256": "4512b58639e7b8caf3d872ea71e6c8f96948a5e2b60ff658653679500fbd98a9",
+          "text": "extracted",
+          "url": "https://www.lansstyrelsen.se/download/18.7313d9e91a235a4c18de209e/1797334495097/23FS%202026%2019%20Naturreservat%20Storh%C3%B6berget.pdf"
+        }
+      ],
+      "number": "23FS 2026:19",
+      "published": "2026-12-15"
     },
     {
       "detail_url": "https://www.lansstyrelsen.se/vasterbotten/om-oss/om-lansstyrelsen-i-vasterbottens-lan/lanets-forfattningssamling.html",

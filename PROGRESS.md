@@ -92,7 +92,7 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | sfs | SÖ treaties | 3515 | 3515 | counted | 100.0% |
 | eu | EU law (curated list) | 70 | 70 | curated | 100.0% |
 | eu | EU judgments | 606 | 611 | counted | 99.2% |
-| region | Regional regulations | 11745 | unknown | unknown | - |
+| region | Regional regulations | 11760 | unknown | unknown | - |
 | municipality | Municipal regulations | 5793 | unknown | unknown | - |
 | service | Public services | 66 | 66 | curated | 100.0% |
 
@@ -191,7 +191,7 @@ Targets:
 
 ## Integrity
 
-Audit of 55305 documents (2026-12-18T11:42:30Z):
+Audit of 55320 documents (2026-12-21T12:28:41Z):
 
 - schema errors: 0
 - duplicate ids: 0

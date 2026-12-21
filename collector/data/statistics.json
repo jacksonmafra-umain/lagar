@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T11:42:59Z",
- "documents": 55305,
+ "generated_at": "2026-12-21T12:28:55Z",
+ "documents": 55320,
  "layers": {
   "fundamental": {
    "documents": 4,
@@ -203,23 +203,23 @@
    }
   },
   "region": {
-   "documents": 11745,
+   "documents": 11760,
    "types": {
     "county_regulation": {
-     "documents": 11745,
-     "sections": 14367,
-     "words": 11056912
+     "documents": 11760,
+     "sections": 14368,
+     "words": 11064847
     }
    },
    "issuers": 21,
    "text": {
     "web": 428,
-    "pdf": 10855,
-    "ocr": 428,
+    "pdf": 10869,
+    "ocr": 429,
     "none": 34
    },
    "hosts": {
-    "lansstyrelsen.se": 11745
+    "lansstyrelsen.se": 11760
    }
   },
   "municipality": {
@@ -562,8 +562,8 @@
  },
  "text": {
   "web": 32616,
-  "pdf": 20722,
-  "ocr": 1498,
+  "pdf": 20736,
+  "ocr": 1499,
   "none": 469
  },
  "issuers": {
@@ -601,10 +601,10 @@
   },
   "region": {
    "issuers": 21,
-   "documents": 11683,
+   "documents": 11698,
    "issuers_with_scans": 15,
-   "scanned": 462,
-   "ocr": 428,
+   "scanned": 463,
+   "ocr": 429,
    "still_without_text": 34
   },
   "sfs": {
@@ -1609,21 +1609,21 @@
    "none": 11
   },
   "region: Länsstyrelsen i Dalarnas län": {
-   "documents": 574,
-   "pdf": 551,
+   "documents": 575,
+   "pdf": 552,
    "ocr": 22,
    "scanned": 23,
    "none": 1
   },
   "region: Länsstyrelsen i Gotlands län": {
-   "documents": 91,
+   "documents": 92,
    "pdf": 90,
-   "ocr": 1,
-   "scanned": 1
+   "ocr": 2,
+   "scanned": 2
   },
   "region: Länsstyrelsen i Jämtlands län": {
-   "documents": 1653,
-   "pdf": 1628,
+   "documents": 1657,
+   "pdf": 1632,
    "ocr": 19,
    "scanned": 25,
    "none": 6
@@ -1709,7 +1709,7 @@
  },
  "quality": {
   "audit": {
-   "documents": 55305,
+   "documents": 55320,
    "schema_errors": 0,
    "duplicate_ids": 0,
    "path_mismatches": 0,
