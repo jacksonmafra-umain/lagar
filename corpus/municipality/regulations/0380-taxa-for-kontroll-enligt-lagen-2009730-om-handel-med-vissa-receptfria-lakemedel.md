@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.uppsala.se/contentassets/1844e39cfccc42dea504ed58484603d0/taxa-for-kontroll-enligt-lagen-om-handel-med-vissa-receptfria-lakemedel-2026.pdf"
 source_sha256: "4c47097d1fc237f4ed2e63be7aeef1740011c43db6962c2a583f1b6846ca87a5"
-fetched_at: "2026-10-31T15:59:13Z"
+fetched_at: "2026-12-22T12:50:38Z"
 issuer: "Uppsala kommun"
 region_code: "03"
 municipality_code: "0380"
@@ -33,7 +33,7 @@ Kommunens sida: <https://www.uppsala.se/kommun-och-politik/publikationer/styrdok
 
 ### Taxa för kontroll enligt lagen (2009:730) om handel med vissa receptfria läkemedel
 
-Organisation: Miljö- och hälsoskyddsnämnden, Miljöförvaltningen Publicerad: 9 januari 2025, kl. 11.45 Senast uppdaterad: 5 december 2025, kl. 15.47
+Organisation: Miljö- och hälsoskyddsnämnden, Miljöförvaltningen Publicerad: 9 januari 2025, kl. 11.45 Senast uppdaterad: 21 december 2026, kl. 13.12
 
 Denna taxa gäller avgift för Uppsala kommuns kostnader för kontroll enligt lagen (2009:730) om handel med vissa receptfria läkemedel och de föreskrifter som har meddelats med stöd av lagen.
 

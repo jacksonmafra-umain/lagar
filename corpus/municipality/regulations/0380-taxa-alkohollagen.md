@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.uppsala.se/contentassets/b380ea4efe1a447ba5e88229e6a6be1f/taxa-for-provning-och-tillsyn-enligt-alkohollagen-2026.pdf"
 source_sha256: "8200fbff05608c1f1006e2f3d811d57a07d5f690e9f324fa73a71e5ed8de3104"
-fetched_at: "2026-10-31T15:59:17Z"
+fetched_at: "2026-12-22T12:50:42Z"
 issuer: "Uppsala kommun"
 region_code: "03"
 municipality_code: "0380"
@@ -33,7 +33,7 @@ Kommunens sida: <https://www.uppsala.se/kommun-och-politik/publikationer/styrdok
 
 ### Taxa för prövning och tillsyn enligt alkohollagen
 
-Organisation: Miljö- och hälsoskyddsnämnden, Miljöförvaltningen Publicerad: 9 januari 2025, kl. 11.42 Senast uppdaterad: 5 december 2025, kl. 13.15
+Organisation: Miljö- och hälsoskyddsnämnden, Miljöförvaltningen Publicerad: 9 januari 2025, kl. 11.42 Senast uppdaterad: 21 december 2026, kl. 13.05
 
 Denna taxa gäller avgifter för Uppsala kommuns kostnader för prövning och tillsyn enligt alkohollagen (2010:1622) och de föreskrifter som har meddelats med stöd av lagen.
 
@@ -42,10 +42,6 @@ Denna taxa gäller avgifter för Uppsala kommuns kostnader för prövning och ti
 ##### Taxa för prövning och tillsyn enligt alkohollagen 2026
 
 PDF, 451 KB | Lyssna
-
-##### Taxa för prövning och tillsyn enligt alkohollagen 2025
-
-PDF, 93 KB | Lyssna
 
 #### Sammanfattning
 
@@ -80,7 +76,6 @@ Vill ej kommentera
 Kommunen publicerar texten som PDF. Texten nedan är hämtad ur den.
 
 - [Taxa för prövning och tillsyn enligt alkohollagen 2026](<https://www.uppsala.se/contentassets/b380ea4efe1a447ba5e88229e6a6be1f/taxa-for-provning-och-tillsyn-enligt-alkohollagen-2026.pdf>)
-- [Taxa för prövning och tillsyn enligt alkohollagen 2025](<https://www.uppsala.se/contentassets/b380ea4efe1a447ba5e88229e6a6be1f/taxa-for-provning-och-tillsyn-enligt-alkohollagen-2025.pdf>)
 
 ## Text
 
