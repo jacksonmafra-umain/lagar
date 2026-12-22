@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.hultsfred.se/files/2023/05/Lokala-foreskrifter-for-att-skydda-manniskors-halsa-och-miljon-KF-%C2%A7-86_2016.pdf"
 source_sha256: "00cc9e7e5e9fdcc149eb8c65940b61d36b214faf5f3ac39a0ee1c2871447cfdc"
-fetched_at: "2026-12-02T00:03:50Z"
+fetched_at: "2026-12-22T12:57:53Z"
 issuer: "Hultsfreds kommun"
 region_code: "08"
 municipality_code: "0860"
@@ -36,7 +36,6 @@ Kommunens sida: <https://www.hultsfred.se/artikel/lokala-foreskrifter-for-att-sk
 Hultsfreds kommun har lokala föreskrifter för att skydda människors hälsa och miljön. Föreskrifterna gäller utöver de bestämmelser som finns i miljöbalken och förordningen om miljöfarlig verksamhet och hälsoskydd. I föreskrifterna kan du läsa om:
 
 - Avloppsanordning och annan toalett än WC
-- Djurhållning
 - Tomgångskörning
 - Spridning av gödsel
 - Skydd för ytvattentäkt och grundvattentäkt
@@ -58,7 +57,7 @@ Kommunfullmäktige antog de lokala föreskrifterna för att skydda människors h
 - Tillhör: Miljö- & klimatarbete
 - Visa bara: Styrdokument
 - Sidansvarig: Louise Nelson
-- Granskad: 2 juni, 2026
+- Granskad: 22 december, 2026
 - Direktlänk: https://www.hultsfred.se/artikel/lokala-foreskrifter-for-att-skydda-manniskors-halsa-och-miljon/
 
 13067

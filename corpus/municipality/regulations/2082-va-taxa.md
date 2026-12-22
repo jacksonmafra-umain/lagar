@@ -15,8 +15,8 @@ eli: null
 language: "sv"
 authoritative: false
 source: "https://sater.se/kommun-demokrati/planer-taxor-och-styrdokument/taxor-och-avgifter/va-taxa/"
-source_sha256: "0e373d7eed22ff82e3c3f78f0bcdb5208ab9de9f6083408e3a00c0e04440968d"
-fetched_at: "2026-10-30T21:13:38Z"
+source_sha256: "eff519418ad63db92549afffb51444ab15399d752967e917dde2a582394006ae"
+fetched_at: "2026-12-22T13:21:52Z"
 issuer: "Säters kommun"
 region_code: "20"
 municipality_code: "2082"
@@ -37,13 +37,13 @@ Texten är hämtad från kommunens webbsida.
 
 På den här sidan kan du läsa om vilka avgifter som gäller för dig som har kommunalt vatten och avlopp (VA).
 
-#### Antagen av
+#### TAXA för Säters kommuns allmänna vatten-och avloppsanläggning
 
-kommunfullmäktige den 27 november 2025. Den senaste revideringen gäller från och med 1 januari 2026.
+Antagen av kommunfullmäktige den 27 november 2025. Den senaste revideringen gäller från och med 1 januari 2026.
 
 Huvudman för den allmänna vatten- och avloppsanläggningen är samhällsbyggnadsnämnden. Avgifter enligt denna taxa ska betalas till vatten- och återvinningsenheten i Säters kommun.
 
-#### Va-taxa
+#### VA-taxa 2026
 
 Taxa för Säters kommuns allmänna vatten- och avloppsanläggning
 
@@ -604,4 +604,6 @@ Denna taxa träder i kraft 2016-01-01 . De brukningsavgifter enligt 14.1, 14.4 o
 
 Mål som rör tvist mellan fastighetsägare och huvudmannen beträffande tillämpning och tolkning av denna taxa prövas av Mark- och miljödomstolen jämlikt 53 § lagen om allmänna vattentjänster.
 
-Publicerad: 8 september 2023 08.11 Uppdaterad: 11 juni 2026 13.32
+VA-taxa för 2027 kommer inom kort.
+
+Publicerad: 8 september 2023 08.11 Uppdaterad: 17 december 2026 07.44

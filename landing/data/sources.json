@@ -1206,7 +1206,7 @@
       {
         "name": "Vallentuna",
         "status": "partial",
-        "documents": 29,
+        "documents": 30,
         "url": "https://www.vallentuna.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/245",
         "description": null,
@@ -1316,7 +1316,7 @@
       {
         "name": "Upplands-Bro",
         "status": "partial",
-        "documents": 29,
+        "documents": 30,
         "url": "https://www.upplands-bro.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/255",
         "description": null,
@@ -1338,7 +1338,7 @@
       {
         "name": "Täby",
         "status": "partial",
-        "documents": 24,
+        "documents": 25,
         "url": "https://www.taby.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/257",
         "description": null,
@@ -1426,7 +1426,7 @@
       {
         "name": "Lidingö",
         "status": "partial",
-        "documents": 19,
+        "documents": 22,
         "url": "https://www.lidingo.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/265",
         "description": null,
@@ -1459,7 +1459,7 @@
       {
         "name": "Sigtuna",
         "status": "partial",
-        "documents": 35,
+        "documents": 41,
         "url": "https://www.sigtuna.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/268",
         "description": null,
@@ -1514,7 +1514,7 @@
       {
         "name": "Heby",
         "status": "partial",
-        "documents": 23,
+        "documents": 24,
         "url": "https://www.heby.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/273",
         "description": null,
@@ -1701,7 +1701,7 @@
       {
         "name": "Boxholm",
         "status": "partial",
-        "documents": 16,
+        "documents": 20,
         "url": "https://www.boxholm.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/291",
         "description": null,
@@ -1734,7 +1734,7 @@
       {
         "name": "Valdemarsvik",
         "status": "partial",
-        "documents": 22,
+        "documents": 23,
         "url": "https://www.valdemarsvik.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/294",
         "description": null,
@@ -1767,7 +1767,7 @@
       {
         "name": "Söderköping",
         "status": "partial",
-        "documents": 10,
+        "documents": 11,
         "url": "https://www.soderkoping.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/297",
         "description": null,
@@ -1778,7 +1778,7 @@
       {
         "name": "Motala",
         "status": "partial",
-        "documents": 32,
+        "documents": 33,
         "url": "https://www.motala.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/298",
         "description": null,
@@ -1844,7 +1844,7 @@
       {
         "name": "Habo",
         "status": "partial",
-        "documents": 6,
+        "documents": 7,
         "url": "https://www.habokommun.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/304",
         "description": null,
@@ -1877,7 +1877,7 @@
       {
         "name": "Jönköping",
         "status": "partial",
-        "documents": 6,
+        "documents": 10,
         "url": "https://www.jonkoping.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/307",
         "description": null,
@@ -2449,7 +2449,7 @@
       {
         "name": "Åstorp",
         "status": "partial",
-        "documents": 27,
+        "documents": 29,
         "url": "https://www.astorp.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/359",
         "description": null,
@@ -2460,7 +2460,7 @@
       {
         "name": "Båstad",
         "status": "partial",
-        "documents": 30,
+        "documents": 31,
         "url": "https://www.bastad.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/360",
         "description": null,
@@ -2482,7 +2482,7 @@
       {
         "name": "Lund",
         "status": "partial",
-        "documents": 31,
+        "documents": 32,
         "url": "https://www.lund.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/362",
         "description": null,
@@ -2592,7 +2592,7 @@
       {
         "name": "Hässleholm",
         "status": "partial",
-        "documents": 39,
+        "documents": 41,
         "url": "https://www.hassleholm.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/372",
         "description": null,
@@ -2647,7 +2647,7 @@
       {
         "name": "Varberg",
         "status": "partial",
-        "documents": 31,
+        "documents": 42,
         "url": "https://www.varberg.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/377",
         "description": null,
@@ -2658,7 +2658,7 @@
       {
         "name": "Kungsbacka",
         "status": "partial",
-        "documents": 37,
+        "documents": 41,
         "url": "https://www.kungsbacka.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/378",
         "description": null,
@@ -2724,7 +2724,7 @@
       {
         "name": "Orust",
         "status": "partial",
-        "documents": 40,
+        "documents": 41,
         "url": "https://www.orust.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/384",
         "description": null,
@@ -2735,7 +2735,7 @@
       {
         "name": "Sotenäs",
         "status": "partial",
-        "documents": 19,
+        "documents": 20,
         "url": "https://www.sotenas.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/385",
         "description": null,
@@ -2834,7 +2834,7 @@
       {
         "name": "Grästorp",
         "status": "partial",
-        "documents": 18,
+        "documents": 19,
         "url": "https://www.grastorp.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/394",
         "description": null,
@@ -2845,7 +2845,7 @@
       {
         "name": "Essunga",
         "status": "partial",
-        "documents": 31,
+        "documents": 32,
         "url": "https://www.essunga.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/395",
         "description": null,
@@ -2867,7 +2867,7 @@
       {
         "name": "Gullspång",
         "status": "partial",
-        "documents": 34,
+        "documents": 42,
         "url": "https://gullspang.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/397",
         "description": null,
@@ -2900,7 +2900,7 @@
       {
         "name": "Mellerud",
         "status": "partial",
-        "documents": 31,
+        "documents": 32,
         "url": "https://www.mellerud.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/400",
         "description": null,
@@ -2911,7 +2911,7 @@
       {
         "name": "Lilla Edet",
         "status": "partial",
-        "documents": 59,
+        "documents": 60,
         "url": "https://www.lillaedet.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/401",
         "description": null,
@@ -2955,7 +2955,7 @@
       {
         "name": "Vara",
         "status": "partial",
-        "documents": 26,
+        "documents": 28,
         "url": "https://www.vara.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/405",
         "description": null,
@@ -2977,7 +2977,7 @@
       {
         "name": "Tibro",
         "status": "partial",
-        "documents": 10,
+        "documents": 12,
         "url": "https://www.tibro.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/407",
         "description": null,
@@ -3054,7 +3054,7 @@
       {
         "name": "Strömstad",
         "status": "partial",
-        "documents": 43,
+        "documents": 48,
         "url": "https://www.stromstad.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/414",
         "description": null,
@@ -3076,7 +3076,7 @@
       {
         "name": "Trollhättan",
         "status": "partial",
-        "documents": 28,
+        "documents": 56,
         "url": "https://www.trollhattan.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/416",
         "description": null,
@@ -3098,7 +3098,7 @@
       {
         "name": "Borås",
         "status": "partial",
-        "documents": 58,
+        "documents": 72,
         "url": "https://www.boras.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/418",
         "description": null,
@@ -3142,7 +3142,7 @@
       {
         "name": "Lidköping",
         "status": "partial",
-        "documents": 16,
+        "documents": 17,
         "url": "https://lidkoping.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/422",
         "description": null,
@@ -3197,7 +3197,7 @@
       {
         "name": "Falköping",
         "status": "partial",
-        "documents": 30,
+        "documents": 31,
         "url": "https://www.falkoping.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/427",
         "description": null,
@@ -3252,7 +3252,7 @@
       {
         "name": "Hammarö",
         "status": "partial",
-        "documents": 29,
+        "documents": 30,
         "url": "https://www.hammaro.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/432",
         "description": null,
@@ -3274,7 +3274,7 @@
       {
         "name": "Forshaga",
         "status": "partial",
-        "documents": 12,
+        "documents": 13,
         "url": "https://www.forshaga.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/434",
         "description": null,
@@ -3307,7 +3307,7 @@
       {
         "name": "Sunne",
         "status": "partial",
-        "documents": 24,
+        "documents": 25,
         "url": "https://www.sunne.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/437",
         "description": null,
@@ -3340,7 +3340,7 @@
       {
         "name": "Filipstad",
         "status": "partial",
-        "documents": 8,
+        "documents": 9,
         "url": "https://www.filipstad.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/440",
         "description": null,
@@ -3450,7 +3450,7 @@
       {
         "name": "Örebro",
         "status": "partial",
-        "documents": 33,
+        "documents": 36,
         "url": "https://www.orebro.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/450",
         "description": null,
@@ -3527,7 +3527,7 @@
       {
         "name": "Surahammar",
         "status": "partial",
-        "documents": 34,
+        "documents": 35,
         "url": "https://www.surahammar.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/457",
         "description": null,
@@ -3549,7 +3549,7 @@
       {
         "name": "Hallstahammar",
         "status": "partial",
-        "documents": 32,
+        "documents": 41,
         "url": "https://www.hallstahammar.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/459",
         "description": null,
@@ -3571,7 +3571,7 @@
       {
         "name": "Västerås",
         "status": "partial",
-        "documents": 21,
+        "documents": 23,
         "url": "https://www.vasteras.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/461",
         "description": null,
@@ -3703,7 +3703,7 @@
       {
         "name": "Smedjebacken",
         "status": "partial",
-        "documents": 35,
+        "documents": 39,
         "url": "https://www.smedjebacken.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/473",
         "description": null,
@@ -3736,7 +3736,7 @@
       {
         "name": "Borlänge",
         "status": "partial",
-        "documents": 33,
+        "documents": 34,
         "url": "https://www.borlange.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/476",
         "description": null,
@@ -3758,7 +3758,7 @@
       {
         "name": "Hedemora",
         "status": "partial",
-        "documents": 29,
+        "documents": 32,
         "url": "https://www.hedemora.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/478",
         "description": null,
@@ -3846,7 +3846,7 @@
       {
         "name": "Gävle",
         "status": "partial",
-        "documents": 24,
+        "documents": 28,
         "url": "https://www.gavle.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/486",
         "description": null,
@@ -3879,7 +3879,7 @@
       {
         "name": "Bollnäs",
         "status": "partial",
-        "documents": 9,
+        "documents": 10,
         "url": "https://www.bollnas.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/489",
         "description": null,
@@ -3890,7 +3890,7 @@
       {
         "name": "Hudiksvall",
         "status": "partial",
-        "documents": 31,
+        "documents": 32,
         "url": "https://www.hudiksvall.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/490",
         "description": null,
@@ -3989,7 +3989,7 @@
       {
         "name": "Bräcke",
         "status": "partial",
-        "documents": 19,
+        "documents": 21,
         "url": "https://www.bracke.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/499",
         "description": null,
@@ -4110,7 +4110,7 @@
       {
         "name": "Norsjö",
         "status": "partial",
-        "documents": 14,
+        "documents": 16,
         "url": "https://www.norsjo.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/510",
         "description": null,
@@ -4176,7 +4176,7 @@
       {
         "name": "Vilhelmina",
         "status": "partial",
-        "documents": 22,
+        "documents": 24,
         "url": "https://www.vilhelmina.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/516",
         "description": null,
@@ -4341,7 +4341,7 @@
       {
         "name": "Piteå",
         "status": "partial",
-        "documents": 65,
+        "documents": 66,
         "url": "https://www.pitea.se/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/531",
         "description": null,
