@@ -7,7 +7,7 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | layer | series | collected | target | kind | % |
 | --- | --- | ---: | ---: | --- | ---: |
 | fundamental | Fundamental laws | 4 | 4 | counted | 100.0% |
-| sfs | SFS (statutes and ordinances) | 11469 | 11567 | counted | 99.2% |
+| sfs | SFS (statutes and ordinances) | 11473 | 11567 | counted | 99.2% |
 | agency | AFS (Arbetsmiljöverket) | 15 | 15 | counted | 100.0% |
 | agency | FFFS (Finansinspektionen) | 121 | 121 | counted | 100.0% |
 | agency | TSFS (Transportstyrelsen) | 623 | 622 | counted | 100.0% |
@@ -93,12 +93,12 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | eu | EU law (curated list) | 70 | 70 | curated | 100.0% |
 | eu | EU judgments | 606 | 611 | counted | 99.2% |
 | region | Regional regulations | 11760 | unknown | unknown | - |
-| municipality | Municipal regulations | 5946 | unknown | unknown | - |
+| municipality | Municipal regulations | 5793 | unknown | unknown | - |
 | service | Public services | 66 | 66 | curated | 100.0% |
 
 Progress is capped at the target; a series without a known target has no percentage.
 
-SFS (statutes and ordinances) breakdown: 3007 acts, 6623 ordinances, 1839 other statutes.
+SFS (statutes and ordinances) breakdown: 3008 acts, 6626 ordinances, 1839 other statutes.
 
 Targets:
 - Fundamental laws: counted, The four Swedish fundamental laws, as of 2026-10-27
@@ -191,13 +191,13 @@ Targets:
 
 ## Integrity
 
-Audit of 55474 documents (2026-12-22T13:28:06Z):
+Audit of 55325 documents (2026-12-22T12:54:05Z):
 
 - schema errors: 0
 - duplicate ids: 0
 - path mismatches: 0
 - text-quality flags: 919
-- cross-references not in the corpus: 40213 of 40274 (informational, the corpus is partial)
+- cross-references not in the corpus: 40270 of 40331 (informational, the corpus is partial)
 
 ## Public service links
 
