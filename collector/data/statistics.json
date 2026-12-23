@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:56:08Z",
+ "generated_at": "2026-12-23T12:29:15Z",
  "documents": 55478,
  "layers": {
   "fundamental": {
@@ -27,18 +27,18 @@
    "types": {
     "act": {
      "documents": 3008,
-     "sections": 94117,
-     "words": 8844431
+     "sections": 94158,
+     "words": 8848646
     },
     "ordinance": {
      "documents": 6626,
-     "sections": 102596,
-     "words": 6961808
+     "sections": 102606,
+     "words": 6963913
     },
     "other_statute": {
      "documents": 1839,
-     "sections": 12511,
-     "words": 1352456
+     "sections": 12512,
+     "words": 1352510
     },
     "treaty": {
      "documents": 3515,
@@ -1719,8 +1719,8 @@
     "short_body": 555,
     "print_only": 264
    },
-   "unresolved_references": 40270,
-   "references": 40331
+   "unresolved_references": 40277,
+   "references": 40338
   },
   "sfs_pdf_verification": {
    "statuses": {
