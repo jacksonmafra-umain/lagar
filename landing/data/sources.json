@@ -127,7 +127,7 @@
       {
         "name": "HSLF-FS",
         "status": "collected",
-        "documents": 124,
+        "documents": 126,
         "url": "https://kunskapsguiden.se/gemensam-forfattningssamling/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/169",
         "description": "Utnyttjas av E-hälsomyndigheten, Folkhälsomyndigheten, Inspektionen för vård och omsorg, Läkemedelsverket, Myndigheten för familjerätt och föräldraskapsstöd, Rättsmedicinalverket, Socialstyrelsen och Tandvårds- och läkemedelsförmånsverket.",
@@ -267,7 +267,7 @@
       {
         "name": "MCFFS",
         "status": "collected",
-        "documents": 13,
+        "documents": 14,
         "url": "https://www.mcf.se/sv/regler/om-regler/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/184",
         "description": "I Myndigheten för civilt försvars författningssamling (MCFFS) ingår även regler utgivna av de tidigare myndigheterna MSB (MSBFS) Statens räddningsverk (SRVFS), Krisberedskapsmyndigheten (KBMFS) och Sprängämnesinspektionen (SÄIFS).",
@@ -277,7 +277,7 @@
       {
         "name": "MDFFS",
         "status": "collected",
-        "documents": 6,
+        "documents": 7,
         "url": "https://www.digg.se/om-oss/forfattningssamling",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/185",
         "description": null,
@@ -297,7 +297,7 @@
       {
         "name": "MIGRFS",
         "status": "collected",
-        "documents": 22,
+        "documents": 23,
         "url": "https://www.migrationsverket.se/om-migrationsverket/styrning-och-uppfoljning/foreskrifter.html",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/187",
         "description": "Migrationsverket är förvaltningsmyndighet för frågor som rör uppehållstillstånd, arbetstillstånd, uppehållsrätt, visering, mottagande av asylsökande inklusive boenden, anvisning till kommuner av ensamkommande barn, anvisning till kommuner av nyanlända och personer med tillfälligt skydd, självmant återvändande, medborgarskap, och återvandring. Föreskrifterna innehåller bestämmelser på dessa områden.",
@@ -517,7 +517,7 @@
       {
         "name": "SiSFS",
         "status": "collected",
-        "documents": 30,
+        "documents": 32,
         "url": "https://www.stat-inst.se/om-sis/lagar-forordningar-forfattningar/sis-forfattningssamling/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/211",
         "description": "Statens institutionsstyrelse, SiS, är en myndighet som ansvarar för individuellt anpassad tvångsvård och behandling av ungdomar med allvarliga psykosociala problem och vuxna med missbruksproblem, och har föreskrifter inom de områdena.",
@@ -527,7 +527,7 @@
       {
         "name": "SvKFS",
         "status": "collected",
-        "documents": 6,
+        "documents": 7,
         "url": "https://www.svk.se/om-kraftsystemet/legalt-ramverk/svenska-kraftnats-foreskrifter/",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/212",
         "description": null,

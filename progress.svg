@@ -65,7 +65,7 @@
 <text x="16" y="599" fill="#007270">SiSFS (SiS)</text>
 <rect x="240" y="588" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="588" width="260" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="599" text-anchor="end" fill="#007270">30 / 30 (100.0%)</text>
+<text x="704" y="599" text-anchor="end" fill="#007270">32 / 30 (100.0%)</text>
 <text x="16" y="635" fill="#007270">SJÖFS (Sjöfartsverket)</text>
 <rect x="240" y="624" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="624" width="260" height="16" rx="8" fill="#0f7c7a"/>
@@ -121,7 +121,7 @@
 <text x="16" y="1103" fill="#007270">MIGRFS (Migrationsverket)</text>
 <rect x="240" y="1092" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="1092" width="260" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="1103" text-anchor="end" fill="#007270">22 / 21 (100.0%)</text>
+<text x="704" y="1103" text-anchor="end" fill="#007270">23 / 21 (100.0%)</text>
 <text x="16" y="1139" fill="#007270">KAMFS (Kammarkollegiet)</text>
 <rect x="240" y="1128" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="1128" width="260" height="16" rx="8" fill="#0f7c7a"/>
@@ -161,7 +161,7 @@
 <text x="16" y="1463" fill="#007270">MCFFS (MCF)</text>
 <rect x="240" y="1452" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="1452" width="260" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="1463" text-anchor="end" fill="#007270">13 / 11 (100.0%)</text>
+<text x="704" y="1463" text-anchor="end" fill="#007270">14 / 11 (100.0%)</text>
 <text x="16" y="1499" fill="#007270">AFFS (Arbetsförmedlingen)</text>
 <rect x="240" y="1488" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="1488" width="260" height="16" rx="8" fill="#0f7c7a"/>
@@ -169,7 +169,7 @@
 <text x="16" y="1535" fill="#007270">MDFFS (Digg)</text>
 <rect x="240" y="1524" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="1524" width="260" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="1535" text-anchor="end" fill="#007270">6 / 6 (100.0%)</text>
+<text x="704" y="1535" text-anchor="end" fill="#007270">7 / 6 (100.0%)</text>
 <text x="16" y="1571" fill="#007270">AGVFS (Arbetsgivarverket)</text>
 <rect x="240" y="1560" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="1560" width="260" height="16" rx="8" fill="#0f7c7a"/>
@@ -241,7 +241,7 @@
 <text x="16" y="2183" fill="#007270">SvKFS (Svenska kraftnät)</text>
 <rect x="240" y="2172" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="2172" width="260" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="2183" text-anchor="end" fill="#007270">6 / 6 (100.0%)</text>
+<text x="704" y="2183" text-anchor="end" fill="#007270">7 / 6 (100.0%)</text>
 <text x="16" y="2219" fill="#007270">TFS (Tullverket)</text>
 <rect x="240" y="2208" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="2208" width="260" height="16" rx="8" fill="#0f7c7a"/>
@@ -264,8 +264,8 @@
 <text x="704" y="2363" text-anchor="end" fill="#007270">61 / 68 (89.7%)</text>
 <text x="16" y="2399" fill="#007270">HSLF-FS</text>
 <rect x="240" y="2388" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
-<rect x="240" y="2388" width="208" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="2399" text-anchor="end" fill="#007270">124 / 155 (80.0%)</text>
+<rect x="240" y="2388" width="211" height="16" rx="8" fill="#0f7c7a"/>
+<text x="704" y="2399" text-anchor="end" fill="#007270">126 / 155 (81.3%)</text>
 <text x="16" y="2435" fill="#007270">SOSFS (Socialstyrelsen)</text>
 <rect x="240" y="2424" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="2424" width="260" height="16" rx="8" fill="#0f7c7a"/>
@@ -329,7 +329,7 @@
 <text x="16" y="2975" fill="#007270">RA-MS (Riksarkivet)</text>
 <rect x="240" y="2964" width="260" height="16" rx="8" fill="#0f7c7a" fill-opacity="0.18"/>
 <rect x="240" y="2964" width="260" height="16" rx="8" fill="#0f7c7a"/>
-<text x="704" y="2975" text-anchor="end" fill="#007270">1273 / 1270 (100.0%)</text>
+<text x="704" y="2975" text-anchor="end" fill="#007270">1274 / 1270 (100.0%)</text>
 <text x="16" y="3011" fill="#7a2e4d">Case law</text>
 <rect x="240" y="3000" width="260" height="16" rx="8" fill="#7a2e4d" fill-opacity="0.18"/>
 <rect x="240" y="3000" width="258" height="16" rx="8" fill="#7a2e4d"/>

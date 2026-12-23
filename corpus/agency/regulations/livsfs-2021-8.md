@@ -7,7 +7,7 @@ number: "LIVSFS 2021:8"
 issued: "2021-06-21"
 in_force: "2022-01-01"
 repealed: null
-amended_by: ["LIVSFS 2021:14", "LIVSFS 2022:15", "LIVSFS 2023:1", "LIVSFS 2023:6", "LIVSFS 2023:10", "LIVSFS 2024:1", "LIVSFS 2024:12"]
+amended_by: ["LIVSFS 2021:14", "LIVSFS 2022:15", "LIVSFS 2023:1", "LIVSFS 2023:6", "LIVSFS 2023:10", "LIVSFS 2024:1", "LIVSFS 2024:12", "LIVSFS 2026:6"]
 amended_through: null
 reprinted_by: []
 ministry: null
@@ -16,7 +16,7 @@ language: "sv"
 authoritative: false
 source: "https://www.livsmedelsverket.se/49f122/globalassets/om-oss/lagstiftning/foreskrifter-i-nummerordning/2021/livsfs-2021-8_tillg.pdf"
 source_sha256: "5bb13479b06a2c88a00b1b6ea94317b7360b1a6ff4b58d26ddb61fd720180be0"
-fetched_at: "2026-12-09T19:16:47Z"
+fetched_at: "2026-12-23T12:30:18Z"
 issuer: "Livsmedelsverket"
 ---
 # Livsmedelsverkets föreskrifter om avgifter för offentlig kontroll och annan offentlig verksamhet
@@ -37,6 +37,7 @@ Version: Grundförfattning
 - LIVSFS 2023:10
 - LIVSFS 2024:1
 - LIVSFS 2024:12
+- LIVSFS 2026:6
 
 ## Dokument
 
