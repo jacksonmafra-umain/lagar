@@ -8299,7 +8299,7 @@
           "bytes": 47853,
           "sha256": "4fb840de5d507add78dbbc2630e5cc4ffb7787d1cf83017ce211066bb7677b8b",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-12-16T16:19:19Z"
+          "retrieved_at": "2026-12-23T12:41:11Z"
         }
       ]
     },
@@ -16672,6 +16672,34 @@
       ]
     },
     {
+      "number": "HSLF-FS 2026:47",
+      "detail_url": "https://www.socialstyrelsen.se/publikationer/hslf-fs-202647-socialstyrelsens-foreskrifter-om-belopp-for-vard-av-utskrivningsklara-patienter-for-ar-2027-2026-12-10561/",
+      "files": [
+        {
+          "label": "Öppna publikation",
+          "url": "https://www.socialstyrelsen.se/contentassets/239cfdc27fd44084bffd210c7d7e75ec/2026-12-10561.pdf",
+          "bytes": 234990,
+          "sha256": "8f6da85a1fd23b20b8012e335f8f414ce936b00c966df2e849a4cc56ea7302fd",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-23T12:42:32Z"
+        }
+      ]
+    },
+    {
+      "number": "HSLF-FS 2026:49",
+      "detail_url": "https://www.socialstyrelsen.se/publikationer/hslf-fs-202649-socialstyrelsens-foreskrifter-och-allmanna-rad-om-halso--och-sjukvardens-beredskap-2026-12-10598/",
+      "files": [
+        {
+          "label": "Öppna publikation",
+          "url": "https://www.socialstyrelsen.se/contentassets/c44588d6f61f404cb0901eb861226cff/2026-12-10598.pdf",
+          "bytes": 306459,
+          "sha256": "dfbecdd23bb875a94d7028468803475a97e974836b262b899c5697f7466de22d",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-23T12:42:34Z"
+        }
+      ]
+    },
+    {
       "number": "HVMFS 2012:14",
       "detail_url": "https://www.havochvatten.se/vagledning-foreskrifter-och-lagar/foreskrifter/register-badvatten/badvatten-hvmfs-201214.html",
       "files": [
@@ -22368,6 +22396,20 @@
       ]
     },
     {
+      "number": "MCFFS 2026:17",
+      "detail_url": "https://www.mcf.se/sv/regler/gallande-regler/mcffs-202617/",
+      "files": [
+        {
+          "label": "MCFFS 2026:17 föreskrifter och allmänna råd om planläggning för utrymning och inkvartering under höjd beredskap",
+          "url": "https://www.mcf.se/contentassets/ba33cf9765bc4b098fa48363f97b3eff/mcffs-2026-17.pdf",
+          "bytes": 172889,
+          "sha256": "8348060954360d8123492fb610770946a7e35664255c69220905a27c8a1c5f53",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-23T14:51:57Z"
+        }
+      ]
+    },
+    {
       "number": "MDFFS 2019:1",
       "detail_url": "https://www.digg.se/om-oss/forfattningssamling/foreskrift-om-registrering-i-peppol-mdffs-20191/grundforfattning-mdffs-20191",
       "files": [
@@ -22761,15 +22803,29 @@
     },
     {
       "number": "MIGRFS 2026:15",
-      "detail_url": "https://www.migrationsverket.se/download/18.df540231a208c383fb492/1796195366924/MIGRFS_%202026_15.pdf",
+      "detail_url": "https://www.migrationsverket.se/download/18.df540231a208c383fb492/1796195366924/MIGRFS_2026_15.pdf",
       "files": [
         {
           "label": "MIGRFS 2026:15",
-          "url": "https://www.migrationsverket.se/download/18.df540231a208c383fb492/1796195366924/MIGRFS_%202026_15.pdf",
+          "url": "https://www.migrationsverket.se/download/18.df540231a208c383fb492/1796195366924/MIGRFS_2026_15.pdf",
           "bytes": 21146,
           "sha256": "85f20fc48a98d1e5ca29b5b6338cd9bc352a3c63bcbcc0fdea8a1498c78d437f",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-12-03T07:26:39Z"
+          "retrieved_at": "2026-12-23T14:49:43Z"
+        }
+      ]
+    },
+    {
+      "number": "MIGRFS 2026:16",
+      "detail_url": "https://www.migrationsverket.se/download/18.2bba61ea1a28f65e509148/1798009992675/MIGRFS_2026_16.pdf",
+      "files": [
+        {
+          "label": "MIGRFS 2026:16",
+          "url": "https://www.migrationsverket.se/download/18.2bba61ea1a28f65e509148/1798009992675/MIGRFS_2026_16.pdf",
+          "bytes": 31213,
+          "sha256": "76c5cf84dfcea0021bfdb87f0599bb22ea0193d4aa4054751f34396c1f308fa1",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-23T14:49:42Z"
         }
       ]
     },
@@ -27395,6 +27451,14 @@
       "number": "NFS 2023:12",
       "detail_url": "https://www.naturvardsverket.se/lagar-och-regler/foreskrifter-och-allmanna-rad/2023/nfs-202312-naturvardsverkets-foreskrifter-om-undantag-fran-krav-pa-att-erbjuda-en-ateranvandbar-matlada-eller-mugg",
       "files": [
+        {
+          "label": "Ladda ner",
+          "url": "https://www.naturvardsverket.se/globalassets/nfs/2026/nfs-2026-17.pdf",
+          "bytes": 144006,
+          "sha256": "87bfe86dbd85d21562f947d0024a1c7aabdd07f6b0dc27ed92198d55618bb5e5",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-23T14:57:57Z"
+        },
         {
           "label": "Naturvårdsverkets föreskrifter (NFS 2023:12) om undantag från krav på att erbjuda en återanvändbar matlåda eller mugg",
           "url": "https://www.naturvardsverket.se/globalassets/nfs/2023/nfs-2023-12.pdf",
@@ -48816,6 +48880,20 @@
           "sha256": "34ace7f369423d3d83bddc7532c279cbc3aa274ae50287b7aef70611ca9ff510",
           "content_type": "application/pdf",
           "retrieved_at": "2026-12-09T20:13:00Z"
+        }
+      ]
+    },
+    {
+      "number": "RA-MS 2026:64",
+      "detail_url": "https://foreskrifter.riksarkivet.se/api/rams/pdf/rams%2FRA-MS%202026-64.pdf",
+      "files": [
+        {
+          "label": "RA-MS 2026:64",
+          "url": "https://foreskrifter.riksarkivet.se/api/rams/pdf/rams%2FRA-MS%202026-64.pdf",
+          "bytes": 38359,
+          "sha256": "431fbe510b2613a33656a6f4aac07393551d2300c909ba087542dccfe149cee4",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-23T13:24:41Z"
         }
       ]
     },
@@ -78813,6 +78891,34 @@
       ]
     },
     {
+      "number": "SiSFS 2026:1",
+      "detail_url": "https://www.stat-inst.se/globalassets/forfattningar/sisfs-20261_-avgiftsforeskrifter-lvu-2027.pdf",
+      "files": [
+        {
+          "label": "SiSFS 2026:1",
+          "url": "https://www.stat-inst.se/globalassets/forfattningar/sisfs-20261_-avgiftsforeskrifter-lvu-2027.pdf",
+          "bytes": 157019,
+          "sha256": "f3b4c690e6c80bd61717ba214459ed62390dcd38ff0d6f340d9c851748b3fd97",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-23T14:45:11Z"
+        }
+      ]
+    },
+    {
+      "number": "SiSFS 2026:2",
+      "detail_url": "https://www.stat-inst.se/globalassets/forfattningar/sisfs-20262_avgiftsforeskrifter-lvm-2027.pdf",
+      "files": [
+        {
+          "label": "SiSFS 2026:2",
+          "url": "https://www.stat-inst.se/globalassets/forfattningar/sisfs-20262_avgiftsforeskrifter-lvm-2027.pdf",
+          "bytes": 160768,
+          "sha256": "7c50e89538e1605664f177459d753f3f85fa1adaf831dc59595c4291e6bf8ad0",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-23T14:45:12Z"
+        }
+      ]
+    },
+    {
       "number": "SvKFS 2001:1",
       "detail_url": "https://www.svk.se/4afc61/siteassets/1.om-kraftsystemet/legalt-ramverk/foreskrifter/svkfs-2001-1-utrustning-for-forbrukningsfrankoppling.pdf",
       "files": [
@@ -78893,6 +78999,20 @@
           "sha256": "a4d83530ff482913ba77614a4b605c173eaad4c96f359be8a83b2ba10efc1100",
           "content_type": "application/pdf",
           "retrieved_at": "2026-10-30T14:50:14Z"
+        }
+      ]
+    },
+    {
+      "number": "SvKFS 2026:1",
+      "detail_url": "https://www.svk.se/4b00e8/siteassets/1.om-kraftsystemet/legalt-ramverk/foreskrifter/foreskrift-svkfs-2026-1.pdf",
+      "files": [
+        {
+          "label": "SvKFS 2026:1",
+          "url": "https://www.svk.se/4b00e8/siteassets/1.om-kraftsystemet/legalt-ramverk/foreskrifter/foreskrift-svkfs-2026-1.pdf",
+          "bytes": 2093126,
+          "sha256": "44074aa58c53e88f02c51d2373410d8ea7a7d5a8e9b872ad53ff416a7a8e858f",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-23T14:41:58Z"
         }
       ]
     },
