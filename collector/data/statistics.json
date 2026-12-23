@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T15:13:35Z",
- "documents": 55487,
+ "generated_at": "2026-12-23T12:48:03Z",
+ "documents": 55482,
  "layers": {
   "fundamental": {
    "documents": 4,
@@ -27,18 +27,18 @@
    "types": {
     "act": {
      "documents": 3008,
-     "sections": 94117,
-     "words": 8844431
+     "sections": 94158,
+     "words": 8848646
     },
     "ordinance": {
      "documents": 6626,
-     "sections": 102596,
-     "words": 6961808
+     "sections": 102606,
+     "words": 6963913
     },
     "other_statute": {
      "documents": 1839,
-     "sections": 12511,
-     "words": 1352456
+     "sections": 12512,
+     "words": 1352510
     },
     "treaty": {
      "documents": 3515,
@@ -59,33 +59,33 @@
    }
   },
   "agency": {
-   "documents": 5531,
+   "documents": 5522,
    "types": {
     "agency_regulation": {
-     "documents": 5531,
-     "sections": 61840,
-     "words": 15425353
+     "documents": 5522,
+     "sections": 61756,
+     "words": 15417604
     }
    },
    "issuers": 77,
    "text": {
-    "web": 299,
-    "pdf": 4480,
+    "web": 298,
+    "pdf": 4472,
     "ocr": 740,
     "none": 12
    },
    "hosts": {
-    "foreskrifter.riksarkivet.se": 1367,
+    "foreskrifter.riksarkivet.se": 1366,
     "skolfs.skolverket.se": 965,
     "transportstyrelsen.se": 709,
     "lagrummet.forsakringskassan.se": 368,
     "regelverk.swedac.se": 189,
     "naturvardsverket.se": 169,
     "domstol.se": 163,
-    "socialstyrelsen.se": 128,
+    "socialstyrelsen.se": 126,
     "fi.se": 121,
     "pensionsmyndigheten.se": 83,
-    "mcf.se": 81,
+    "mcf.se": 80,
     "polisen.se": 80,
     "kammarkollegiet.se": 76,
     "energimyndigheten.a-w2m.se": 72,
@@ -99,12 +99,12 @@
     "trvfs.ea.trafikverket.se": 42,
     "stralsakerhetsmyndigheten.se": 41,
     "ei.se": 34,
-    "stat-inst.se": 32,
+    "stat-inst.se": 30,
     "havochvatten.se": 29,
     "tullverket.se": 24,
     "aklagare.se": 23,
     "publikationer.konsumentverket.se": 23,
-    "migrationsverket.se": 23,
+    "migrationsverket.se": 22,
     "data.riksdagen.se": 22,
     "lantmateriet.se": 21,
     "prv.se": 18,
@@ -121,10 +121,10 @@
     "tlv.se": 11,
     "arbetsformedlingen.se": 10,
     "tillvaxtverket.se": 10,
-    "digg.se": 7,
-    "svk.se": 7,
     "kronofogden.se": 6,
+    "digg.se": 6,
     "riksgalden.se": 6,
+    "svk.se": 6,
     "arbetsgivarverket.se": 5,
     "ivo.se": 5,
     "sgu.se": 5,
@@ -143,7 +143,7 @@
    }
   },
   "case_law": {
-   "documents": 16516,
+   "documents": 16520,
    "types": {
     "case_report": {
      "documents": 16440,
@@ -151,20 +151,20 @@
      "words": 55913880
     },
     "case_notice": {
-     "documents": 76,
+     "documents": 80,
      "sections": 5,
-     "words": 118178
+     "words": 121987
     }
    },
    "issuers": 20,
    "text": {
-    "web": 16516,
+    "web": 16520,
     "pdf": 0,
     "ocr": 0,
     "none": 0
    },
    "hosts": {
-    "rattspraxis.etjanst.domstol.se": 16516
+    "rattspraxis.etjanst.domstol.se": 16520
    }
   },
   "eu": {
@@ -561,8 +561,8 @@
   }
  },
  "text": {
-  "web": 32625,
-  "pdf": 20884,
+  "web": 32628,
+  "pdf": 20876,
   "ocr": 1505,
   "none": 473
  },
@@ -585,7 +585,7 @@
  "pdf": {
   "agency": {
    "issuers": 75,
-   "documents": 5454,
+   "documents": 5446,
    "issuers_with_scans": 12,
    "scanned": 743,
    "ocr": 740,
@@ -655,10 +655,10 @@
    "scanned": 3
   },
   "agency: Riksarkivet": {
-   "documents": 1367,
+   "documents": 1366,
    "ocr": 705,
    "scanned": 707,
-   "pdf": 660,
+   "pdf": 659,
    "none": 2
   },
   "agency: Sametinget": {
@@ -674,8 +674,8 @@
    "scanned": 7
   },
   "agency: Socialstyrelsen": {
-   "documents": 116,
-   "pdf": 111,
+   "documents": 114,
+   "pdf": 109,
    "ocr": 4,
    "scanned": 4,
    "none": 1
@@ -1710,7 +1710,7 @@
  },
  "quality": {
   "audit": {
-   "documents": 55487,
+   "documents": 55482,
    "schema_errors": 0,
    "duplicate_ids": 0,
    "path_mismatches": 0,
@@ -1719,8 +1719,8 @@
     "short_body": 555,
     "print_only": 264
    },
-   "unresolved_references": 40284,
-   "references": 40345
+   "unresolved_references": 40277,
+   "references": 40338
   },
   "sfs_pdf_verification": {
    "statuses": {
