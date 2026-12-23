@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T12:48:03Z",
- "documents": 55482,
+ "generated_at": "2026-12-23T15:15:14Z",
+ "documents": 55491,
  "layers": {
   "fundamental": {
    "documents": 4,
@@ -59,33 +59,33 @@
    }
   },
   "agency": {
-   "documents": 5522,
+   "documents": 5531,
    "types": {
     "agency_regulation": {
-     "documents": 5522,
-     "sections": 61756,
-     "words": 15417604
+     "documents": 5531,
+     "sections": 61840,
+     "words": 15425353
     }
    },
    "issuers": 77,
    "text": {
-    "web": 298,
-    "pdf": 4472,
+    "web": 299,
+    "pdf": 4480,
     "ocr": 740,
     "none": 12
    },
    "hosts": {
-    "foreskrifter.riksarkivet.se": 1366,
+    "foreskrifter.riksarkivet.se": 1367,
     "skolfs.skolverket.se": 965,
     "transportstyrelsen.se": 709,
     "lagrummet.forsakringskassan.se": 368,
     "regelverk.swedac.se": 189,
     "naturvardsverket.se": 169,
     "domstol.se": 163,
-    "socialstyrelsen.se": 126,
+    "socialstyrelsen.se": 128,
     "fi.se": 121,
     "pensionsmyndigheten.se": 83,
-    "mcf.se": 80,
+    "mcf.se": 81,
     "polisen.se": 80,
     "kammarkollegiet.se": 76,
     "energimyndigheten.a-w2m.se": 72,
@@ -99,12 +99,12 @@
     "trvfs.ea.trafikverket.se": 42,
     "stralsakerhetsmyndigheten.se": 41,
     "ei.se": 34,
-    "stat-inst.se": 30,
+    "stat-inst.se": 32,
     "havochvatten.se": 29,
     "tullverket.se": 24,
     "aklagare.se": 23,
     "publikationer.konsumentverket.se": 23,
-    "migrationsverket.se": 22,
+    "migrationsverket.se": 23,
     "data.riksdagen.se": 22,
     "lantmateriet.se": 21,
     "prv.se": 18,
@@ -121,10 +121,10 @@
     "tlv.se": 11,
     "arbetsformedlingen.se": 10,
     "tillvaxtverket.se": 10,
+    "digg.se": 7,
+    "svk.se": 7,
     "kronofogden.se": 6,
-    "digg.se": 6,
     "riksgalden.se": 6,
-    "svk.se": 6,
     "arbetsgivarverket.se": 5,
     "ivo.se": 5,
     "sgu.se": 5,
@@ -561,8 +561,8 @@
   }
  },
  "text": {
-  "web": 32628,
-  "pdf": 20876,
+  "web": 32629,
+  "pdf": 20884,
   "ocr": 1505,
   "none": 473
  },
@@ -585,7 +585,7 @@
  "pdf": {
   "agency": {
    "issuers": 75,
-   "documents": 5446,
+   "documents": 5454,
    "issuers_with_scans": 12,
    "scanned": 743,
    "ocr": 740,
@@ -655,10 +655,10 @@
    "scanned": 3
   },
   "agency: Riksarkivet": {
-   "documents": 1366,
+   "documents": 1367,
    "ocr": 705,
    "scanned": 707,
-   "pdf": 659,
+   "pdf": 660,
    "none": 2
   },
   "agency: Sametinget": {
@@ -674,8 +674,8 @@
    "scanned": 7
   },
   "agency: Socialstyrelsen": {
-   "documents": 114,
-   "pdf": 109,
+   "documents": 116,
+   "pdf": 111,
    "ocr": 4,
    "scanned": 4,
    "none": 1
@@ -1710,7 +1710,7 @@
  },
  "quality": {
   "audit": {
-   "documents": 55482,
+   "documents": 55491,
    "schema_errors": 0,
    "duplicate_ids": 0,
    "path_mismatches": 0,
@@ -1719,8 +1719,8 @@
     "short_body": 555,
     "print_only": 264
    },
-   "unresolved_references": 40277,
-   "references": 40338
+   "unresolved_references": 40291,
+   "references": 40352
   },
   "sfs_pdf_verification": {
    "statuses": {
