@@ -61,17 +61,16 @@
       "title": "Assistansersättning - Försäkringskassan"
     },
     {
-      "error": "https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>",
-      "fetched_at": "2026-12-18T10:48:10Z",
+      "fetched_at": "2026-12-25T11:47:45Z",
       "final_url": "https://www.migrationsverket.se/du-vill-ansoka/internationellt-skydd-asyl.html",
       "last_modified": null,
-      "lead_source": null,
-      "result": "error",
-      "sha256": null,
+      "lead_source": "ingress",
+      "result": "ok",
+      "sha256": "488e906c3482b529c61c3e20a3ea2381ce24c565280024a070fcc613c8fb7a04",
       "slug": "asyl",
       "source": "https://www.migrationsverket.se/du-vill-ansoka/internationellt-skydd-asyl.html",
-      "status": null,
-      "title": null
+      "status": 200,
+      "title": "Ansök om internationellt skydd (asyl) i Sverige – Migrationsverket"
     },
     {
       "fetched_at": "2026-11-13T12:31:35Z",
@@ -230,17 +229,16 @@
       "title": "Förnya körkortet - Transportstyrelsen"
     },
     {
-      "error": "https://www.skolverket.se/robots.txt: <urlopen error [Errno 101] Network is unreachable>",
-      "fetched_at": "2026-12-18T10:49:24Z",
+      "fetched_at": "2026-12-25T11:48:31Z",
       "final_url": "https://www.skolverket.se/styrning-och-ansvar/regler-och-ansvar/ansvar-i-skolfragor/ratt-till-forskola",
       "last_modified": null,
-      "lead_source": null,
-      "result": "error",
-      "sha256": null,
+      "lead_source": "meta",
+      "result": "ok",
+      "sha256": "a37bc8849b903bc158f994467416eb05084d9972ca20ffdaf404241cbea8b215",
       "slug": "forskola",
       "source": "https://www.skolverket.se/styrning-och-ansvar/regler-och-ansvar/ansvar-i-skolfragor/ratt-till-forskola",
-      "status": null,
-      "title": null
+      "status": 200,
+      "title": "Rätt till förskola - Skolverket"
     },
     {
       "fetched_at": "2026-11-13T12:59:57Z",
@@ -255,17 +253,16 @@
       "title": "Ekonomiskt bistånd – för privatpersoner - Socialstyrelsen"
     },
     {
-      "error": "https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>",
-      "fetched_at": "2026-12-18T10:48:10Z",
+      "fetched_at": "2026-12-25T11:47:46Z",
       "final_url": "https://www.migrationsverket.se/du-vill-ansoka/framlingspass-och-resedokument.html",
       "last_modified": null,
-      "lead_source": null,
-      "result": "error",
-      "sha256": null,
+      "lead_source": "ingress",
+      "result": "ok",
+      "sha256": "2373ccf947384f331b4404c4011b76860c201bc96cc96169ac4a133b6caabb18",
       "slug": "framlingspass-resedokument",
       "source": "https://www.migrationsverket.se/du-vill-ansoka/framlingspass-och-resedokument.html",
-      "status": null,
-      "title": null
+      "status": 200,
+      "title": "Ansök om främlingspass eller resedokument – Migrationsverket"
     },
     {
       "fetched_at": "2026-11-13T12:31:13Z",
@@ -437,17 +434,16 @@
       "title": "Pass, id-kort och e-legitimation | Polisen"
     },
     {
-      "error": "https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>",
-      "fetched_at": "2026-12-18T10:48:10Z",
+      "fetched_at": "2026-12-25T11:47:44Z",
       "final_url": "https://www.migrationsverket.se/du-vill-ansoka/permanent-uppehallstillstand.html",
       "last_modified": null,
-      "lead_source": null,
-      "result": "error",
-      "sha256": null,
+      "lead_source": "ingress",
+      "result": "ok",
+      "sha256": "ce9b5656f1e0a34fb5bbcc9a03c4806f8c4be96ca172fd9ca5d7e08725338ab7",
       "slug": "permanent-uppehallstillstand",
       "source": "https://www.migrationsverket.se/du-vill-ansoka/permanent-uppehallstillstand.html",
-      "status": null,
-      "title": null
+      "status": 200,
+      "title": "Ansök om permanent uppehållstillstånd – Migrationsverket"
     },
     {
       "fetched_at": "2026-11-13T12:32:11Z",
@@ -570,17 +566,16 @@
       "title": "Utlandsstudier med studiemedel – bidrag och studielån - CSN"
     },
     {
-      "error": "https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>",
-      "fetched_at": "2026-12-18T10:48:10Z",
+      "fetched_at": "2026-12-25T11:47:47Z",
       "final_url": "https://www.migrationsverket.se/du-vill-ansoka/svenskt-medborgarskap.html",
       "last_modified": null,
-      "lead_source": null,
-      "result": "error",
-      "sha256": null,
+      "lead_source": "ingress",
+      "result": "ok",
+      "sha256": "6f1c622364dd19aae749b2dd0377e777d02c79ec013d9d17fb8427bcf9ff71bd",
       "slug": "svenskt-medborgarskap",
       "source": "https://www.migrationsverket.se/du-vill-ansoka/svenskt-medborgarskap.html",
-      "status": null,
-      "title": null
+      "status": 200,
+      "title": "Svenskt medborgarskap – Migrationsverket"
     },
     {
       "fetched_at": "2026-12-04T13:57:34Z",
@@ -691,43 +686,40 @@
       "title": "Om den som ska betala underhåll inte kan eller vill betala - Försäkringskassan"
     },
     {
-      "error": "https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>",
-      "fetched_at": "2026-12-18T10:48:10Z",
+      "fetched_at": "2026-12-25T11:47:40Z",
       "final_url": "https://www.migrationsverket.se/du-vill-ansoka/arbeta.html",
       "last_modified": null,
-      "lead_source": null,
-      "result": "error",
-      "sha256": null,
+      "lead_source": "ingress",
+      "result": "ok",
+      "sha256": "56e816dee2275ca5e4f194bec5ed86691afe48adbdc744bc0856a00a16dd5627",
       "slug": "uppehallstillstand-arbete",
       "source": "https://www.migrationsverket.se/du-vill-ansoka/arbeta.html",
-      "status": null,
-      "title": null
+      "status": 200,
+      "title": "Arbetstillstånd eller uppehållstillstånd för att arbeta i Sverige – Migrationsverket"
     },
     {
-      "error": "https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>",
-      "fetched_at": "2026-12-18T10:48:10Z",
+      "fetched_at": "2026-12-25T11:47:41Z",
       "final_url": "https://www.migrationsverket.se/du-vill-ansoka/bo-med-nagon.html",
       "last_modified": null,
-      "lead_source": null,
-      "result": "error",
-      "sha256": null,
+      "lead_source": "ingress",
+      "result": "ok",
+      "sha256": "b1f3f53825db1472c0698af927525f4941c7f1231d837f4b8460f95a18008bb7",
       "slug": "uppehallstillstand-familj",
       "source": "https://www.migrationsverket.se/du-vill-ansoka/bo-med-nagon.html",
-      "status": null,
-      "title": null
+      "status": 200,
+      "title": "Ansök om uppehållstillstånd för att bo med någon i Sverige – Migrationsverket"
     },
     {
-      "error": "https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>",
-      "fetched_at": "2026-12-18T10:48:10Z",
+      "fetched_at": "2026-12-25T11:47:42Z",
       "final_url": "https://www.migrationsverket.se/du-vill-ansoka/studera.html",
       "last_modified": null,
-      "lead_source": null,
-      "result": "error",
-      "sha256": null,
+      "lead_source": "ingress",
+      "result": "ok",
+      "sha256": "590c192500bd9adfc1f97c113d5df8aed485a674d8b616c4ad8584a31bdbacd9",
       "slug": "uppehallstillstand-studier",
       "source": "https://www.migrationsverket.se/du-vill-ansoka/studera.html",
-      "status": null,
-      "title": null
+      "status": 200,
+      "title": "Uppehållstillstånd för studier i Sverige – Migrationsverket"
     },
     {
       "fetched_at": "2026-12-11T21:24:11Z",
@@ -790,17 +782,16 @@
       "title": "Anmäl varsel och permittering - Arbetsförmedlingen"
     },
     {
-      "error": "https://www.migrationsverket.se/robots.txt: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>",
-      "fetched_at": "2026-12-18T10:48:10Z",
+      "fetched_at": "2026-12-25T11:47:43Z",
       "final_url": "https://www.migrationsverket.se/du-vill-ansoka/besoka-sverige.html",
       "last_modified": null,
-      "lead_source": null,
-      "result": "error",
-      "sha256": null,
+      "lead_source": "ingress",
+      "result": "ok",
+      "sha256": "0f301d0b705c103b729ee859a5f7b9229de3def7f94662c0f7cba5514962746e",
       "slug": "visering-besok",
       "source": "https://www.migrationsverket.se/du-vill-ansoka/besoka-sverige.html",
-      "status": null,
-      "title": null
+      "status": 200,
+      "title": "Schengenvisum eller uppehållstillstånd för besök – Migrationsverket"
     }
   ],
   "source": "collector/data/services.json",
