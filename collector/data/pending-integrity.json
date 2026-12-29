@@ -49,10 +49,10 @@
       "unknown": 426
     }
   },
-  "documents": 55496,
+  "documents": 55587,
   "duplicate_ids": [],
   "fsck": null,
-  "generated_at": "2026-12-29T13:43:04Z",
+  "generated_at": "2026-12-29T14:12:40Z",
   "path_mismatches": [],
   "schema_errors": [],
   "text_quality": [
