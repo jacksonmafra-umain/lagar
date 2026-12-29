@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.nacka.se/4950d7/globalassets/kommun-politik/dokument/styrdokument/taxor-och-avgifter/taxor-och-avgifter-i-kulturnamndens-lokaler-for-kulturverksamhet.pdf"
-source_sha256: "b7dbb2983ec735af9cbbde29385fa38e43cc7e9b32489f7bf5bbabc6fd350c76"
-fetched_at: "2026-10-31T15:19:38Z"
+source: "https://www.nacka.se/4b0358/globalassets/kommun-politik/dokument/styrdokument/taxor-och-avgifter/taxor-och-avgifter-i-kulturnamndens-lokaler-for-kulturverksamhet.pdf"
+source_sha256: "f038379bfda35ecc858b45f583669734bc5675d97bc9628bb2b6b562c126f061"
+fetched_at: "2026-12-29T13:32:38Z"
 issuer: "Nacka kommun"
 region_code: "01"
 municipality_code: "0182"
@@ -33,7 +33,7 @@ Förteckning: <https://www.nacka.se/kommun--politik/sa-styrs-nacka/styrdokument/
 
 Kommunen publicerar texten som PDF. Texten nedan är hämtad ur den.
 
-- [Taxor och avgifter i kulturnämndens lokaler för kulturverksamhet](<https://www.nacka.se/4950d7/globalassets/kommun-politik/dokument/styrdokument/taxor-och-avgifter/taxor-och-avgifter-i-kulturnamndens-lokaler-for-kulturverksamhet.pdf>)
+- [Taxor och avgifter i kulturnämndens lokaler för kulturverksamhet](<https://www.nacka.se/4b0358/globalassets/kommun-politik/dokument/styrdokument/taxor-och-avgifter/taxor-och-avgifter-i-kulturnamndens-lokaler-for-kulturverksamhet.pdf>)
 
 ## Text
 
@@ -55,9 +55,9 @@ Ansvarigt politiskt organ
 
 Ansvarig processägare
 
-KUN-2025-00047
+KUN 2026-00133
 
-2025-12-09
+2026-12-08
 
 Kulturnämnden
 
@@ -85,21 +85,33 @@ Kundgrupper
 
 Bilagor:
 
-1. Prislista Kulturhuset i Boo
+1.
 
-2. Prislista Kulturhuset i Fisksätra
+2.
 
-3. Prislista Kulturhuset Dieselverkstaden
+3.
 
-4a. Prislista Kulturhuset i Älta
+4.
 
-4b. Prislista (nya) Kulturhuset i Älta
+5.
 
-4. Prislista Nacka aula och Nacka konferenscentrum
+6.
 
-5. Prislista Kulturlokaler i Stavsborgsskolan
+7.
 
-6. Prislista Bibliotek
+Prislista Kulturhuset i Boo
+
+Prislista Kulturhuset i Fisksätra
+
+Prislista Kulturhuset Dieselverkstaden
+
+Prislista Kulturhuset i Älta
+
+Prislista Nacka aula och Nacka konferenscentrum
+
+Prislista Kulturlokaler i Stavsborgsskolan
+
+Prislista Bibliotek
 
 POSTADRESS
 
@@ -151,7 +163,7 @@ Fakturering görs i efterskott med 30 dagars betalningstid.
 
 Reducering av pris
 
-Handläggare kan, om särskilda skäl föreligger, besluta om reducerat pris för bokning om lokalen vid användningstillfället ej uppfyller den standard som presenteras.
+Handläggare kan, om särskilda skäl föreligger, besluta om reducerad kostnad för bokning om lokalen vid användningstillfället ej uppfyller den standard som presenteras.
 
 Taxa och avgifter i kulturnämndens lokaler för kulturverksamhet
 
@@ -233,7 +245,7 @@ Osubventionerat
 
 Taxa och avgifter i kulturnämndens lokaler för kulturverksamhet
 
-Bilaga 1. Prislista Kulturhuset i Boo
+Bilaga 1. Prislista Kulturhuset i Boo Folkets hus
 
 Kundgrupp
 
@@ -647,7 +659,9 @@ Låg subvention prislista*
 
 Mindre lokal
 
-Verkstadsrum per timme klockan 8:00-13 00
+Verkstadsrum per timme
+
+Vardag 8:00-13:00
 
 All övrig tid
 
@@ -781,17 +795,17 @@ Heldag
 
 8 tim.
 
-6 800
+7 280
 
-10 000
+10 600
 
-7 500
+7 950
 
-11 100
+11 750
 
-8 400
+8 900
 
-13 900
+14 700
 
 * *
 
@@ -859,195 +873,63 @@ Dukning, lokalanpassning, extra städning
 
 Avgift för borttappad nyckel
 
+Faktisk kostnad
+
 per dag per dag per dag per timme per 30 min
 
-OCH AVGIFTER
+Avgifter Lokalhistoriskt arkiv
 
-Taxa och avgifter i kulturnämndens lokaler för kulturverksamhet
+Lågupplösta bilder
 
-Bilaga 4a. Prislista Kulturhuset i Älta
+Nedladdning DigitaltMuseum** privat, ideellt bruk
 
-Kundgrupp Kundgrupp 3, Kundgrupp 7,
+Högupplösta bilder eller ej redan inskannade bilder
 
-1, 2
+Manuell sökning, skanning, bearbetning
 
-4, 5, 6
+1-10 digitala bilder
 
-8, 9, 11
+10-50 digitala bilder
 
-Hög
+20 procent rabatt
 
-Medel
+Fler än 50 digitala bilder
 
-Låg subvention subvention subvention
+40 procent rabatt
 
-Mindre lokal
+Publiceringsavgifter ***
 
-Dagny
+1-10 bilder
 
-Vardagar
+10-50 bilder
 
-Helger och fredag efter kl 18
+Fler än 50 bilder
 
-Halva Dagny
+Per bild
 
-Vardagar
+Per bild
 
-Helger och fredag efter kl 18
+Per bild
 
-August
+Per bild
 
-Vardagar
+Per bild
 
-Helger och fredag efter kl 18
+Per bild
 
-Foajé
+Tillkommer utöver bildkostnad
 
-Vardagar
+20 procent rabatt
 
-Helger och fredag efter kl 18
+40 procent rabatt
 
-Greta (Loge 1)
-
-Vardagar
-
-Helger och fredag efter kl 18
-
-Studio Petra
-
-Vardagar
-
-Helger och fredag efter kl 18
-
-Medelstor lokal
-
-Svanen
-
-Vardagar
-
-Helger och fredag efter kl 18
-
-Helger heldag
-
-Halva Svanen
-
-Vardagar
-
-Helger och fredag efter kl 18
-
-Kundgrupp
-
-Enligt särskild prislista*
-
-Övrigt
-
-* *
-
-* *
-
-* *
-
-* *
-
-* *
-
-* *
-
-* *
-
-1 600
-
-2 120
-
-3 000
-
-* minst 8 tim
-
-* *
-
-* Prislista för kundgrupp 10 sätts av lokalhållaren
-
-POSTADRESS
-
-BESÖKSADRESS
-
-TELEFON
-
-E-POST
-
-SMS
-
-WEBB
-
-ORG.NUMMER
-
-Nacka kommun, 131 81 Nacka
-
-Stadshuset, Granitvägen 15
-
-08-718 80 00
-
-info@nacka.se
-
-716 80
-
-www.nacka.se
-
-212000-0167
-
-Taxa och avgifter i kulturnämndens lokaler för kulturverksamhet
-
-Övriga tillval och avgifter
-
-Projektor i Dagny
-
-Projektor i Svanen
-
-Projektor portabel
-
-Mikrofon trådbunden
-
-Mikrofon trådlös
-
-Vaktmästare / kundvärd fre kl 18söndag
-
-Möbleringsarbete (200 kr per påbörjad halvtimme)
-
-Festpaket från kl 1602: extratimmar enligt överenskommelse
-
-Gradänger
-
-Städning
-
-Uthyrning av porslin
-
-Konsertstämning av flygel
-
-Scen 1x2m/del
-
-Tekniker ljus och ljud
-
-Kopiering och laminering A4 och A3
-
-Catering (kaffe, bröd eller mat och dryck) –
-
-Inkl moms
-
-Inkl moms
-
-Inkl moms
-
-inkl moms per timme per halvtimme per timme
-
-enligt offert enligt överenskommelse enligt överenskommelse enligt särskild prislista enligt överenskommelse
-
-plus moms
+** Avser bilder som inte omfattas av upphovsrättsliga begränsningar *** Avser kommersiell användning och tas ej ut för privat bruk eller för Nacka kommuns förvaltningar, skolarbeten, uppsatser, skrifter från föreningar och liknande.
 
 OCH AVGIFTER
 
 Taxa och avgifter i kulturnämndens lokaler för kulturverksamhet
 
-Bilaga 4b. Prislista (nya) Kulturhuset i Älta
+Bilaga 4. Prislista Kulturhuset i Älta
 
 Kundgrupp Kundgrupp 3, Kundgrupp 7,
 
@@ -1069,19 +951,25 @@ Ateljé Morell
 
 Vardagar
 
-Helger och fredag efter klockan 18
+Helger
 
 Mötesrum Aronia
 
 Vardagar
 
-Helger och fredag efter klockan 18
+Helger
 
 Studio 14
 
 Vardagar
 
-Helger och fredag efter klockan 18
+Helger
+
+Loge Krusbär
+
+Vardagar
+
+Helger
 
 Kundgrupp
 
@@ -1093,17 +981,17 @@ Enligt särskild prislista*
 
 * *
 
+* *
+
 Medelstor lokal
 
-Scen Magnolia
+Scen Magnolia**
 
 Vardagar
 
-Helger och fredag efter klockan 18
+Helger
 
 Vardag heldag
-
-* *
 
 1 200
 
@@ -1111,7 +999,7 @@ Vardag heldag
 
 2 250
 
-*
+* * *
 
 Helger heldag
 
@@ -1127,21 +1015,19 @@ Scen Magnolia + Foajé
 
 Vardagar
 
-Helger och fredag efter klockan 18
+Helger
 
 Vardag heldag
-
-1 200
-
-* *
 
 2 400
 
 3 180
 
+1 200
+
 4 500
 
-*
+* * *
 
 Helger heldag
 
@@ -1211,25 +1097,15 @@ Taxa och avgifter i kulturnämndens lokaler för kulturverksamhet
 
 Övriga tillval och avgifter
 
-Projektor i mötesrum Aronia
-
 Projektor i Scen Magnolia
 
 Mikrofon trådbunden
 
 Mikrofon trådlös
 
-Vaktmästare/kundvärd fredag klockan 18söndag
+Vaktmästare/kundvärd helg
 
 Möbleringsarbete / dukning
-
-Inklusive moms
-
-Inklusive moms
-
-Inklusive moms
-
-Inklusive moms
 
 Publikgradäng i Scen Magnolia
 
@@ -1247,21 +1123,31 @@ Kopiering och laminering A4 och A3
 
 Catering (kaffe, bröd eller mat och dryck)
 
-enligt offert enligt överenskommelse
+Borttappad nyckel/nyckelbricka
 
-2 500 enligt särskild prislista enligt överenskommelse
+enligt offert enligt överenskommelse enligt överenskommelse enligt överenskommelse enligt särskild prislista enligt överenskommelse
 
-per påbörjad halvtimme
+Enligt faktisk kostnad
 
 Inklusive moms
 
-Inklusive moms per timme
+Inklusive moms
+
+Inklusive moms per påbörjad halvtimme
+
+Inklusive moms
+
+Inklusive moms
+
+** Auktoriserad kulturskola i Nacka kundval kulturskola som bokar Scen Magnolia, ska debiteras halva priset per timme om samtliga av nedanstående kriterier uppfylls. • Bokningen avser termins- eller annan långtidsbokning och görs inom riktlinjer för kulturnämndens fördelningsprinciper • Bokningen avser gruppundervisning där annan lämplig verksamhetslokal saknas i Älta • Bokningen avser undervisning eller repetition utan publik inom ovan verksamhet Bokningar som avser arrangemang med publik, betalande eller inte, samt enstaka bokningar ska debiteras enligt ordinarie prislista.
+
+***Auktoriserad kulturskola i Nacka kundval kulturskola kan boka loge Krusbär för enskild undervisning enligt beslutad taxa för om samtliga av nedanstående kriterier uppfylls: • Bokningen avser termins- eller annan långtidsbokning och görs inom riktlinjer för kulturnämndens fördelningsprinciper • Bokningen avser enskild undervisning där annan lämplig verksamhetslokal saknas i Älta • Bokningen påverkar inte möjligheten att boka scenrum under attraktiv tid
 
 Taxa och avgifter i kulturnämndens lokaler för kulturverksamhet
 
 Bilaga 5. Prislista Nacka Aula och Nacka konferenscentrum
 
-Kundgrupp Kundgrupp Kundgrupp Kundgrupp 10
+Kundgrupp Kundgrupp Kundgrupp
 
 1, 2
 
@@ -1273,9 +1159,7 @@ Hög
 
 Medel
 
-Låg
-
-Osubventionerad subvention subvention subvention
+Låg subvention subvention subvention
 
 Medelstor lokal
 
@@ -1299,21 +1183,39 @@ Vardagar
 
 Helgdagar
 
+Kundgrupp 10
+
 Övrigt
+
+Enligt särskild prislista*
+
+* *
+
+* *
+
+* *
 
 Övriga tillval och avgifter
 
 Ljud-/ ljustekniker
 
-per timme plus moms
-
-vaktmästare
-
-per timme plus moms
+per timme
 
 Avgift för borttappad nyckel
 
-Avgift för städning
+Extra Städning**
+
+Dukning, lokalanpassning,
+
+Trådlöst headset, per set
+
+Faktisk kostnad
+
+per 30 min per dag
+
+Extra Flygelstämning
+
+2 500
 
 * Bokning kan endast göras i samråd med bokningsansvarig ** Vid bokning av publikt arrangemang tillkommer alltid avgift för städning.
 
@@ -1367,31 +1269,35 @@ Kundgrupp
 
 Hög subvention
 
+Musiksal ”Lykke” A-3016 (60m2)
+
+Alla dagar
+
 Medel subvention
 
 Låg subvention
 
-Osubventionerad
+Enligt särskild prislista*
 
-Musiksal A-3016 (60m )
+*
 
-Alla dagar
-
-Musiksal A-3017 (61m2)
+Musiksal ”Li” A-3017 (61m2)
 
 Alla dagar
 
-Grupprum A-3014 (15m2)
+*
+
+Grupprum ”Love” A-3014 (15m2)
 
 Alla dagar
 
-Grupprum A-3015 (12m2)
+*
+
+Grupprum ”Luna” A-3015 (12m2)
 
 Alla dagar
 
-Grupprum A-3019 (8m2)
-
-Alla dagar
+*
 
 POSTADRESS
 

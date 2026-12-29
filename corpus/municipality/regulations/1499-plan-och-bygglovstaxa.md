@@ -14,9 +14,9 @@ ministry: null
 eli: null
 language: "sv"
 authoritative: false
-source: "https://www.falkoping.se/download/18.776f65f5193732fee2e2ded/1766476623824/Plan-%20och%20bygglovstaxa.pdf"
-source_sha256: "8a0c30dfe5ab0b14a7a8286f67a50fcf058306ef353f7093f54a0dd7e87342d7"
-fetched_at: "2026-12-16T01:38:24Z"
+source: "https://www.falkoping.se/download/18.776f65f5193732fee2e2ded/1798014160733/Plan-%20och%20bygglovstaxa.pdf"
+source_sha256: "12d2059f1d463ad95773bd5f3a5243d177dbb79cc0275664b1640237e99741ed"
+fetched_at: "2026-12-29T14:00:11Z"
 issuer: "Falköpings kommun"
 region_code: "14"
 municipality_code: "1499"
@@ -38,9 +38,9 @@ MB.
 
 Taxan är unik för byggnadsnämnden i Falköpings kommun. Tabeller och beräkningssätt har med förslag från Sveriges Kommuner och Regioner (SKR) som grund anpassats så att avgifterna ska täcka kommunens kostnader för det arbete som utförs i byggnadsnämndens olika ärendetyper. Taxan tillämpas för byggnadsnämndens handläggning av ärenden etc. enligt PBL och MB i den utsträckning som närmare föreskrivs i det nedanstående.
 
-Plan- och bygglovstaxa (pdf) pdf, 641.7 kB.
+Plan- och bygglovstaxa (pdf) pdf, 491.8 kB.
 
-**Antagen:** 29 maj 2023, indexuppräknad 17 december 2025**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
+**Antagen:** 29 maj 2023, indexuppräknad 16 december 2026**Antagen av:** Kommunfullmäktige **Dokumenttyp:** Avgifter och taxor\
 **Dokumentet gäller för:** Byggnadsnämnden\
 **Dokumentet handlar om:** Samhällsbyggnad
 
@@ -50,7 +50,7 @@ Den här sidan kan förbättras Den här sidan är bra
 
 Spamskydd genom Google reCaptcha.
 
-Uppdaterades: 15 december 2026
+Uppdaterades: 23 december 2026
 
 #### Sidans innehåll
 
@@ -89,13 +89,13 @@ Uppdaterades: 15 december 2026
 
 Kommunen publicerar texten som PDF. Texten nedan är hämtad ur den.
 
-- [Plan- och bygglovstaxa (pdf) pdf, 641.7 kB.](<https://www.falkoping.se/download/18.776f65f5193732fee2e2ded/1766476623824/Plan-%20och%20bygglovstaxa.pdf>)
+- [Plan- och bygglovstaxa (pdf) pdf, 491.8 kB.](<https://www.falkoping.se/download/18.776f65f5193732fee2e2ded/1798014160733/Plan-%20och%20bygglovstaxa.pdf>)
 
 ## Text
 
 Texten är hämtad ur kommunens pdf. Den gällande lydelsen finns i pdf:en.
 
-Plan- och bygglovstaxa 2026
+Plan- och bygglovstaxa 2027
 
 KOMMUNAL FÖRFATTNINGSSAMLING
 
@@ -109,7 +109,7 @@ Kommunfullmäktige
 
 Fastställd
 
-KF 2023-05-29, § 50, indexuppräknad BN 2025-12-17, § 127
+KF 2023-05-29, § 50, indexuppräknad BN 2026-12-16, § 153
 
 Ersätter dokument
 
@@ -117,11 +117,11 @@ Ersätter Plan- och bygglovstaxa 2015 antagen 2015-06-22
 
 Diarienummer
 
-KS 2023/693, BN 2025/123
+KS 2023/693, BN 2026/138
 
 Giltighetstid
 
-fr. o. m. 2026-01-01 och tills vidare
+fr. o. m. 2027-01-01 och tills vidare
 
 Dokumentet gäller för
 
@@ -301,7 +301,7 @@ Utanför planlagt område Den föreslagna åtgärden ligger utanför område med
 
 Ändring av en byggnad En eller flera åtgärder som ändrar en byggnads konstruktion, funktion, användningssätt, utseende eller kulturhistoriska värde (definition enligt 1 kap. 4 § PBL).
 
-Indexjusterad Plan- och bygglovstaxa från 2026-01-01
+Indexjusterad Plan- och bygglovstaxa från 2027-01-01
 
 Kommunnamn
 
@@ -319,11 +319,9 @@ Falköping
 
 Stefan Tiverman
 
-2025-12-17
+2026-12-16
 
-1 211 kr
-
-Indexjusterad Plan- och bygglovstaxa från 2026-01-01
+1 248 kr
 
 A 1 Tidsuppskattning
 
@@ -337,141 +335,141 @@ Avgift
 
 Planenligt
 
-25 30 283 kr
+25 31 191 kr
 
 Avviker från detaljplan
 
-29 35 128 kr
+29 36 182 kr
 
 Utanför planlagt område ,med förhandsbesked
 
-31 37 551 kr
+31 38 677 kr
 
 Utanför planlagt område
 
-38 46 030 kr
+38 47 411 kr
 
 Planenligt
 
-22 26 649 kr
+22 27 449 kr
 
 Avviker från detaljplan
 
-26 31 494 kr
+26 32 439 kr
 
 Utanför planlagt område, med förhandsbesked
 
-28 33 917 kr
+28 34 934 kr
 
 A 1.8
 
 Utanför planlagt område
 
-35 42 396 kr
+35 43 668 kr
 
 A 1.9
 
 Planenligt
 
-9 10 902 kr
+9 11 229 kr
 
 Avviker från detaljplan
 
-12 14 536 kr
+12 14 972 kr
 
 A 1.11
 
 Utanför planlagt område
 
-12 14 536 kr
+12 14 972 kr
 
 A 1.12
 
 Planenligt
 
-13 15 747 kr
+13 16 220 kr
 
 Avviker från detaljplan
 
-16 19 381 kr
+16 19 963 kr
 
 A 1.14
 
 Utanför planlagt område
 
-17 20 592 kr
+17 21 210 kr
 
 A 1.15
 
 Planenligt
 
-9 10 902 kr
+9 11 229 kr
 
 Avviker från detaljplan
 
-12 14 536 kr
+12 14 972 kr
 
 A 1.17
 
 Utanför planlagt område
 
-12 14 536 kr
+12 14 972 kr
 
 A 1.18
 
 Planenligt
 
-15 18 170 kr
+15 18 715 kr
 
 Avviker från detaljplan
 
-18 21 804 kr
+18 22 458 kr
 
 Utanför planlagt område
 
-19 23 015 kr
+19 23 706 kr
 
 Planenligt
 
 Avviker från detaljplan
 
-9 10 902 kr
+9 11 229 kr
 
 A 1.23
 
 Utanför planlagt område
 
-9 10 902 kr
+9 11 229 kr
 
 A 1.24
 
 Planenligt
 
-4 845 kr
+4 991 kr
 
 Avviker från detaljplan
 
-7 268 kr
+7 486 kr
 
 A 1.26
 
 Utanför planlagt område
 
-4 845 kr
+4 991 kr
 
 A 1.27
 
 Planenligt
 
-12 14 536 kr
+12 14 972 kr
 
 Avviker från detaljplan
 
-14 16 958 kr
+14 17 467 kr
 
 Utanför planlagt område
 
-15 18 170 kr
+15 18 715 kr
 
 A 1.2
 
@@ -527,11 +525,9 @@ A 1.30
 
 Per styck för nybyggnad av fler likartade en- eller tvåbostadshus utöver det första, i en och samma ansökan (gruppbebyggelse)
 
-7 268 kr
+7 486 kr
 
-11 13 325 kr
-
-Indexjusterad Plan- och bygglovstaxa från 2026-01-01
+11 13 724 kr
 
 A 2 Tidsuppskattning
 
@@ -545,123 +541,123 @@ Avgift
 
 Planenligt
 
-9 691 kr
+9 981 kr
 
 Avviker från detaljplan
 
-13 325 kr
-
-A 2.3
+13 724 kr
 
 Utanför planlagt område
 
-14 536 kr
-
-A 2.4
+14 972 kr
 
 Planenligt
 
-18 170 kr
+18 715 kr
 
 Avviker från detaljplan
 
-21 804 kr
+22 458 kr
 
 A 2.6
 
 Utanför planlagt område
 
-24 226 kr
+24 953 kr
 
 A 2.7
 
 Planenligt
 
-24 226 kr
+24 953 kr
 
 Avviker från detaljplan
 
-29 072 kr
+29 944 kr
+
+A 2.9
 
 Utanför planlagt område
 
-33 917 kr
+34 934 kr
+
+A 2.10
 
 Planenligt
 
-27 860 kr
+28 696 kr
 
 Avviker från detaljplan
 
-33 917 kr
+34 934 kr
+
+A 2.12
 
 Utanför planlagt område
 
-36 340 kr
+37 430 kr
+
+A 2.13
 
 Planenligt
 
-48 453 kr
+49 906 kr
 
 Avviker från detaljplan
 
-54 509 kr
+56 145 kr
+
+A 2.15
 
 Utanför planlagt område
 
-60 566 kr
+62 383 kr
+
+A 2.16
 
 Planenligt
 
-59 355 kr
+61 135 kr
 
 Avviker från detaljplan
 
-65 411 kr
+67 374 kr
 
 Utanför planlagt område
 
-71 468 kr
+73 612 kr
 
 Planenligt
 
-83 581 kr
+86 089 kr
 
 A 2.1
 
 A 2.2
 
+Nybyggnad av enkel byggnad 0-100 kvm (BTA+OPA), utan tekniskt samråd
+
+A 2.3
+
+A 2.4
+
 A 2.5
 
 A 2.8
 
-Nybyggnad av enkel byggnad 0-100 kvm (BTA+OPA), utan tekniskt samråd
+A 2.11
+
+A 2.14
+
+A 2.17
 
 Nybyggnad av enkel byggnad 101-500 kvm (BTA+OPA), med tekniskt samråd
 
 Nybyggnad av enkel byggnad 501-10 000 kvm (BTA+OPA)
 
-A 2.9
-
-A 2.10
-
-A 2.11
-
 Nybyggnad av normal byggnad 0-250 kvm (BTA+OPA)
 
-A 2.12
-
-A 2.13
-
-A 2.14
-
 Nybyggnad av normal byggnad 251-5000 kvm (BTA+OPA)
-
-A 2.15
-
-A 2.16
-
-A 2.17
 
 Nybyggnad av normal byggnad 5001-25 000 kvm (BTA+OPA)
 
@@ -675,85 +671,89 @@ Nybyggnad av normal byggnad större än 25 000 kvm (BTA+OPA)
 
 Avviker från detaljplan
 
-95 694 kr
+98 565 kr
 
 A 2.21
 
 Utanför planlagt område
 
-106 596 kr
+109 794 kr
 
 A 2.22
 
 Planenligt
 
-39 974 kr
-
-A 2.23
-
-Nybyggnad av komplex byggnad 0-500 kvm (BTA+OPA)
+41 173 kr
 
 Avviker från detaljplan
 
-46 030 kr
+47 411 kr
 
 A 2.24
 
 Utanför planlagt område
 
-48 453 kr
+49 906 kr
 
 A 2.25
 
 Planenligt
 
-60 566 kr
+62 383 kr
 
 Avviker från detaljplan
 
-66 623 kr
+68 621 kr
 
 A 2.27
 
 Utanför planlagt område
 
-77 524 kr
+79 850 kr
 
 A 2.28
 
 Planenligt
 
-78 736 kr
+81 098 kr
 
 Avviker från detaljplan
 
-84 792 kr
+87 336 kr
 
 A 2.30
 
 Utanför planlagt område
 
-95 694 kr
+98 565 kr
 
 A 2.31
 
 Planenligt
 
-100 540 kr
+103 556 kr
 
 Avviker från detaljplan
 
-112 653 kr
+116 032 kr
 
 Utanför planlagt område
 
-124 766 kr
+128 509 kr
+
+Planenligt
+
+8 734 kr
+
+A 2.23
 
 A 2.26
 
 A 2.29
 
 A 2.32
+
+Nybyggnad av komplex byggnad 0-500 kvm (BTA+OPA)
 
 Nybyggnad av komplex byggnad 501-10 000 kvm (BTA+OPA)
 
@@ -769,153 +769,221 @@ A 2.35
 
 Enkel tillbyggnad 0-100 kvm (BTA+OPA), utan tekniskt samråd
 
+Avviker från detaljplan
+
+12 477 kr
+
 A 2.36
+
+Utanför planlagt område
+
+12 477 kr
 
 A 2.37
 
-A 2.38
+Planenligt
 
-Enkel tillbyggnad 101-2500 kvm (BTA+OPA), med tekniskt samråd
+18 715 kr
+
+Avviker från detaljplan
+
+21 210 kr
 
 A 2.39
 
+Utanför planlagt område
+
+22 458 kr
+
 A 2.40
-
-A 2.41
-
-Enkel tillbyggnad 2501-10 000 kvm (BTA+OPA)
-
-A 2.42
-
-A 2.43
-
-A 2.44
-
-A 2.45
-
-Normal tillbyggnad 0-500 kvm (BTA+OPA)
-
-Planenligt
-
-8 479 kr
-
-Avviker från detaljplan
-
-12 113 kr
-
-Utanför planlagt område
-
-12 113 kr
-
-Planenligt
-
-18 170 kr
-
-Avviker från detaljplan
-
-20 592 kr
-
-Utanför planlagt område
-
-21 804 kr
 
 Planenligt
 
 19,5
 
-23 621 kr
+24 329 kr
 
-Avviker från detaljplan
+2Avviker från detaljplan
 
 21,5
 
-26 043 kr
+26 825 kr
+
+28 696 kr
+
+A 2.38
+
+A 2.41
+
+A 2.42
+
+Enkel tillbyggnad 101-2500 kvm (BTA+OPA), med tekniskt samråd
+
+Enkel tillbyggnad 2501-10 000 kvm (BTA+OPA)
 
 Utanför planlagt område
 
-27 860 kr
+A 2.43
 
 Planenligt
 
 17,5
 
-21 198 kr
+21 834 kr
 
 Avviker från detaljplan
 
 20,5
 
-24 832 kr
+25 577 kr
+
+A 2.45
 
 Utanför planlagt område
 
 21,5
 
-26 043 kr
-
-Indexjusterad Plan- och bygglovstaxa från 2026-01-01
+26 825 kr
 
 A 2.46
 
 Planenligt
 
-37 551 kr
+38 677 kr
 
 Avviker från detaljplan
 
-42 396 kr
+43 668 kr
 
 A 2.48
 
 Utanför planlagt område
 
-48 453 kr
+49 906 kr
 
 A 2.49
 
 Planenligt
 
-48 453 kr
+49 906 kr
 
 Avviker från detaljplan
 
-54 509 kr
+56 145 kr
 
 A 2.51
 
 Utanför planlagt område
 
-61 777 kr
+63 631 kr
 
 A 2.52
 
 Planenligt
 
-75 102 kr
+77 355 kr
 
 Avviker från detaljplan
 
-87 215 kr
+89 832 kr
+
+A 2.54
 
 Utanför planlagt område
 
-98 117 kr
+101 060 kr
+
+A 2.55
 
 Planenligt
 
-31 494 kr
+32 439 kr
 
 Avviker från detaljplan
 
-37 551 kr
+38 677 kr
+
+A 2.57
 
 Utanför planlagt område
 
-39 974 kr
+41 173 kr
+
+A 2.58
 
 Planenligt
 
-56 932 kr
+58 640 kr
+
+Avviker från detaljplan
+
+64 878 kr
+
+A 2.60
+
+Utanför planlagt område
+
+72 364 kr
+
+A 2.61
+
+Planenligt
+
+73 612 kr
+
+Avviker från detaljplan
+
+79 850 kr
+
+A 2.63
+
+Utanför planlagt område
+
+91 079 kr
+
+A 2.64
+
+Planenligt
+
+98 565 kr
+
+Avviker från detaljplan
+
+111 042 kr
+
+Utanför planlagt område
+
+123 518 kr
+
+Planenligt
+
+8 734 kr
+
+Avviker från detaljplan
+
+12 477 kr
+
+Planenligt
+
+16 220 kr
+
+Avviker från detaljplan
+
+19 963 kr
+
+Planenligt
+
+8 734 kr
+
+Avviker från detaljplan
+
+11 229 kr
+
+Utanför planlagt område
+
+11 229 kr
+
+A 2.44
 
 A 2.47
 
@@ -923,175 +991,25 @@ A 2.50
 
 A 2.53
 
+A 2.56
+
+A 2.59
+
+A 2.62
+
+A 2.65
+
+Normal tillbyggnad 0-500 kvm (BTA+OPA)
+
 Normal tillbyggnad 501-5000 kvm (BTA+OPA)
 
 Normal tillbyggnad 5001-25 000 kvm (BTA+OPA)
 
 Normal tillbyggnad större än 25 000 kvm (BTA+OPA)
 
-A 2.54
-
-A 2.55
-
-A 2.56
-
 Komplex tillbyggnad 0-1000 kvm (BTA+OPA)
 
-A 2.57
-
-A 2.58
-
-A 2.59
-
 Komplex tillbyggnad 1001-10 000 kvm (BTA+OPA)
-
-Avviker från detaljplan
-
-62 989 kr
-
-A 2.60
-
-Utanför planlagt område
-
-70 257 kr
-
-A 2.61
-
-Planenligt
-
-71 468 kr
-
-Avviker från detaljplan
-
-77 524 kr
-
-A 2.63
-
-Utanför planlagt område
-
-88 426 kr
-
-A 2.64
-
-Planenligt
-
-95 694 kr
-
-Avviker från detaljplan
-
-107 808 kr
-
-Utanför planlagt område
-
-119 921 kr
-
-Planenligt
-
-8 479 kr
-
-Avviker från detaljplan
-
-12 113 kr
-
-Planenligt
-
-15 747 kr
-
-Avviker från detaljplan
-
-19 381 kr
-
-Planenligt
-
-8 479 kr
-
-Avviker från detaljplan
-
-10 902 kr
-
-Utanför planlagt område
-
-10 902 kr
-
-Planenligt
-
-15 747 kr
-
-Avviker från detaljplan
-
-18 170 kr
-
-Utanför planlagt område
-
-19 381 kr
-
-Planenligt
-
-17,5
-
-21 198 kr
-
-Avviker från detaljplan
-
-19,5
-
-23 621 kr
-
-Utanför planlagt område
-
-25 438 kr
-
-Planenligt
-
-21 804 kr
-
-Avviker från detaljplan
-
-25 438 kr
-
-Utanför planlagt område
-
-26 649 kr
-
-Planenligt
-
-36 340 kr
-
-Avviker från detaljplan
-
-41 185 kr
-
-Utanför planlagt område
-
-46 030 kr
-
-Planenligt
-
-49 664 kr
-
-Avviker från detaljplan
-
-55 721 kr
-
-Utanför planlagt område
-
-62 989 kr
-
-Planenligt
-
-77 524 kr
-
-Avviker från detaljplan
-
-89 638 kr
-
-Utanför planlagt område
-
-104 174 kr
-
-A 2.62
-
-A 2.65
 
 Komplex tillbyggnad 10 001-25 000 kvm (BTA+OPA)
 
@@ -1115,47 +1033,123 @@ A 2.71
 
 A 2.72
 
-Övrig ändring avs eende Enkel byggnad/verksamhet 0-100 kvm (BTA+OPA), utan tekniskt samråd
+Övrig ändring avseende Enkel byggnad/verksamhet 0-100 kvm (BTA+OPA), utan tekniskt samråd
 
 A 2.73
 
 A 2.74
 
-A 2.75
+Planenligt
 
-Övrig ändring avs eende Enkel byggnad/verksamhet 101-2500 kvm (BTA+OPA), med tekniskt samråd
+16 220 kr
+
+Avviker från detaljplan
+
+18 715 kr
 
 A 2.76
 
+Utanför planlagt område
+
+19 963 kr
+
 A 2.77
 
-A 2.78
+Planenligt
 
-Övrig ändring avs eende Enkel byggnad/verksamhet 2501-10 000 kvm (BTA+OPA)
+17,5
+
+21 834 kr
+
+Avviker från detaljplan
+
+19,5
+
+24 329 kr
 
 A 2.79
 
+Utanför planlagt område
+
+26 201 kr
+
 A 2.80
 
-A 2.81
+Planenligt
 
-Övrig ändring avs eende Normal och Komplex byggnad/verksamhet 0-500 kvm (BTA+OPA)
+22 458 kr
+
+Avviker från detaljplan
+
+26 201 kr
 
 A 2.82
 
+Utanför planlagt område
+
+27 449 kr
+
 A 2.83
 
-A 2.84
+Planenligt
 
-Övrig ändring avs eende Normal och Komplex byggnad/verksamhet 501-5000 kvm (BTA+OPA)
+37 430 kr
+
+Avviker från detaljplan
+
+42 420 kr
 
 A 2.85
 
+Utanför planlagt område
+
+47 411 kr
+
 A 2.86
+
+Planenligt
+
+51 154 kr
+
+Avviker från detaljplan
+
+57 392 kr
+
+Utanför planlagt område
+
+64 878 kr
+
+Planenligt
+
+79 850 kr
+
+Avviker från detaljplan
+
+92 327 kr
+
+Utanför planlagt område
+
+107 299 kr
+
+A 2.75
+
+A 2.78
+
+A 2.81
+
+A 2.84
 
 A 2.87
 
-Övrig ändring avs eende Normal och Komplex byggnad/verksamhet 5001-25 000 kvm (BTA+OPA)
+Övrig ändring avseende Enkel byggnad/verksamhet 101-2500 kvm (BTA+OPA), med tekniskt samråd
+
+Övrig ändring avseende Enkel byggnad/verksamhet 2501-10 000 kvm (BTA+OPA)
+
+Övrig ändring avseende Normal och Komplex byggnad/verksamhet 0-500 kvm (BTA+OPA)
+
+Övrig ändring avseende Normal och Komplex byggnad/verksamhet 501-5000 kvm (BTA+OPA)
+
+Övrig ändring avseende Normal och Komplex byggnad/verksamhet 5001-25 000 kvm (BTA+OPA)
 
 A 2.88
 
@@ -1163,11 +1157,9 @@ A 2.89
 
 A 2.90
 
+Övrig ändring avseende Normal och Komplex byggnad/verksamhet större än 25 000 kvm (BTA+OPA)
+
 A 2.91
-
-Övrig ändring avs eende Normal och Komplex byggnad/verksamhet större än 25 000 kvm (BTA+OPA)
-
-Indexjusterad Plan- och bygglovstaxa från 2026-01-01
 
 A 3 Tidsuppskattning
 
@@ -1181,26 +1173,6 @@ A 3.3
 
 A 3.4
 
-Summa tid
-
-Avgift
-
-4,0
-
-4 845 kr
-
-8,0
-
-9 691 kr
-
-5,0
-
-6 057 kr
-
-10,0
-
-12 113 kr
-
 Sätta upp, flytta eller väsentligt ändra en eller flera skyltar/ljusanordning på fasad max 5 kvm totalt
 
 Sätta upp, flytta eller väsentligt ändra en eller flera skyltar/ljusanordning på fasad större än 5 kvm eller med stor omgivningspåverkan
@@ -1209,13 +1181,35 @@ Sätta upp, flytta eller väsentligt ändra en eller flera fristående skyltar/l
 
 Sätta upp, flytta eller väsentligt ändra en eller flera fristående skyltar/ljusanordning med stor omgivningspåverkan (t.ex reklampelare, pyloner) samt prövning av liten avvikelse oavsett typ av skylt
 
+Summa tid
+
+Avgift
+
+4,0
+
+4 991 kr
+
+8,0
+
+9 981 kr
+
+5,0
+
+6 238 kr
+
+10,0
+
+12 477 kr
+
 A 4 Tidsuppskattning
 
 Bygglov och teknisk kontroll för andra anläggningar än byggnader, del 1 Ärendetyp
 
 A 4.1
 
-Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av nöjesparker, djurparker, idrottsplatser, s kidbackar med liftar, kabinbanor, campingplats er, skjutbanor, småbåtshamnar, friluftsbad, motorbanor och golfbanor
+Tidsåtgång
+
+Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av nöjesparker, djurparker, idrottsplatser, skidbackar med liftar, kabinbanor, campingplatser, skjutbanor, småbåtshamnar, friluftsbad, motorbanor och golfbanor
 
 A 4.2
 
@@ -1223,45 +1217,43 @@ A 4.3
 
 A 4.4
 
-Tidsåtgång
-
 Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av upplag och materialgårdar
 
 A 4.5
 
-12 113 kr
-
-5001-10 000 kvm
-
-24 226 kr
-
-10 001 -30 000 kvm
-
-36 340 kr
-
-mer än 30 000 kvm
-
-48 453 kr
-
-Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av tunnlar och bergrum som inte är avsedda för väg, järnväg, tunnelbana eller gruvdrift
+A 4.6
 
 A 4.7
 
-Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av fasta cisterner och andra fasta anläggningar för kemiska produkter som är hälso- och miljöfarliga och för varor som kan medföra brand eller andra olycks händelser
+A 4.8
 
 A 4.9
 
 A 4.10
 
-Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av radio- eller telemaster eller torn
+Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av radioeller telemaster eller torn
 
 Timdebitering
 
 max 5000 kvm
 
-A 4.6
+12 477 kr
 
-A 4.8
+5001-10 000 kvm
+
+24 953 kr
+
+10 001 -30 000 kvm
+
+37 430 kr
+
+mer än 30 000 kvm
+
+49 906 kr
+
+Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av tunnlar och bergrum som inte är avsedda för väg, järnväg, tunnelbana eller gruvdrift
+
+Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av fasta cisterner och andra fasta anläggningar för kemiska produkter som är hälso- och miljöfarliga och för varor som kan medföra brand eller andra olyckshändelser
 
 Avgift
 
@@ -1269,23 +1261,21 @@ Timdebitering
 
 mindre anläggningar
 
-12 113 kr
+12 477 kr
 
 större anläggningar
 
-24 226 kr
+24 953 kr
 
-planenligt
+planenligt liten avvikelse/ utanför detaljplan
 
-12 113 kr
+12 477 kr
 
-liten avvikelse/ utanför detaljplan
-
-30 283 kr
+31 191 kr
 
 A 4.11
 
-Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av vindkraftverk som a) är högre än 20 meter över markytan b) placeras på ett avstånd från gränsen som är mindre än kraftverkets höjd över marken c) monteras fast på en byggnad, eller d) har en vindturbin med en diameter som är s törre än tre meter
+Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av vindkraftverk som a) är högre än 20 meter över markytan b) placeras på ett avstånd från gränsen som är mindre än kraftverkets höjd över marken c) monteras fast på en byggnad, eller d) har en vindturbin med en diameter som är större än tre meter
 
 Timdebitering
 
@@ -1294,8 +1284,6 @@ A 4.12
 Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av begravningsplatser
 
 Timdebitering
-
-Indexjusterad Plan- och bygglovstaxa från 2026-01-01
 
 A 5 Tidsuppskattning
 
@@ -1309,67 +1297,75 @@ Avgift
 
 Planenligt
 
-6 057 kr
+6 238 kr
 
 Avviker från detaljplan
 
-8 479 kr
+8 734 kr
 
 A 5.3
 
 Utanför planlagt område
 
-8 479 kr
+8 734 kr
 
 A 5.4
 
 Planenligt
 
-12 113 kr
+12 477 kr
 
 Avviker från detaljplan
 
-14 536 kr
+14 972 kr
+
+A 5.6
 
 Utanför planlagt område
 
-14 536 kr
+14 972 kr
+
+A 5.7
 
 Planenligt
 
-6 057 kr
+6 238 kr
 
 Avviker från detaljplan
 
-9 691 kr
+9 981 kr
+
+A 5.9
 
 Utanför planlagt område
 
-12 113 kr
+12 477 kr
+
+A 5.10
 
 Planenligt
 
-12 113 kr
+12 477 kr
 
 Avviker från detaljplan
 
-14 536 kr
+14 972 kr
 
 Utanför planlagt område
 
-16 958 kr
+17 467 kr
 
 Planenligt
 
-6 057 kr
+6 238 kr
 
 Avviker från detaljplan
 
-9 691 kr
+9 981 kr
 
 Utanför planlagt område
 
-14 536 kr
+14 972 kr
 
 A 5.1
 
@@ -1377,25 +1373,17 @@ A 5.2
 
 A 5.5
 
+A 5.8
+
+A 5.11
+
 Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av mur eller plank, utan tekniskt samråd
 
 Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av mur eller plank, med tekniskt samråd
 
-A 5.6
-
-A 5.7
-
-A 5.8
-
 Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av parkeringsplatser utomhus, utan tekniskt samråd
 
-A 5.9
-
-A 5.10
-
-A 5.11
-
-Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av parkeringsplatser utomhus, med teknis kt s amråd
+Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av parkeringsplatser utomhus, med tekniskt samråd
 
 A 5.12
 
@@ -1403,7 +1391,7 @@ A 5.13
 
 A 5.14
 
-Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av transformators tation, nätstation, pumps tation eller liknande (max 20 kvm), utan tekniskt samråd
+Anordnande, inrättande, uppförande, flytt eller väsentlig ändring av transformatorstation, nätstation, pumpstation eller liknande (max 20 kvm), utan tekniskt samråd
 
 A 5.15
 
@@ -1421,7 +1409,7 @@ Summa tid
 
 Avgift
 
-6 057 kr
+6 238 kr
 
 A 7 Tidsuppskattning
 
@@ -1435,9 +1423,7 @@ Summa tid
 
 Avgift
 
-6 057 kr
-
-Indexjusterad Plan- och bygglovstaxa från 2026-01-01
+6 238 kr
 
 A 8 Tidsuppskattning
 
@@ -1449,7 +1435,7 @@ A 8.1
 
 A 8.2
 
-Rivning av byggnad eller del av en byggnad, utan tekniskt s amråd
+Rivning av byggnad eller del av en byggnad, utan tekniskt samråd
 
 Rivning av byggnad eller en del av byggnad, med tekniskt samråd
 
@@ -1457,29 +1443,29 @@ Summa tid
 
 Avgift
 
-3 634 kr
+3 743 kr
 
-9 691 kr
+9 981 kr
 
 A 8.3
 
 Nybyggnad eller tillbyggnad som enligt 9 kap. 7 § PBL har undantagits från krav på bygglov, utan tekniskt samråd
 
-4 845 kr
+4 991 kr
 
 A 8.4
 
 Nybyggnad eller tillbyggnad som enligt 9 kap. 7 § PBL har undantagits från krav på bygglov, med tekniskt samråd
 
-8 479 kr
+8 734 kr
 
-3 634 kr
+3 743 kr
 
-9 691 kr
+9 981 kr
 
-4 845 kr
+4 991 kr
 
-10 902 kr
+11 229 kr
 
 A 8.5
 
@@ -1499,55 +1485,55 @@ A 8.9
 
 Installation eller väsentlig ändring av eldstad eller rökkanal, utan tekniskt samråd
 
-4 845 kr
+4 991 kr
 
 A 8.10
 
 Installation eller väsentlig ändring av eldstad eller rökkanal, med tekniskt samråd (t.ex större pannor för primär uppvärmning)
 
-10 902 kr
+11 229 kr
 
 A 8.11
 
 Installation eller väsentlig ändring av anordning för ventilation, utan tekniskt samråd
 
-4 845 kr
+4 991 kr
 
 A 8.12
 
-Installation eller väsentlig ändring av anordning för ventilation, med tekniskt s amråd
+Installation eller väsentlig ändring av anordning för ventilation, med tekniskt samråd
 
-12 113 kr
+12 477 kr
 
-4 845 kr
+4 991 kr
 
-12 113 kr
+12 477 kr
 
 A 8.13
 
 A 8.14
 
-Installation eller väsentlig ändring av anläggning för vattenförs örjning eller avlopp i en byggnad eller inom en tomt, utan tekniskt samråd
+Installation eller väsentlig ändring av anläggning för vattenförsörjning eller avlopp i en byggnad eller inom en tomt, utan tekniskt samråd
 
-Installation eller väsentlig ändring av en anläggning för vattenförs örjning eller avlopp i en byggnad eller inom en tomt, med tekniskt samråd
+Installation eller väsentlig ändring av en anläggning för vattenförsörjning eller avlopp i en byggnad eller inom en tomt, med tekniskt samråd
 
 A 8.15
 
-Ändring av byggnad som väsentligt påverkar brands kyddet i byggnaden, utan tekniskt samråd
+Ändring av byggnad som väsentligt påverkar brandskyddet i byggnaden, utan tekniskt samråd
 
-6 057 kr
+6 238 kr
 
 A 8.16
 
-Ändring av byggnad som väsentligt påverkar brands kyddet i byggnaden, med tekniskt samråd
+Ändring av byggnad som väsentligt påverkar brandskyddet i byggnaden, med tekniskt samråd
 
 10,5
 
-12 719 kr
+13 100 kr
 
-6 057 kr
+6 238 kr
 
-13 325 kr
+13 724 kr
 
 A 8.17
 
@@ -1557,33 +1543,31 @@ Underhåll av sådant byggnadsverk med särskilt bevarandevärde som omfattas av
 
 Underhåll av sådant byggnadsverk med särskilt bevarandevärde som omfattas av skyddsbestämmelser som har beslutats med stöd av 4 kap. 16 § eller 42 § första stycket 5 c PBL eller motsvarande äldre föreskrifter, med tekniskt samråd
 
-Indexjusterad Plan- och bygglovstaxa från 2026-01-01
-
 A 8.19
 
 Nybyggnad eller väsentlig ändring av ett vindkraftverk, utan tekniskt samråd
 
-4 845 kr
+4 991 kr
 
 A 8.20
 
 Nybyggnad eller väsentlig ändring av ett vindkraftverk, med tekniskt samråd
 
-14 536 kr
+14 972 kr
 
-4 845 kr
+4 991 kr
 
-8 479 kr
+8 734 kr
 
 7,5
 
-9 085 kr
+9 357 kr
 
-12 113 kr
+12 477 kr
 
-4 845 kr
+4 991 kr
 
-8 479 kr
+8 734 kr
 
 A 8.21
 
@@ -1613,39 +1597,37 @@ A 8.27
 
 Göra sådan anmälningspliktig tillbyggnad som avses i 9 kap. 4 b § 1 st. 1 PBL, utan tekniskt samråd (attefallstillbyggnad)
 
-4 845 kr
+4 991 kr
 
 A 8.28
 
 Göra sådan anmälningspliktig tillbyggnad som avses i 9 kap. 4 b § 1 st 1 PBL, med tekniskt samråd (attefallstillbyggnad)
 
-8 479 kr
+8 734 kr
 
 A 8.29
 
-Bygga sådan anmälningspliktig takkupa som avses i 9 kap. 4 b § 1 st. 2 PBL, utan tekniskt samråd (attefallstakkupa)
+Bygga sådan anmälningspliktig takkupa som avse s i 9 kap. 4 b § 1 st. 2 PBL, utan tekniskt samråd (attefallstakkupa)
 
-4 845 kr
+4 991 kr
 
 A 8.30
 
 Bygga sådan anmälningspliktig takkupa som avses i 9 kap. 4 b § 1 st. 2 PBL, med tekniskt samråd (attefallstakkupa)
 
-8 479 kr
+8 734 kr
 
 A 8.31
 
 Sådan anmälningspliktig inredning av ytterligare en bostad som avses i 9 kap. 4 c § PBL, utan tekniskt samråd
 
-6 057 kr
+6 238 kr
 
 A 8.32
 
 Sådan anmälningspliktig inredning av ytterligare en bostad som avses i 9 kap. 4 c § PBL, med tekniskt samråd
 
-12 113 kr
-
-Indexjusterad Plan- och bygglovstaxa från 2026-01-01
+12 477 kr
 
 A 9 Tidsuppskattning
 
@@ -1659,9 +1641,9 @@ Summa tid
 
 Avgift
 
-7 268 kr
+7 486 kr
 
-13 325 kr
+13 724 kr
 
 Marklovpliktig åtgärd, utan tekniskt samråd
 
@@ -1671,13 +1653,13 @@ A 9.3
 
 Marklov för trädfällning, om det krävs enligt detaljplan
 
-4 845 kr
+4 991 kr
 
 A 9.4
 
 Marklov för hårdgöring av kvartersmark, om det krävs enligt detaljplan
 
-4 845 kr
+4 991 kr
 
 A 10 Tidsuppskattning
 
@@ -1691,9 +1673,9 @@ Summa tid
 
 Avgift
 
-7 268 kr
+7 486 kr
 
-13 325 kr
+13 724 kr
 
 Åtgärd som kräver rivningslov, utan tekniskt samråd
 
@@ -1721,15 +1703,13 @@ Avgift
 
 Inom planlagt område
 
-9 691 kr
+9 981 kr
 
 Utanför planlagt område samt inom områdesbestämmelser
 
-16 958 kr
+17 467 kr
 
-21 804 kr
-
-Indexjusterad Plan- och bygglovstaxa från 2026-01-01
+22 458 kr
 
 A 12 Tidsuppskattning
 
@@ -1761,7 +1741,9 @@ Timdebitering
 
 A 14 Tidsuppskattning
 
-Extra tekniskt samråd, arbetsplatsbesök, slutsamråd samt byte av kontrollansvarig Ärendetyp
+Extra tekniskt samråd, arbetsplatsbesök, slutsamråd samt byte av kontrollansvarig
+
+Ärendetyp
 
 Summa tid
 
@@ -1771,27 +1753,25 @@ A 14.1
 
 Extra tekniskt samråd, utöver det första, per styck
 
-4 845 kr
+4 4 991 kr
 
 A 14.2
 
 Extra arbetsplatsbesök, utöver det första, per styck
 
-3 634 kr
+3 3 743 kr
 
 A 14.3
 
 Extra slutsamråd, utöver det första, per styck
 
-2 423 kr
+2 2 495 kr
 
 A 14.4
 
 Byte av kontrollansvarig efter beviljat startbesked
 
-2 423 kr
-
-Indexjusterad Plan- och bygglovstaxa från 2026-01-01
+2 2 495 kr
 
 A 15 Tidsuppskattning
 
@@ -1800,92 +1780,6 @@ Upprättande och kontroll av nybyggnadskarta och tomtkarta samt tillfälligt nyt
 Ärendetyp
 
 Summa tid
-
-Avgift
-
-7,5
-
-9 085 kr
-
-7,5
-
-9 085 kr
-
-3,5
-
-4 240 kr
-
-3,5
-
-4 240 kr
-
-2,5
-
-3 028 kr
-
-2,5
-
-3 028 kr
-
-0,4
-
-485 kr
-
-1,2
-
-1 454 kr
-
-Summa tid
-
-Avgift
-
-Grovutstakning
-
-6 057 kr
-
-Finutstakning
-
-9 691 kr
-
-A 16.3
-
-Grov - och finutstakning
-
-10 902 kr
-
-A 16.4
-
-Grovutstakning
-
-3 634 kr
-
-Finutstakning
-
-7 268 kr
-
-A 16.6
-
-Grov- och finutstakning
-
-8 479 kr
-
-A 16.7
-
-Grovutstakning 5 timmar
-
-6 057 kr
-
-Finutstakning 8 timmar
-
-9 691 kr
-
-Grov- och finutstakning 9 timmar
-
-10 902 kr
-
-3,5
-
-4 240 kr
 
 A 15.1
 
@@ -1919,17 +1813,79 @@ A 15.8
 
 Digital primärkarta i dwg-format yta större än 1500 kvm
 
-timdebitering minst 7,5 timmar
+Avgift
 
-timdebitering minst 3,5 timmar
+7,5 9 357 kr timdebitering minst 7,5 timmar
 
-timdebitering minst 2,5 timmar
+7,5 9 357 kr
+
+3,5 4 367 kr timdebitering minst 3,5 timmar
+
+3,5 4 367 kr
+
+2,5 3 119 kr timdebitering minst 2,5 timmar
+
+2,5 3 119 kr
+
+0,4
 
 kostnad per hektar
+
+499 kr
+
+1,2 1 497 kr
 
 A 16 Tidsuppskattning
 
 Utstakning och övriga kart- och mättjänster OBS moms tillkommer med 25% Ärendetyp
+
+Summa tid
+
+Avgift
+
+Grovutstakning
+
+6 238 kr
+
+Finutstakning
+
+9 981 kr
+
+A 16.3
+
+Grov - och finutstakning
+
+9 11 229 kr
+
+A 16.4
+
+Grovutstakning
+
+3 743 kr
+
+Finutstakning
+
+7 486 kr
+
+A 16.6
+
+Grov- och finutstakning
+
+8 734 kr
+
+A 16.7
+
+Grovutstakning 5 timmar
+
+6 238 kr
+
+Finutstakning 8 timmar
+
+9 981 kr
+
+Grov- och finutstakning 9 timmar
+
+9 11 229 kr
 
 A 16.1
 
@@ -1943,7 +1899,7 @@ En- eller tvåbostadshus samt fritidshus inkl en komplementbyggnad
 
 Komplementbyggnad eller annan mindre byggnad
 
-Övriga byggnader timdebitering, mins ta debitering
+Övriga byggnader timdebitering, minsta debitering
 
 A 16.9
 
@@ -1951,19 +1907,21 @@ A 16.10
 
 Lägeskontroll av utstakad byggnad
 
+3,5
+
+4 367 kr
+
 A 16.11
 
 Tillägg per timme för extra utstakningstillfälle
 
-1 211 kr
+1 248 kr
 
 A 16.12
 
 Övriga kartprodukter och mätningsuppdrag kostnad per timme
 
-1 211 kr
-
-Indexjusterad Plan- och bygglovstaxa från 2026-01-01
+1 248 kr
 
 A 17 Tidsuppskattning
 
@@ -1971,13 +1929,13 @@ Lov för åtgärder som inte kräver lov (frivilliga lov)
 
 A 17.1
 
-Ärendetyp
-
-Åtgärd som inte kräver lov, där närliggande eller i princip mots varande åtgärd finns i någon av taxans övriga tabeller
-
 A 17.2
 
-Åtgärd som inte kräver lov, där närliggande eller i princip mots varande åtgärd inte finns i någon av taxans övriga tabeller
+Ärendetyp
+
+Åtgärd som inte kräver lov, där närliggande eller i princip motsvarande
+
+Åtgärd som inte åtgärd kräver finns lov,i där någon närliggande eller i princip motsvarande åtgärd inte finns i någon av taxans övriga tabeller
 
 Avgift
 
@@ -1987,45 +1945,21 @@ Timdebitering
 
 A 18 Tidsuppskattning
 
-Strandskyddsärenden och tillstånd skyltning, tillsyn av IMD Ärendetyp
+Avslag
 
-antal timmar
-
-Avgift
+Ärendetyp
 
 A 18.1
 
-Strands kyddsdispens för tillbyggnad, mindre komplettering eller nybyggnad av mindre anläggning t-ex transformatorstation
+Avgift
 
-6 057 kr
+Avgift tas ut för nedlagt arbete i enlighet med tidsuppskattningen för tillämplig ärendetyp
 
-A 18.2
-
-Strands kyddsdispens för ny byggnad eller större tillbyggnad/komplettering
-
-12 113 kr
-
-A 18.3
-
-Tillsyn strandskydd
-
-Timdebitering
-
-A 18.4
-
-Tillstånd om skyltning enligt Lag (1998:814) med särskilda bestämmelser om gaturenhållning och skyltning
-
-Timdebitering
-
-A 18.5
-
-Tillsyn IMD
-
-Timdebitering
+Avslag
 
 A 19 Tidsuppskattning
 
-Avslag
+Avskrivning
 
 Ärendetyp
 
@@ -2035,11 +1969,11 @@ Avgift
 
 Avgift tas ut för nedlagt arbete i enlighet med tidsuppskattningen för tillämplig ärendetyp
 
-Avslag
+Avskrivning
 
 A 20 Tidsuppskattning
 
-Avskrivning
+Avvisning
 
 Ärendetyp
 
@@ -2049,156 +1983,140 @@ Avgift
 
 Avgift tas ut för nedlagt arbete i enlighet med tidsuppskattningen för tillämplig ärendetyp
 
-Avskrivning
+Avvisning
 
 A 21 Tidsuppskattning
-
-Avvisning
-
-Ärendetyp
-
-A 21.1
-
-Avvisning
-
-Avgift
-
-Avgift tas ut för nedlagt arbete i enlighet med tidsuppskattningen för tillämplig ärendetyp
-
-Indexjusterad Plan- och bygglovstaxa från 2026-01-01
-
-A 22 Tidsuppskattning
 
 Planbesked, plankostnad och planavgift
 
 Ärendetyp
 
-A 22.1
+A 21.1
 
 Avgift
 
 Planbesked
 
-A 22.2
+16 274 kr
 
-15 800 kr
+A 21.2
 
 Nivå 1
 
-100 066 kr
+103 068 kr
 
 Nivå 2
 
-189 598 kr
+195 286 kr
 
-A 22.4
+A 21.4
 
 Nivå 3
 
-368 663 kr
+379 723 kr
 
-A 22.5
+A 21.5
 
 Nivå 4
 
-558 261 kr
+575 008 kr
 
-A 22.3
+A 21.3
 
-Plankostnadsavtal. Externa kostnader för t.ex utredningar tillkomer
+Plankostnadsavtal. Externa kostnader för t.ex. utredningar tillkommer
 
-A 22.6
+A 21.6
 
 Planavgift en- och tvåbostadshus
 
-A 22.7
+21 045 kr
 
-A 22.8
+A 21.7
 
-20 432 kr
+A 21.8
 
 0-2 000 kvm
 
+Planavgift för byggnader inom detaljplaner med följande användningar: Flerbostadshus, Centrum, Vård, Teknisk anläggning, Flygtrafik, Drivmedel, Kontor, Odling och djurhållning, Skola, Räddningstjänst, Friluftsliv och Camping, Tillfällig vistelse, Hamn, Begravningsplats, Detaljhandel (Förutom handel med skrymmande varor)
+
+65 kr/kvm BTA
+
 2 001-10 000 kvm
 
-63 000 kr + 37 kr/kvm BTA
+65 000 kr + 38 kr/kvm BTA
 
 10 001-30 000 kvm
 
-158 000 kr + 26 kr/kvm BTA
+162 700 kr + 27 kr/kvm BTA
 
 30 001-50 000 kvm
 
-474 000 kr + 11 kr/kvm BTA
+488 200 kr + 11 kr/kvm BTA
 
-A 22.11
+A 21.11
 
 mer än 50 000 kvm
 
-732 300 kr + 5 kr/kvm BTA
+759 450 kr + 5 kr/kvm BTA
 
-A 22.12
+A 21.12
 
 0-5 000 kvm
 
-A 22.9
+A 21.9
 
-A 22.10
+A 21.10
 
-A 22.13
+A 21.13
 
-Planavgift för byggnader inom detaljplaner med följande användningar: Flerbostadshus, Centrum, Vård, Teknisk anläggning, Flygtrafik, Drivmedel, Kontor, Odling och djurhållning, Skola, Räddningstjänst, Friluftsliv och Camping, Tillfällig vistelse, Hamn, Begravningsplats, Detaljhandel (Förutom handel med skrymmande varor)
-
-63 kr/kvm BTA
-
-37 kr/kvm BTA
+38 kr/kvm BTA
 
 5 001-10 000 kvm
 
-52 700 kr + 26 kr/kvm BTA
+54 250 kr + 27 kr/kvm BTA
 
 10 001-20 000 kvm
 
-158 000 kr + 16 kr/kvm BTA
+162 700 kr + 16 kr/kvm BTA
 
 20 001-50000 kvm
 
-263 300 kr + 11 kr/kvm BTA
+271 200 kr + 11 kr/kvm BTA
 
-A 22.16
+A 21.16
 
 mer än 50000 kvm
 
-368 600 kr + 5 kr/kvm BTA
+379 700 kr + 5 kr/kvm BTA
 
-A 22.17
+A 21.17
 
 0-5 000 kvm
 
-A 22.14
+A 21.14
 
-A 22.15
+A 21.15
 
-A 22.18
+A 21.18
 
-A 22.19
-
-A 22.20
+A 21.19
 
 Planavgift för byggnader inom detaljplaner med följande tillåten användningar: Industri- och verksamhetsbyggnader samt Detaljhandel (handel med skrymmande varor), Annan Kvartersmark, Trafik, Parkeringar
 
-Planavgift för ytkrävande anläggningar utan byggnader, tex Djurparker Idrottsplatser, Campingplatser, Skjutbanor, motorbanpor , golfbanor, Upplag och materailgårdar, Parkeringsplatser och Begravningsplatser.
+Planavgift för ytkrävande anläggningar utan byggnader, tex Djurparker Idrottsplatser, Campingplatser, Skjutbanor, motorbanor , golfbanor, Upplag och materialgårdar, Parkeringsplatser och Begravningsplatser.
 
-21 kr/kvm BTA
+A 21.20
+
+22 kr/kvm BTA
 
 5 001-10 000 kvm
 
-26 300 kr + 16 kr/kvm BTA
+27 100 kr + 16 kr/kvm BTA
 
 10 001-30 000 kvm
 
-79 000kr + 11 kr/kvm BTA
+81 400kr + 11 kr/kvm BTA
 
 mer än 30000 kvm
 
-237 000 kr + 5 kr/kvm BTA
+244 100 kr + 5 kr/kvm BTA
