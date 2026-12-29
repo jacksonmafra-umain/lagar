@@ -93,7 +93,7 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | eu | EU law (curated list) | 70 | 70 | curated | 100.0% |
 | eu | EU judgments | 606 | 611 | counted | 99.2% |
 | region | Regional regulations | 11760 | unknown | unknown | - |
-| municipality | Municipal regulations | 5946 | unknown | unknown | - |
+| municipality | Municipal regulations | 6037 | unknown | unknown | - |
 | service | Public services | 66 | 66 | curated | 100.0% |
 
 Progress is capped at the target; a series without a known target has no percentage.
@@ -191,7 +191,7 @@ Targets:
 
 ## Integrity
 
-Audit of 55496 documents (2026-12-29T13:10:34Z):
+Audit of 55587 documents (2026-12-29T14:10:46Z):
 
 - schema errors: 0
 - duplicate ids: 0
