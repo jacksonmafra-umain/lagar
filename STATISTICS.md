@@ -1,16 +1,16 @@
 # Corpus statistics
 
-Generated 2026-12-29T14:11:06Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-29T13:43:21Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
-The corpus holds 55,587 documents in 8 layers.
+The corpus holds 55,496 documents in 8 layers.
 
 | layer | type | documents | sections (§) | words |
 | --- | --- | ---: | ---: | ---: |
 | fundamental | fundamental_law | 4 | 1,012 | 69,689 |
 | sfs | act | 3,008 | 94,158 | 8,848,646 |
-| sfs | ordinance | 6,626 | 102,606 | 6,963,913 |
+| sfs | ordinance | 6,626 | 102,605 | 6,963,862 |
 | sfs | other_statute | 1,839 | 12,512 | 1,352,510 |
 | sfs | treaty | 3,515 | 75 | 2,002,459 |
 | agency | agency_regulation | 5,531 | 61,840 | 15,425,353 |
@@ -21,7 +21,7 @@ The corpus holds 55,587 documents in 8 layers.
 | eu | eu_decision | 2 | 0 | 14,266 |
 | eu | eu_judgment | 606 | 35 | 3,656,195 |
 | region | county_regulation | 11,760 | 14,368 | 11,064,847 |
-| municipality | municipal_regulation | 6,037 | 50,550 | 13,855,853 |
+| municipality | municipal_regulation | 5,946 | 49,389 | 13,549,445 |
 | service | public_service | 66 | 0 | 2,980 |
 
 Sections count paragraphs that open with a section number (`1 §`, `2 a §`); case law and EU documents have none.
@@ -96,7 +96,7 @@ Documents per host of their `source`, per layer (the ten largest).
 
 | host | documents |
 | --- | ---: |
-| docs.netpublicator.com | 113 |
+| docs.netpublicator.com | 111 |
 | boras.se | 72 |
 | pitea.se | 66 |
 | lillaedet.se | 60 |
@@ -106,7 +106,7 @@ Documents per host of their `source`, per layer (the ten largest).
 | uddevalla.se | 54 |
 | ale.se | 53 |
 | lerum.se | 53 |
-| 276 other hosts | 5,392 |
+| 276 other hosts | 5,303 |
 
 ### service
 
@@ -134,9 +134,9 @@ Documents per host of their `source`, per layer (the ten largest).
 | case_law | 16,525 | 0 | 0 | 0 |
 | eu | 676 | 0 | 0 | 0 |
 | region | 428 | 10,869 | 429 | 34 |
-| municipality | 205 | 5,367 | 303 | 162 |
+| municipality | 205 | 5,278 | 301 | 162 |
 | service | 66 | 0 | 0 | 0 |
-| **all** | **32,634** (58.7 %) | **20,973** (37.7 %) | **1,507** (2.7 %) | **473** (0.9 %) |
+| **all** | **32,634** (58.8 %) | **20,884** (37.6 %) | **1,505** (2.7 %) | **473** (0.9 %) |
 
 OCR text is marked `text_source: ocr` in the frontmatter and may contain misread characters; the PDF stays the authoritative source.
 
@@ -147,7 +147,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | layer | issuers using PDF | documents | issuers with scans | scanned | read by OCR | still without text |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | agency | 75 | 5,454 | 12 | 743 | 740 | 3 |
-| municipality | 282 | 5,938 | 149 | 365 | 303 | 62 |
+| municipality | 282 | 5,847 | 148 | 363 | 301 | 62 |
 | region | 21 | 11,698 | 15 | 463 | 429 | 34 |
 | sfs | 3 | 293 | 1 | 36 | 35 | 1 |
 
@@ -171,7 +171,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | municipality: Alingsås kommun | 37 | 1 | 1 |
 | municipality: Arjeplogs kommun | 49 | 8 | 7 |
 | municipality: Askersunds kommun | 18 | 6 | 6 |
-| municipality: Avesta kommun | 5 | 1 | 1 |
+| municipality: Avesta kommun | 4 | 1 | 1 |
 | municipality: Bergs kommun | 26 | 2 | 1 |
 | municipality: Bodens kommun | 10 | 6 | 3 |
 | municipality: Bollnäs kommun | 10 | 1 | 1 |
@@ -183,21 +183,21 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | municipality: Eda kommun | 27 | 1 | 0 |
 | municipality: Ekerö kommun | 35 | 7 | 3 |
 | municipality: Eskilstuna kommun | 20 | 1 | 1 |
-| municipality: Eslövs kommun | 37 | 3 | 0 |
+| municipality: Eslövs kommun | 32 | 3 | 0 |
 | municipality: Essunga kommun | 32 | 5 | 4 |
 | municipality: Fagersta kommun | 23 | 1 | 1 |
 | municipality: Falköpings kommun | 31 | 2 | 2 |
 | municipality: Falu kommun | 15 | 1 | 1 |
-| municipality: Forshaga kommun | 15 | 3 | 3 |
+| municipality: Forshaga kommun | 13 | 3 | 3 |
 | municipality: Gagnefs kommun | 4 | 1 | 1 |
 | municipality: Gnesta kommun | 20 | 2 | 2 |
 | municipality: Grästorps kommun | 19 | 1 | 1 |
-| municipality: Gullspångs kommun | 43 | 1 | 1 |
+| municipality: Gullspångs kommun | 42 | 1 | 1 |
 | municipality: Gällivare kommun | 60 | 3 | 3 |
 | municipality: Göteborgs Stad | 43 | 1 | 1 |
 | municipality: Habo kommun | 7 | 1 | 1 |
-| municipality: Hallsbergs kommun | 33 | 7 | 2 |
-| municipality: Hallstahammars kommun | 42 | 6 | 6 |
+| municipality: Hallsbergs kommun | 31 | 7 | 2 |
+| municipality: Hallstahammars kommun | 41 | 6 | 6 |
 | municipality: Halmstads kommun | 8 | 1 | 0 |
 | municipality: Haninge kommun | 16 | 2 | 2 |
 | municipality: Haparanda stad | 18 | 1 | 1 |
@@ -212,16 +212,15 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | municipality: Jokkmokks kommun | 31 | 6 | 6 |
 | municipality: Järfälla kommun | 18 | 8 | 7 |
 | municipality: Kalix kommun | 25 | 1 | 1 |
-| municipality: Kalmar kommun | 45 | 2 | 2 |
+| municipality: Kalmar kommun | 39 | 2 | 2 |
 | municipality: Katrineholms kommun | 37 | 1 | 1 |
 | municipality: Kinda kommun | 14 | 3 | 3 |
 | municipality: Klippans kommun | 16 | 1 | 0 |
 | municipality: Kramfors kommun | 28 | 5 | 5 |
 | municipality: Kristianstads kommun | 31 | 2 | 2 |
 | municipality: Kristinehamns kommun | 19 | 4 | 2 |
-| municipality: Kumla kommun | 26 | 2 | 2 |
-| municipality: Kungälvs kommun | 38 | 3 | 3 |
-| municipality: Kävlinge kommun | 26 | 3 | 3 |
+| municipality: Kungälvs kommun | 37 | 3 | 3 |
+| municipality: Kävlinge kommun | 25 | 3 | 3 |
 | municipality: Köpings kommun | 7 | 1 | 1 |
 | municipality: Laholms kommun | 51 | 8 | 3 |
 | municipality: Landskrona stad | 29 | 3 | 3 |
@@ -229,7 +228,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | municipality: Leksands kommun | 20 | 1 | 1 |
 | municipality: Lerums kommun | 53 | 9 | 5 |
 | municipality: Lessebo kommun | 9 | 3 | 3 |
-| municipality: Lidingö stad | 23 | 1 | 0 |
+| municipality: Lidingö stad | 22 | 1 | 0 |
 | municipality: Lindesbergs kommun | 8 | 1 | 1 |
 | municipality: Ljungby kommun | 14 | 1 | 1 |
 | municipality: Ljusdals kommun | 21 | 1 | 1 |
@@ -241,10 +240,10 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | municipality: Malung-Sälens kommun | 4 | 1 | 1 |
 | municipality: Mariestads kommun | 24 | 1 | 1 |
 | municipality: Markaryds kommun | 12 | 1 | 1 |
-| municipality: Marks kommun | 27 | 1 | 1 |
+| municipality: Marks kommun | 25 | 1 | 1 |
 | municipality: Mjölby kommun | 5 | 1 | 0 |
 | municipality: Mora kommun | 29 | 2 | 2 |
-| municipality: Motala kommun | 34 | 1 | 1 |
+| municipality: Motala kommun | 33 | 1 | 1 |
 | municipality: Munkfors kommun | 6 | 2 | 2 |
 | municipality: Mölndals stad | 24 | 3 | 3 |
 | municipality: Nacka kommun | 19 | 1 | 1 |
@@ -254,7 +253,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | municipality: Nykvarns kommun | 18 | 1 | 0 |
 | municipality: Nyköpings kommun | 33 | 1 | 1 |
 | municipality: Nynäshamns kommun | 39 | 3 | 3 |
-| municipality: Osby kommun | 6 | 1 | 1 |
+| municipality: Osby kommun | 5 | 1 | 1 |
 | municipality: Ovanåkers kommun | 6 | 3 | 3 |
 | municipality: Piteå kommun | 66 | 1 | 1 |
 | municipality: Rättviks kommun | 26 | 2 | 1 |
@@ -272,7 +271,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | municipality: Sundsvalls kommun | 18 | 4 | 4 |
 | municipality: Surahammars kommun | 35 | 2 | 2 |
 | municipality: Svalöv kommun | 27 | 13 | 13 |
-| municipality: Svenljunga kommun | 30 | 2 | 2 |
+| municipality: Svenljunga kommun | 28 | 2 | 2 |
 | municipality: Säffle kommun | 20 | 2 | 2 |
 | municipality: Sävsjö kommun | 3 | 1 | 1 |
 | municipality: Söderhamns kommun | 33 | 4 | 4 |
@@ -281,7 +280,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | municipality: Sölvesborg kommun | 34 | 1 | 1 |
 | municipality: Timrå kommun | 48 | 4 | 4 |
 | municipality: Tingsryds kommun | 10 | 3 | 3 |
-| municipality: Tjörns kommun | 16 | 1 | 1 |
+| municipality: Tjörns kommun | 15 | 1 | 1 |
 | municipality: Tomelilla kommun | 26 | 1 | 1 |
 | municipality: Torsås kommun | 4 | 1 | 1 |
 | municipality: Trelleborgs kommun | 8 | 1 | 1 |
@@ -289,14 +288,14 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | municipality: Tyresö kommun | 9 | 1 | 0 |
 | municipality: Töreboda kommun | 15 | 1 | 1 |
 | municipality: Ulricehamns kommun | 11 | 1 | 0 |
-| municipality: Upplands Väsby kommun | 32 | 1 | 1 |
+| municipality: Upplands Väsby kommun | 30 | 1 | 1 |
 | municipality: Uppsala kommun | 24 | 1 | 1 |
 | municipality: Vaggeryds kommun | 12 | 1 | 1 |
-| municipality: Valdemarsviks kommun | 24 | 5 | 3 |
+| municipality: Valdemarsviks kommun | 23 | 5 | 3 |
 | municipality: Varbergs kommun | 42 | 2 | 1 |
 | municipality: Vaxholms stad | 4 | 1 | 1 |
 | municipality: Vilhelmina kommun | 24 | 1 | 1 |
-| municipality: Vindelns kommun | 18 | 1 | 1 |
+| municipality: Vindelns kommun | 17 | 1 | 1 |
 | municipality: Vänersborgs kommun | 38 | 1 | 1 |
 | municipality: Värmdö kommun | 25 | 4 | 3 |
 | municipality: Västerås stad | 23 | 2 | 1 |
@@ -310,7 +309,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | municipality: Årjängs kommun | 21 | 4 | 4 |
 | municipality: Åstorps kommun | 29 | 2 | 2 |
 | municipality: Ödeshögs kommun | 14 | 1 | 1 |
-| municipality: Örebro kommun | 38 | 2 | 2 |
+| municipality: Örebro kommun | 36 | 2 | 2 |
 | municipality: Örkelljunga kommun | 10 | 1 | 1 |
 | municipality: Örnsköldsviks kommun | 9 | 1 | 0 |
 | municipality: Östhammars kommun | 22 | 3 | 3 |
@@ -379,10 +378,10 @@ Failed:
 
 ### Corpus audit
 
-- Documents checked: 55,587
+- Documents checked: 55,496
 - Schema errors: 0; duplicate ids: 0; path mismatches: 0
 - Text-quality flags: print_only 264, replacement_character 100, short_body 555
-- Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,294 of 40,355 (mostly older amending acts, which are not collected as documents of their own)
+- Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,295 of 40,356 (mostly older amending acts, which are not collected as documents of their own)
 
 ### SFS text against the official PDF
 
