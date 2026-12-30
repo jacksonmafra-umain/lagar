@@ -10,7 +10,7 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | sfs | SFS (statutes and ordinances) | 11473 | 11567 | counted | 99.2% |
 | agency | AFS (Arbetsmiljöverket) | 15 | 15 | counted | 100.0% |
 | agency | FFFS (Finansinspektionen) | 121 | 121 | counted | 100.0% |
-| agency | TSFS (Transportstyrelsen) | 623 | 622 | counted | 100.0% |
+| agency | TSFS (Transportstyrelsen) | 624 | 622 | counted | 100.0% |
 | agency | PFS (Pensionsmyndigheten) | 83 | 81 | counted | 100.0% |
 | agency | PMFS (Polisen) | 51 | 50 | counted | 100.0% |
 | agency | PRVFS (PRV) | 18 | 17 | counted | 100.0% |
@@ -36,7 +36,7 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | agency | VRFS (Vetenskapsrådet) | 3 | 3 | counted | 100.0% |
 | agency | ÅFS (Åklagarmyndigheten) | 23 | 23 | counted | 100.0% |
 | agency | MIGRFS (Migrationsverket) | 23 | 21 | counted | 100.0% |
-| agency | KAMFS (Kammarkollegiet) | 76 | 74 | counted | 100.0% |
+| agency | KAMFS (Kammarkollegiet) | 77 | 74 | counted | 100.0% |
 | agency | KRFS (Statens kulturråd) | 12 | 12 | counted | 100.0% |
 | agency | KFMFS (Kronofogdemyndigheten) | 6 | 6 | counted | 100.0% |
 | agency | KFS (Kommerskollegium) | 4 | 4 | counted | 100.0% |
@@ -60,7 +60,7 @@ Volume does not prove completeness: a series at 100% of its target only means ev
 | agency | KVFS (KV) | 17 | 17 | counted | 100.0% |
 | agency | LIVSFS (SLV) | 43 | 43 | counted | 100.0% |
 | agency | MYHFS (MYH) | 44 | 44 | counted | 100.0% |
-| agency | TPPVFS (Pliktverket) | 1 | 1 | counted | 100.0% |
+| agency | TPPVFS (Pliktverket) | 2 | 1 | counted | 100.0% |
 | agency | TRMFS (Pliktverket) | 2 | 2 | counted | 100.0% |
 | agency | SIFS (Spelinspektionen) | 9 | 9 | counted | 100.0% |
 | agency | LIFS (Spelinspektionen) | 6 | 6 | counted | 100.0% |
@@ -191,13 +191,13 @@ Targets:
 
 ## Integrity
 
-Audit of 55587 documents (2026-12-29T14:12:40Z):
+Audit of 55590 documents (2026-12-30T15:40:58Z):
 
 - schema errors: 0
 - duplicate ids: 0
 - path mismatches: 0
 - text-quality flags: 919
-- cross-references not in the corpus: 40295 of 40356 (informational, the corpus is partial)
+- cross-references not in the corpus: 40298 of 40359 (informational, the corpus is partial)
 
 ## Public service links
 
