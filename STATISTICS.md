@@ -1,10 +1,10 @@
 # Corpus statistics
 
-Generated 2026-12-29T14:13:00Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2026-12-30T15:39:46Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
-The corpus holds 55,587 documents in 8 layers.
+The corpus holds 55,590 documents in 8 layers.
 
 | layer | type | documents | sections (§) | words |
 | --- | --- | ---: | ---: | ---: |
@@ -13,7 +13,7 @@ The corpus holds 55,587 documents in 8 layers.
 | sfs | ordinance | 6,626 | 102,605 | 6,963,862 |
 | sfs | other_statute | 1,839 | 12,512 | 1,352,510 |
 | sfs | treaty | 3,515 | 75 | 2,002,459 |
-| agency | agency_regulation | 5,531 | 61,840 | 15,425,353 |
+| agency | agency_regulation | 5,534 | 61,914 | 15,429,417 |
 | case_law | case_report | 16,445 | 722 | 55,929,274 |
 | case_law | case_notice | 80 | 5 | 121,987 |
 | eu | eu_regulation | 40 | 0 | 2,194,342 |
@@ -64,7 +64,7 @@ Documents per host of their `source`, per layer (the ten largest).
 | --- | ---: |
 | foreskrifter.riksarkivet.se | 1,367 |
 | skolfs.skolverket.se | 965 |
-| transportstyrelsen.se | 709 |
+| transportstyrelsen.se | 710 |
 | lagrummet.forsakringskassan.se | 368 |
 | regelverk.swedac.se | 189 |
 | naturvardsverket.se | 169 |
@@ -72,7 +72,7 @@ Documents per host of their `source`, per layer (the ten largest).
 | socialstyrelsen.se | 128 |
 | fi.se | 121 |
 | pensionsmyndigheten.se | 83 |
-| 55 other hosts | 1,269 |
+| 55 other hosts | 1,271 |
 
 ### case_law
 
@@ -130,13 +130,13 @@ Documents per host of their `source`, per layer (the ten largest).
 | --- | ---: | ---: | ---: | ---: |
 | fundamental | 4 | 0 | 0 | 0 |
 | sfs | 14,431 | 257 | 35 | 265 |
-| agency | 299 | 4,480 | 740 | 12 |
+| agency | 299 | 4,483 | 740 | 12 |
 | case_law | 16,525 | 0 | 0 | 0 |
 | eu | 676 | 0 | 0 | 0 |
 | region | 428 | 10,869 | 429 | 34 |
 | municipality | 205 | 5,367 | 303 | 162 |
 | service | 66 | 0 | 0 | 0 |
-| **all** | **32,634** (58.7 %) | **20,973** (37.7 %) | **1,507** (2.7 %) | **473** (0.9 %) |
+| **all** | **32,634** (58.7 %) | **20,976** (37.7 %) | **1,507** (2.7 %) | **473** (0.9 %) |
 
 OCR text is marked `text_source: ocr` in the frontmatter and may contain misread characters; the PDF stays the authoritative source.
 
@@ -146,7 +146,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 
 | layer | issuers using PDF | documents | issuers with scans | scanned | read by OCR | still without text |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| agency | 75 | 5,454 | 12 | 743 | 740 | 3 |
+| agency | 75 | 5,457 | 12 | 743 | 740 | 3 |
 | municipality | 282 | 5,938 | 149 | 365 | 303 | 62 |
 | region | 21 | 11,698 | 15 | 463 | 429 | 34 |
 | sfs | 3 | 293 | 1 | 36 | 35 | 1 |
@@ -166,7 +166,7 @@ Issuers whose documents rely on a PDF (the text comes from it, or only a PDF is 
 | agency: Sjöfartsverket | 48 | 7 | 7 |
 | agency: Socialstyrelsen | 116 | 4 | 4 |
 | agency: Statens energimyndighet | 72 | 3 | 3 |
-| agency: Transportstyrelsen | 623 | 1 | 1 |
+| agency: Transportstyrelsen | 624 | 1 | 1 |
 | municipality: Ale kommun | 53 | 10 | 5 |
 | municipality: Alingsås kommun | 37 | 1 | 1 |
 | municipality: Arjeplogs kommun | 49 | 8 | 7 |
@@ -379,10 +379,10 @@ Failed:
 
 ### Corpus audit
 
-- Documents checked: 55,587
+- Documents checked: 55,590
 - Schema errors: 0; duplicate ids: 0; path mismatches: 0
 - Text-quality flags: print_only 264, replacement_character 100, short_body 555
-- Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,295 of 40,356 (mostly older amending acts, which are not collected as documents of their own)
+- Amendment references (`amended_by`, `amended_through`, `reprinted_by`) to documents not in the corpus: 40,298 of 40,359 (mostly older amending acts, which are not collected as documents of their own)
 
 ### SFS text against the official PDF
 

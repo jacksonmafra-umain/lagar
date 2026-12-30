@@ -167,7 +167,7 @@
       {
         "name": "KAMFS",
         "status": "collected",
-        "documents": 76,
+        "documents": 77,
         "url": "https://www.kammarkollegiet.se/om-oss/kammarkollegiets-forfattningssamling-kamfs",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/173",
         "description": null,
@@ -547,7 +547,7 @@
       {
         "name": "TPPVFS",
         "status": "collected",
-        "documents": 1,
+        "documents": 2,
         "url": "https://www.pliktverket.se/om-myndigheten/vart-uppdrag/lag-och-ratt/foreskrifter",
         "issue": "https://github.com/jacksonmafra-umain/lagar/issues/215",
         "description": "Innehåller bland annat föreskrifter om totalförsvarsplikt och förmåner till totalförsvarspliktiga.",
@@ -567,7 +567,7 @@
       {
         "name": "TSFS",
         "status": "collected",
-        "documents": 623,
+        "documents": 624,
         "url": "https://www.transportstyrelsen.se/sv/om-oss/dina-rattigheter-lagar-och-regler/forfattningssamling/",
         "issue": null,
         "description": "Föreskrifter om järnväg, spårväg och tunnelbana, luftfart, sjöfart och vägtrafik.",

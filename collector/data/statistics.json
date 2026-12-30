@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T14:13:00Z",
- "documents": 55587,
+ "generated_at": "2026-12-30T15:39:46Z",
+ "documents": 55590,
  "layers": {
   "fundamental": {
    "documents": 4,
@@ -59,25 +59,25 @@
    }
   },
   "agency": {
-   "documents": 5531,
+   "documents": 5534,
    "types": {
     "agency_regulation": {
-     "documents": 5531,
-     "sections": 61840,
-     "words": 15425353
+     "documents": 5534,
+     "sections": 61914,
+     "words": 15429417
     }
    },
    "issuers": 77,
    "text": {
     "web": 299,
-    "pdf": 4480,
+    "pdf": 4483,
     "ocr": 740,
     "none": 12
    },
    "hosts": {
     "foreskrifter.riksarkivet.se": 1367,
     "skolfs.skolverket.se": 965,
-    "transportstyrelsen.se": 709,
+    "transportstyrelsen.se": 710,
     "lagrummet.forsakringskassan.se": 368,
     "regelverk.swedac.se": 189,
     "naturvardsverket.se": 169,
@@ -87,7 +87,7 @@
     "pensionsmyndigheten.se": 83,
     "mcf.se": 81,
     "polisen.se": 80,
-    "kammarkollegiet.se": 76,
+    "kammarkollegiet.se": 77,
     "energimyndigheten.a-w2m.se": 72,
     "csn.se": 64,
     "forsvarsmakten.se": 61,
@@ -133,10 +133,10 @@
     "kustbevakningen.se": 4,
     "kommerskollegium.se": 4,
     "mediemyndigheten.se": 4,
+    "pliktverket.se": 4,
     "elsakerhetsverket.se": 3,
     "kemi.se": 3,
     "tillvaxtanalys.se": 3,
-    "pliktverket.se": 3,
     "vr.se": 3,
     "imy.se": 1,
     "resource.sgu.se": 1
@@ -562,7 +562,7 @@
  },
  "text": {
   "web": 32634,
-  "pdf": 20973,
+  "pdf": 20976,
   "ocr": 1507,
   "none": 473
  },
@@ -585,7 +585,7 @@
  "pdf": {
   "agency": {
    "issuers": 75,
-   "documents": 5454,
+   "documents": 5457,
    "issuers_with_scans": 12,
    "scanned": 743,
    "ocr": 740,
@@ -687,8 +687,8 @@
    "scanned": 3
   },
   "agency: Transportstyrelsen": {
-   "documents": 623,
-   "pdf": 622,
+   "documents": 624,
+   "pdf": 623,
    "ocr": 1,
    "scanned": 1
   },
@@ -1716,7 +1716,7 @@
  },
  "quality": {
   "audit": {
-   "documents": 55587,
+   "documents": 55590,
    "schema_errors": 0,
    "duplicate_ids": 0,
    "path_mismatches": 0,
@@ -1725,8 +1725,8 @@
     "short_body": 555,
     "print_only": 264
    },
-   "unresolved_references": 40295,
-   "references": 40356
+   "unresolved_references": 40298,
+   "references": 40359
   },
   "sfs_pdf_verification": {
    "statuses": {

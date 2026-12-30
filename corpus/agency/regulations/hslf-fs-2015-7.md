@@ -7,7 +7,7 @@ number: "HSLF-FS 2015:7"
 issued: "2015-07-01"
 in_force: null
 repealed: null
-amended_by: ["HSLF-FS 2015:26", "HSLF-FS 2020:10", "HSLF-FS 2020:23", "HSLF-FS 2020:45", "HSLF-FS 2022:35", "HSLF-FS 2022:45", "HSLF-FS 2023:8"]
+amended_by: ["HSLF-FS 2015:26", "HSLF-FS 2020:10", "HSLF-FS 2020:23", "HSLF-FS 2020:45", "HSLF-FS 2022:35", "HSLF-FS 2022:45", "HSLF-FS 2023:8", "HSLF-FS 2026:30"]
 amended_through: null
 reprinted_by: []
 ministry: null
@@ -15,8 +15,8 @@ eli: null
 language: "sv"
 authoritative: false
 source: "http://www.folkhalsomyndigheten.se/publikationer-och-material/publikationsarkiv/f/folkhalsomyndighetens-foreskrifter-hslf-fs-2015-7/"
-source_sha256: "c10f015bb91c63bf6cec4d0672d44b6c3da76f5514ad7204466603443f5cff83"
-fetched_at: "2026-10-30T21:09:10Z"
+source_sha256: "836ff5fe8c86804b8933479942afd72b535a20099e4e34809555e85a251b6b26"
+fetched_at: "2026-12-30T13:17:31Z"
 issuer: "Folkhälsomyndigheten"
 ---
 # Folkhälsomyndighetens föreskrifter om anmälan av anmälningspliktig sjukdom i vissa fall
@@ -36,6 +36,7 @@ Version: Grundförfattning
 - HSLF-FS 2022:35
 - HSLF-FS 2022:45
 - HSLF-FS 2023:8
+- HSLF-FS 2026:30
 
 ## Dokument
 

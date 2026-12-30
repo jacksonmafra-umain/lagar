@@ -8299,7 +8299,7 @@
           "bytes": 47853,
           "sha256": "4fb840de5d507add78dbbc2630e5cc4ffb7787d1cf83017ce211066bb7677b8b",
           "content_type": "application/pdf",
-          "retrieved_at": "2026-12-23T12:41:11Z"
+          "retrieved_at": "2026-12-30T13:13:20Z"
         }
       ]
     },
@@ -19084,6 +19084,20 @@
           "sha256": "13894e9d85a3520cac1faf623c762daebdfd03320a6d3850e7084aabd2c98441",
           "content_type": "application/pdf",
           "retrieved_at": "2026-12-16T18:10:45Z"
+        }
+      ]
+    },
+    {
+      "number": "KAMFS 2026:8",
+      "detail_url": "https://www.kammarkollegiet.se/download/18.5d73ce361a298cef7decf06/1798527379017/TRAFAFS%202026%201%20Fo%CC%88reskrift%20om%20uppha%CC%88vande%20av%20fo%CC%88reskrifter_KAMFS_2026_8_TAP.pdf",
+      "files": [
+        {
+          "label": "KAMFS 2026:8",
+          "url": "https://www.kammarkollegiet.se/download/18.5d73ce361a298cef7decf06/1798527379017/TRAFAFS%202026%201%20Fo%CC%88reskrift%20om%20uppha%CC%88vande%20av%20fo%CC%88reskrifter_KAMFS_2026_8_TAP.pdf",
+          "bytes": 173517,
+          "sha256": "62e0d02ed6cbac5f627e86c9f4dcc45f5d9d1abc794643533192425c2e6f5b04",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-30T15:18:27Z"
         }
       ]
     },
@@ -79609,6 +79623,20 @@
       ]
     },
     {
+      "number": "TPPVFS 2027:1",
+      "detail_url": "https://www.pliktverket.se/download/18.2329e9331a24f8deef41b63f/1797583105986/TPPVFS%202027_1.pdf",
+      "files": [
+        {
+          "label": "TPPVFS 2027:1",
+          "url": "https://www.pliktverket.se/download/18.2329e9331a24f8deef41b63f/1797583105986/TPPVFS%202027_1.pdf",
+          "bytes": 172373,
+          "sha256": "4e1cf92ec1f77521c717764f02f2680c6c011a0e6cac18eee10860977a0fb4ad",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-30T15:15:06Z"
+        }
+      ]
+    },
+    {
       "number": "TRMFS 2017:1",
       "detail_url": "https://www.pliktverket.se/download/18.42d9d0f61768423b5862296/1612187907484/trmfs-2017_1.pdf",
       "files": [
@@ -91231,6 +91259,20 @@
           "sha256": "c711c7f51fdca48fe896fa8f72e78598d0797151b648d9b026d4cbb11ce1646b",
           "content_type": "application/pdf",
           "retrieved_at": "2026-11-12T15:24:30Z"
+        }
+      ]
+    },
+    {
+      "number": "TSFS 2026:119",
+      "detail_url": "https://www.transportstyrelsen.se/sv/om-oss/dina-rattigheter-lagar-och-regler/forfattningssamling/ts-foreskrifter-i-nummerordning/2026/details?RuleNumber=2026:119&ruleprefix=TSFS",
+      "files": [
+        {
+          "label": "TSFS 2026:119",
+          "url": "https://www.transportstyrelsen.se/TSFS/TSFS%202026_119.pdf",
+          "bytes": 169146,
+          "sha256": "bebb126d82558cf038cd8028afa01e07d3b3842ee5602207b5aa76e56daf3287",
+          "content_type": "application/pdf",
+          "retrieved_at": "2026-12-30T13:35:19Z"
         }
       ]
     },
