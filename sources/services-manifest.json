@@ -338,12 +338,12 @@
       "title": "Körkortstillstånd - Transportstyrelsen"
     },
     {
-      "fetched_at": "2026-11-13T12:31:19Z",
+      "fetched_at": "2027-01-01T13:10:34Z",
       "final_url": "https://www.forsakringskassan.se/privatperson/vuxen-med-funktionsnedsattning/merkostnadsersattning-for-vuxna",
       "last_modified": null,
       "lead_source": "ingress",
       "result": "ok",
-      "sha256": "f4066dd1459a92081a5cd9f5b9dc6be85db1cdf2c576519506cf301aa0cea71e",
+      "sha256": "832447e92646b3fb9274b73c01f896d01ce17bc0255bb75a9a4143b1f915e804",
       "slug": "merkostnadsersattning",
       "source": "https://www.forsakringskassan.se/privatperson/vuxen-med-funktionsnedsattning/merkostnadsersattning-for-vuxna",
       "status": 200,
