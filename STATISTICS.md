@@ -1,6 +1,6 @@
 # Corpus statistics
 
-Generated 2027-01-01T13:16:42Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
+Generated 2027-01-01T13:13:52Z by `collector/stats.py` from the corpus, the source manifests and the audit report. Every number is computed from files in this repository.
 
 ## Documents
 
@@ -16,7 +16,7 @@ The corpus holds 55,590 documents in 8 layers.
 | agency | agency_regulation | 5,534 | 61,914 | 15,429,417 |
 | case_law | case_report | 16,445 | 722 | 55,929,274 |
 | case_law | case_notice | 80 | 5 | 121,987 |
-| eu | eu_regulation | 40 | 0 | 2,194,393 |
+| eu | eu_regulation | 40 | 0 | 2,194,342 |
 | eu | eu_directive | 28 | 0 | 651,177 |
 | eu | eu_decision | 2 | 0 | 14,266 |
 | eu | eu_judgment | 606 | 35 | 3,656,195 |
